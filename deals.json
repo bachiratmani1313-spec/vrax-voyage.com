@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "deals": [
     {
       "o": "CDG",
@@ -149,8 +149,8 @@
       "month": "2026-12",
       "active": true,
       "promo": true,
-      "baseline": 305,
-      "discount": 49,
+      "baseline": 297,
+      "discount": 47,
       "dir": "aller",
       "stops": 1
     },
