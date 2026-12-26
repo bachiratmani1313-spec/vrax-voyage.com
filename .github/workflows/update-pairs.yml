@@ -5,7 +5,7 @@ on:
     - cron: '30 3 * * *'       # 1×/jour à 03:30 UTC (décalé des autres robots)
   push:
     branches: [main]
-    paths: ['scripts/update_pairs.py', 'scripts/build_pages.py', 'scripts/vrax_api.py']
+    paths: ['scripts/update_pairs.py', 'scripts/update_omra.py', 'scripts/build_pages.py', 'scripts/vrax_api.py']
   workflow_dispatch:            # bouton manuel
 
 permissions:
@@ -24,6 +24,12 @@ jobs:
           TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
           TP_MARKER: '704469'
         run: python scripts/update_pairs.py
+      - name: Vols pour la Omra (Djeddah, Médine)
+        if: ${{ !cancelled() }}
+        env:
+          TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
+          TP_MARKER: '704469'
+        run: python scripts/update_omra.py || true
       - name: Écrire les pages françaises, l'accueil et le plan du site
         run: python scripts/build_pages.py
       - name: Publier le comparateur et les pages
@@ -31,6 +37,7 @@ jobs:
           git config user.name "bachiratmani1313-spec"
           git config user.email "248935756+bachiratmani1313-spec@users.noreply.github.com"
           # 1) Enregistrer NOS changements d'abord (sinon git refuse la synchro)
+          git add omra.json 2>/dev/null || true
           git add pairs.json compare.json index.html sitemap.xml vol-bruxelles-*.html
           if git diff --cached --quiet; then
             echo "ℹ️ Aucun changement de paires aujourd'hui."
