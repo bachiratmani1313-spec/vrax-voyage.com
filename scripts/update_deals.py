@@ -11,7 +11,7 @@ Vrax Voyage — moteur de bons plans.
 Token : secret GitHub TRAVELPAYOUTS_TOKEN — jamais exposé au public.
 """
 import os, json, time, datetime, statistics, urllib.parse, urllib.request
-from vrax_api import real_trip, is_fresh, seen_on, CITY
+from vrax_api import real_trip, is_fresh, seen_on, live_link, CITY
 
 TOKEN    = os.environ.get("TRAVELPAYOUTS_TOKEN", "")
 MARKER   = os.environ.get("TP_MARKER", "704469")   # identifiant partenaire (paie Bachir)
@@ -199,6 +199,7 @@ def main():
                 "link": aviasales_link(item, o, d),
                 "month": month, "active": month in active,
                 "promo": promo, "baseline": baseline, "discount": discount,
+                "live": live_link(_t["from"], (item.get("departure_at") or "")[:10], _t["to"], (item.get("return_at") or "")[:10] if _dir == "aller" else ""),
                 "dir": _dir, "stops": max(_tr, _rt), "seen": seen_on(item.get("link")),
             })
             tag = f" 🔥-{discount}%" if promo else ""

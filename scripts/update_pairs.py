@@ -12,7 +12,7 @@ Sorties : pairs.json (page Aller + Retour) et compare.json (pages par ligne).
 """
 import json, datetime
 from concurrent.futures import ThreadPoolExecutor
-from vrax_api import TOKEN, fetch, real_trip, is_fresh, seen_on, partner_link, CITY, AIRLINES
+from vrax_api import TOKEN, fetch, real_trip, is_fresh, seen_on, partner_link, live_link, CITY, AIRLINES
 
 MONTHS_AHEAD = 6
 MAX_PER_COMM = 8
@@ -60,6 +60,7 @@ def clean(items, o, d, rt):
         code = it.get("airline") or ""
         x = {"price": price, "date": dep, "date_fr": fr_date(dep), "air": AIRLINES.get(code, code),
              "seen": seen_on(it.get("link")), "link": partner_link(it, o, d), **t}
+        x["live"] = live_link(t["from"], dep, t["to"], ret if rt else "")
         if rt:
             x.update(ret=ret, ret_fr=fr_date(ret), gap=days(dep, ret))
         k = (dep, ret, t["from"], t["to"])

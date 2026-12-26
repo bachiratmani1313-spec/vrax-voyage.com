@@ -5,7 +5,7 @@ on:
     - cron: '30 3 * * *'       # 1×/jour à 03:30 UTC (décalé des autres robots)
   push:
     branches: [main]
-    paths: ['scripts/update_pairs.py', 'scripts/update_omra.py', 'scripts/build_pages.py', 'scripts/vrax_api.py']
+    paths: ['scripts/update_pairs.py', 'scripts/update_omra.py', 'scripts/build_pages.py', 'scripts/vrax_api.py', '.github/workflows/*.yml']
   workflow_dispatch:            # bouton manuel
 
 permissions:

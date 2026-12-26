@@ -87,6 +87,12 @@ def partner_link(item, o, d):
     return url + ("&" if "?" in url else "?") + "marker=" + MARKER
 
 
+def live_link(o, dep, d, ret=""):
+    """Recherche en direct sur Vrax, au bon aéroport et aux bonnes dates (le code partenaire est dans le module)."""
+    j = lambda iso: iso[8:10] + iso[5:7]
+    return f"/resultats.html?flightSearch={o}{j(dep)}{d}{j(ret) if ret else ''}1"
+
+
 def real_trip(item, o, d, round_trip):
     """Aéroports réels, escales et changements d'aéroport, aller et retour."""
     L = legs(item.get("link"))

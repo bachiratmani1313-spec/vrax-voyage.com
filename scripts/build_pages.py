@@ -55,7 +55,7 @@ def esc_txt(n, chg):
 
 
 def go(link, txt):
-    return f'<a href="{E(link)}" target="_blank" rel="nofollow sponsored noopener">{txt}</a>'
+    return f'<a href="{E(link)}" rel="nofollow">{txt}</a>'
 
 
 def seen(x):
@@ -64,7 +64,7 @@ def seen(x):
 
 def card(title, x, line, win=False, tag=""):
     t = f'<span class="tag">{tag}</span>' if tag else ""
-    return f'<div class="c{" win" if win else ""}">{t}<span>{title}</span><b class="p">{x["price"]} €</b>{line}<span>{seen(x)}</span>{go(x["link"], "Vérifier ce prix en direct →")}</div>'
+    return f'<div class="c{" win" if win else ""}">{t}<span>{title}</span><b class="p">{x["price"]} €</b>{line}<span>{seen(x)}</span>{go(x["live"], "Vérifier ce prix en direct →")}</div>'
 
 
 def leg_line(x, sens):
@@ -164,7 +164,7 @@ def page(d, r, hist, others, updated, o="BRU"):
                 H.append(f'<div class="c{" win" if pw else ""}">{g}<span>Deux allers simples</span><b class="p">{p["total"]} €</b>'
                          f'<span>Aller {fr(x["date"])} : {x["price"]} €, {E(ap(x["from"]))}, {E(x["air"])}, {esc_txt(x["stops"], x["chg"])}</span>'
                          f'<span>Retour {fr(y["date"])} : {y["price"]} €, {E(ap(y["to"]))}, {E(y["air"])}, {esc_txt(y["stops"], y["chg"])}</span>'
-                         f'{go(x["link"], "Voir l’aller →")} &nbsp; {go(y["link"], "Voir le retour →")}</div>')
+                         f'{go(x["live"], "Voir l’aller →")} &nbsp; {go(y["live"], "Voir le retour →")}</div>')
             if a:
                 H.append(card("Aller-retour classique", a, rt_line(a), aw, f'{p["total"] - a["price"]} € de moins' if aw else ""))
             H.append("</div>")

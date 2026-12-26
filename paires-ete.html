@@ -191,8 +191,8 @@
 
   function card(p, i){
     var ar=isAr();
-    var L=ar?{tot:'ذهاب + إياب',aller:'ذهاب',retour:'إياب',book:'احجز',stay:'الإقامة هناك:',days:'يومًا',fav:'⭐ المفضّل',share:'📤 مشاركة'}
-             :{tot:'aller + retour',aller:'ALLER',retour:'RETOUR',book:'Réserver',stay:'Séjour sur place :',days:'jours',fav:'⭐ Coup de cœur',share:'📤 Partager'};
+    var L=ar?{tot:'ذهاب + إياب',aller:'ذهاب',retour:'إياب',book:'السعر المباشر',stay:'الإقامة هناك:',days:'يومًا',fav:'⭐ المفضّل',share:'📤 مشاركة'}
+             :{tot:'aller + retour',aller:'ALLER',retour:'RETOUR',book:'Voir en direct',stay:'Séjour sur place :',days:'jours',fav:'⭐ Coup de cœur',share:'📤 Partager'};
     function info(s){ if(s.stops===undefined) return '';
       var t=s.stops?(s.stops+(ar?' توقف':(' escale'+(s.stops>1?'s':'')))):(ar?'مباشر':'direct');
       if(s.chg) t+=ar?'، تغيير المطار':", changement d'aéroport";
@@ -202,7 +202,7 @@
       cmp='<div class="gap" style="background:'+(win?'#E8F5F1':'#FFF6EC')+'">'+(win
         ?(ar?'✅ أرخص بـ <b>'+euro(p.rt.price-p.total)+'</b> من تذكرة ذهاب وإياب ('+euro(p.rt.price)+')':'✅ <span><b>'+euro(p.rt.price-p.total)+' de moins</b> que l\'aller-retour classique ('+euro(p.rt.price)+')</span>')
         :(p.total===p.rt.price?(ar?'نفس سعر تذكرة الذهاب والإياب':'Même prix que l\'aller-retour classique')
-        :'<span>'+(ar?'💡 تذكرة الذهاب والإياب أرخص: ':'💡 L\'aller-retour classique est moins cher : ')+'<a href="'+p.rt.link+'" target="_blank" rel="nofollow sponsored noopener" style="text-decoration:underline"><b>'+euro(p.rt.price)+'</b> ('+trDate(p.rt.date_fr)+' - '+trDate(p.rt.ret_fr)+')</a></span>'))+'</div>'; }
+        :'<span>'+(ar?'💡 تذكرة الذهاب والإياب أرخص: ':'💡 L\'aller-retour classique est moins cher : ')+'<a href="'+(p.rt.live||p.rt.link)+'" rel="nofollow" style="text-decoration:underline"><b>'+euro(p.rt.price)+'</b> ('+trDate(p.rt.date_fr)+' - '+trDate(p.rt.ret_fr)+')</a></span>'))+'</div>'; }
     var hero = p.hero ? '<span class="badge-hero">'+L.fav+'</span>' : '';
     var arrow = ar ? ' ← ' : ' → ';
     return '<article class="pair' + (p.hero ? ' hero-pick' : '') + '">' +
@@ -212,10 +212,10 @@
       '<div class="segs">' +
         '<div class="seg"><span class="lbl">' + L.aller + '</span><span class="dt">' + trDate(p.aller.date_fr) + info(p.aller) + '</span>' +
           '<span class="px">' + euro(p.aller.price) + '</span>' +
-          '<a class="go" href="' + p.aller.link + '" target="_blank" rel="nofollow sponsored noopener">' + L.book + '</a></div>' +
+          '<a class="go" href="' + (p.aller.live||p.aller.link) + '" rel="nofollow">' + L.book + '</a></div>' +
         '<div class="seg"><span class="lbl">' + L.retour + '</span><span class="dt">' + trDate(p.retour.date_fr) + info(p.retour) + '</span>' +
           '<span class="px">' + euro(p.retour.price) + '</span>' +
-          '<a class="go" href="' + p.retour.link + '" target="_blank" rel="nofollow sponsored noopener">' + L.book + '</a></div>' +
+          '<a class="go" href="' + (p.retour.live||p.retour.link) + '" rel="nofollow">' + L.book + '</a></div>' +
       '</div>' + cmp +
       '<div class="gap">🗓️ ' + L.stay + ' <b>' + p.gap + ' ' + L.days + '</b>' +
       '<button class="share" onclick="sharePair(' + i + ')">' + L.share + '</button></div>' +

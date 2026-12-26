@@ -508,8 +508,8 @@
     list.forEach(x=>{
       const a=document.createElement('a');
       a.className='deal reveal'+(x.promo?' promo':'');
-      a.href=x.link||('https://www.aviasales.com/search/'+x.o+x.d+'?marker=704469');
-      a.target='_blank'; a.rel='noopener sponsored';
+      a.href=x.live||x.link; a.rel='nofollow';
+      if(!x.live) a.target='_blank';
       const cityName=ar?trCity(x.cityAr||x.city):x.city;
       const badge=x.promo?`<div class="promo-badge">🔥 ${ar?'تخفيض':'PROMO'} −${x.discount}%</div>`:'';
       const oldp=(x.promo&&x.baseline)?`<small class="old">${x.baseline}€</small> `:'';
