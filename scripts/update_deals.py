@@ -11,6 +11,7 @@ Vrax Voyage — moteur de bons plans.
 Token : secret GitHub TRAVELPAYOUTS_TOKEN — jamais exposé au public.
 """
 import os, json, time, datetime, statistics, urllib.parse, urllib.request
+from vrax_api import real_trip, is_fresh, seen_on, CITY
 
 TOKEN    = os.environ.get("TRAVELPAYOUTS_TOKEN", "")
 MARKER   = os.environ.get("TP_MARKER", "704469")   # identifiant partenaire (paie Bachir)
@@ -89,7 +90,7 @@ def cheapest(origin, dest, month, one_way="false", prefer_direct=True):
         req = urllib.request.Request(url, headers={"Accept": "application/json"})
         with urllib.request.urlopen(req, timeout=25) as r:
             j = json.load(r)
-        data = j.get("data") or []
+        data = [x for x in (j.get("data") or []) if is_fresh(x.get("link"))]   # prix trop vieux : écartés
         if not data:
             return None
         data.sort(key=lambda x: x.get("price", 10**9))
@@ -174,21 +175,40 @@ def main():
                 hist[-1]["p"] = min(hist[-1]["p"], price)
             history[key] = hist[-HIST_MAX:]
 
-            _tr = int(item.get("transfers", 0) or 0)
-            _stops = "direct" if _tr == 0 else (str(_tr) + " escale" + ("s" if _tr > 1 else ""))
+            # Vrai trajet (l'API répond pour TOUTE la ville : « BRU » peut partir de Charleroi)
+            _t = real_trip(item, o, d, _dir == "aller")
+            _tr, _rt = _t["stops"], _t.get("ret_stops", 0)
+            _esc = lambda n: str(n) + " escale" + ("s" if n > 1 else "")
+            if not _tr and not _rt:
+                _stops = "direct"
+            elif _tr and _rt:
+                _stops = _esc(max(_tr, _rt))
+            elif _rt:
+                _stops = _esc(_rt) + " au retour"
+            else:
+                _stops = _esc(_tr) + (" à l'aller" if _dir == "aller" else "")
+            if _t["chg"] or _t.get("ret_chg"):
+                _stops += " · changement d'aéroport"
             _suf = " · aller simple" if _dir == "retour" else " · A/R"
+            _ville = ville if _dir == "aller" else CITY.get(_t["to"], ville)
             candidates.append({
-                "o": o, "d": d, "city": ville, "price": price,
+                "o": _t["from"], "d": _t["to"], "city": _ville, "price": price,
                 "depart": (item.get("departure_at") or "")[:10],
                 "ret": (item.get("return_at") or "")[:10],
                 "when": mois_label(item.get("departure_at") or "", _suf) + " · " + _stops,
                 "link": aviasales_link(item, o, d),
                 "month": month, "active": month in active,
                 "promo": promo, "baseline": baseline, "discount": discount,
-                "dir": _dir, "stops": _tr,
+                "dir": _dir, "stops": max(_tr, _rt), "seen": seen_on(item.get("link")),
             })
             tag = f" 🔥-{discount}%" if promo else ""
             print(f"  ✓ {o}→{d} {month} : {price}€{tag}")
+
+    # un même billet trouvé via Bruxelles ET Charleroi (ou CDG et Orly) ne compte qu'une fois
+    _u = {}
+    for c in candidates:
+        _u.setdefault((c["o"], c["d"], c["depart"], c["ret"], c["price"]), c)
+    candidates = list(_u.values())
 
     def _mkey(x):
         return x["d"] if x.get("dir", "aller") == "aller" else x["o"]
@@ -214,7 +234,7 @@ def main():
     def _queue(pr, no):
         q, seen = [], set()
         for x in pr + no:
-            sig = (x["o"], x["d"], x["month"])
+            sig = (x["o"], x["d"], x["dir"])      # une seule carte par ligne et par sens
             if sig in seen:
                 continue
             seen.add(sig); q.append(x)

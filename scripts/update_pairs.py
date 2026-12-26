@@ -1,192 +1,154 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Vrax Voyage — Paires Été (l'idée phare de Bachir).
+Vrax Voyage — comparateur Aller + Retour (l'idée phare de Bachir).
 
-Principe : au lieu d'un billet A/R classique, on combine DEUX allers simples :
-  ALLER  Europe → Maghreb  (mois M)
-  RETOUR Maghreb → Europe  (mois M+1, soit ~1 mois plus tard)
-C'est souvent moins cher, et surtout ça colle au vrai rythme des familles
-de la diaspora (départ juillet/août, retour août/septembre/octobre).
+Pour chaque ligne et chaque durée de séjour, on compare :
+  A) DEUX allers simples (compagnies et aéroports différents autorisés)
+  B) l'aller-retour classique le moins cher
+et on affiche le gagnant. La saison avance toute seule (les prochains mois).
 
-Sortie : pairs.json, groupé par communauté (Maroc / Algérie / Tunisie).
-Script totalement séparé de update_deals.py — ne touche pas au robot existant.
-
-Token : secret GitHub TRAVELPAYOUTS_TOKEN — jamais exposé au public.
+Sorties : pairs.json (page Aller + Retour) et compare.json (pages par ligne).
 """
-import os, json, time, datetime, urllib.parse, urllib.request
+import json, datetime
+from concurrent.futures import ThreadPoolExecutor
+from vrax_api import TOKEN, fetch, real_trip, is_fresh, seen_on, partner_link, CITY, AIRLINES
 
-TOKEN    = os.environ.get("TRAVELPAYOUTS_TOKEN", "")
-MARKER   = os.environ.get("TP_MARKER", "704469")   # identifiant partenaire (paie Bachir)
-CURRENCY = "eur"
-
-# --- Réglages que Bachir peut ajuster facilement ---
-SEASON_END   = "2026-10"   # dernier mois de RETOUR de la saison
-MIN_GAP_DAYS = 14          # écart mini aller→retour (sinon paire incohérente)
-MAX_GAP_DAYS = 55          # écart maxi aller→retour
-MAX_PER_COMM = 8           # nb de paires affichées par communauté
-OUT_FILE     = "pairs.json"
-
-# Origines Europe (Belgique en tête — la maison)
-ORIGINS = [
-    ("BRU", "Bruxelles"), ("CRL", "Charleroi"),
-    ("CDG", "Paris CDG"), ("ORY", "Paris Orly"),
-    ("LYS", "Lyon"), ("MRS", "Marseille"), ("TLS", "Toulouse"), ("LIL", "Lille"),
-]
-
-# Destinations par communauté
+MONTHS_AHEAD = 6
+MAX_PER_COMM = 8
+# Durées de séjour comparées : (clé, jours mini, jours maxi)
+STAYS = [("court", 4, 10), ("moyen", 11, 20), ("long", 21, 45)]
+ORIGINS = [("BRU", "Bruxelles"), ("PAR", "Paris"), ("LYS", "Lyon"), ("MRS", "Marseille"),
+           ("TLS", "Toulouse"), ("LIL", "Lille")]
 COMMUNITIES = {
-    "maroc": {
-        "label": "Maroc", "flag": "🇲🇦",
-        "dests": [("RAK", "Marrakech"), ("CMN", "Casablanca"), ("NDR", "Nador"),
-                  ("TNG", "Tanger"), ("FEZ", "Fès"), ("OUD", "Oujda"),
-                  ("AGA", "Agadir"), ("RBA", "Rabat")],
-    },
-    "algerie": {
-        "label": "Algérie", "flag": "🇩🇿",
-        "dests": [("ALG", "Alger"), ("ORN", "Oran"),
-                  ("CZL", "Constantine"), ("BJA", "Béjaïa")],
-    },
-    "tunisie": {
-        "label": "Tunisie", "flag": "🇹🇳",
-        "dests": [("TUN", "Tunis"), ("DJE", "Djerba")],
-    },
+    "maroc": {"label": "Maroc", "flag": "🇲🇦",
+              "dests": [("NDR", "Nador"), ("TNG", "Tanger"), ("OUD", "Oujda"), ("CMN", "Casablanca"),
+                        ("RAK", "Marrakech"), ("FEZ", "Fès"), ("AGA", "Agadir"), ("RBA", "Rabat")]},
+    "algerie": {"label": "Algérie", "flag": "🇩🇿",
+                "dests": [("ALG", "Alger"), ("ORN", "Oran"), ("CZL", "Constantine"), ("BJA", "Béjaïa")]},
+    "tunisie": {"label": "Tunisie", "flag": "🇹🇳", "dests": [("TUN", "Tunis"), ("DJE", "Djerba")]},
+    "omra": {"label": "Omra", "flag": "🕋", "dests": [("JED", "Djeddah"), ("MED", "Médine")]},
 }
-
 MOIS = ["", "janvier", "février", "mars", "avril", "mai", "juin",
         "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
 
 
-def month_add(iso_month, n=1):
-    y, m = int(iso_month[:4]), int(iso_month[5:7])
-    m += n
-    while m > 12:
-        m, y = m - 12, y + 1
-    return f"{y:04d}-{m:02d}"
-
-
-def aller_months():
-    """Mois de départ de la saison : du mois courant jusqu'à SEASON_END - 1 mois."""
-    today = datetime.date.today()
-    cur = f"{today.year:04d}-{today.month:02d}"
-    out = []
-    while month_add(cur) <= SEASON_END:
-        out.append(cur)
-        cur = month_add(cur)
-    return out
-
-
-def cheapest_oneway(origin, dest, month):
-    """Vol ALLER SIMPLE le moins cher pour un mois donné."""
-    q = urllib.parse.urlencode({
-        "origin": origin, "destination": dest, "currency": CURRENCY,
-        "departure_at": month, "sorting": "price", "direct": "false",
-        "limit": 1, "one_way": "true", "token": TOKEN,
-    })
-    url = "https://api.travelpayouts.com/aviasales/v3/prices_for_dates?" + q
-    try:
-        req = urllib.request.Request(url, headers={"Accept": "application/json"})
-        with urllib.request.urlopen(req, timeout=25) as r:
-            j = json.load(r)
-        data = j.get("data") or []
-        return data[0] if data else None
-    except Exception as e:
-        print("  ⚠️", origin, dest, month, "→", e)
-        return None
-
-
-def aviasales_link(item, o, d):
-    link = item.get("link") or ""
-    url = ("https://www.aviasales.com" + link) if link else \
-          ("https://www.aviasales.com/search/" + o + d)
-    url += ("&" if "?" in url else "?") + "marker=" + MARKER
-    return url
+def months():
+    t = datetime.date.today()
+    return [f"{t.year + (t.month - 1 + i) // 12:04d}-{(t.month - 1 + i) % 12 + 1:02d}" for i in range(MONTHS_AHEAD)]
 
 
 def fr_date(iso):
-    """'2026-08-28' → '28 août'"""
-    try:
-        return f"{int(iso[8:10])} {MOIS[int(iso[5:7])]}"
-    except Exception:
-        return iso
+    return f"{int(iso[8:10])} {MOIS[int(iso[5:7])]}"
 
 
-def seg(item, o, d):
-    try:
-        price = round(float(item.get("price", 0)))
-    except Exception:
-        price = 0
-    date = (item.get("departure_at") or "")[:10]
-    return {"price": price, "date": date, "date_fr": fr_date(date),
-            "link": aviasales_link(item, o, d)}
+def clean(items, o, d, rt):
+    """Billets exploitables, au format du site. Le moins cher par date (et aéroports)."""
+    tomorrow = (datetime.date.today() + datetime.timedelta(days=1)).isoformat()
+    best = {}
+    for it in items:
+        dep, ret = (it.get("departure_at") or "")[:10], (it.get("return_at") or "")[:10]
+        try:
+            price = round(float(it.get("price") or 0))
+        except Exception:
+            continue
+        if price <= 0 or dep < tomorrow or (rt and ret <= dep) or not is_fresh(it.get("link")):
+            continue
+        t = real_trip(it, o, d, rt)
+        code = it.get("airline") or ""
+        x = {"price": price, "date": dep, "date_fr": fr_date(dep), "air": AIRLINES.get(code, code),
+             "seen": seen_on(it.get("link")), "link": partner_link(it, o, d), **t}
+        if rt:
+            x.update(ret=ret, ret_fr=fr_date(ret), gap=days(dep, ret))
+        k = (dep, ret, t["from"], t["to"])
+        if k not in best or price < best[k]["price"]:
+            best[k] = x
+    return sorted(best.values(), key=lambda x: x["price"])
+
+
+def days(a, b):
+    return (datetime.date.fromisoformat(b) - datetime.date.fromisoformat(a)).days
+
+
+def compare(outs, rets, rts):
+    """Pour chaque durée : meilleure paire de deux allers simples, et meilleur aller-retour."""
+    res = {}
+    for key, lo, hi in STAYS:
+        pair = None
+        for a in outs:
+            for r in rets:
+                tot = a["price"] + r["price"]
+                if pair and tot >= pair["total"]:
+                    break                                   # listes triées : inutile d'aller plus loin
+                if lo <= days(a["date"], r["date"]) <= hi:
+                    pair = {"aller": a, "retour": r, "total": tot, "gap": days(a["date"], r["date"])}
+                    break
+        rt = next((x for x in rts if lo <= x["gap"] <= hi), None)
+        if pair or rt:
+            res[key] = {"pair": pair, "rt": rt}
+    return res
+
+
+def collect(o, d, ms, pool):
+    # Marché français en plus : les Belges et la diaspora cherchent aussi sur les sites .fr
+    def get(a, b, one_way):
+        jobs = [(a, b, m, one_way, mk) for m in ms for mk in (None, "fr")]
+        return [x for part in pool.map(lambda j: fetch(*j), jobs) for x in part]
+    return (clean(get(o, d, True), o, d, False), clean(get(d, o, True), d, o, False),
+            clean(get(o, d, False), o, d, True))
+
+
+def by_month(items):
+    b = {}
+    for x in items:
+        b.setdefault(x["date"][:7], x)
+    return b
 
 
 def main():
     if not TOKEN:
-        print("❌ TRAVELPAYOUTS_TOKEN manquant.")
-        return
-
-    months = aller_months()
-    today_iso = datetime.date.today().isoformat()
-    cache_retour = {}   # (d, o, mois) → item : évite les appels en double
-    result = {}
-
-    for comm_key, comm in COMMUNITIES.items():
-        pairs = []
-        for d_code, d_city in comm["dests"]:
-            for o_code, o_city in ORIGINS:
-                for m in months:
-                    aller = cheapest_oneway(o_code, d_code, m)
-                    time.sleep(0.25)                # on reste poli avec l'API
-                    if not aller:
-                        continue
-                    m_ret = month_add(m)
-                    ck = (d_code, o_code, m_ret)
-                    if ck not in cache_retour:
-                        cache_retour[ck] = cheapest_oneway(d_code, o_code, m_ret)
-                        time.sleep(0.25)
-                    retour = cache_retour[ck]
-                    if not retour:
-                        continue
-
-                    s_a, s_r = seg(aller, o_code, d_code), seg(retour, d_code, o_code)
-                    if s_a["price"] <= 0 or s_r["price"] <= 0:
-                        continue
-                    try:
-                        da = datetime.date.fromisoformat(s_a["date"])
-                        dr = datetime.date.fromisoformat(s_r["date"])
-                        gap = (dr - da).days
-                    except Exception:
-                        continue
-                    if gap < MIN_GAP_DAYS or gap > MAX_GAP_DAYS:
-                        continue
-
-                    pairs.append({
-                        "o": o_code, "o_city": o_city,
-                        "d": d_code, "city": d_city,
-                        "aller": s_a, "retour": s_r,
-                        "total": s_a["price"] + s_r["price"],
-                        "gap": gap, "month": m,
-                    })
-                    print(f"  ✓ {o_code}→{d_code} {m} : {s_a['price']}€ + {s_r['price']}€ = {s_a['price']+s_r['price']}€ ({gap} j)")
-
-        # meilleure paire par (origine, destination), puis tri par prix total
-        best = {}
-        for p in sorted(pairs, key=lambda x: x["total"]):
-            k = (p["o"], p["d"])
-            if k not in best:
-                best[k] = p
-        top = sorted(best.values(), key=lambda x: x["total"])[:MAX_PER_COMM]
-        if top:
-            top[0]["hero"] = True               # coup de cœur de la communauté
-        result[comm_key] = {"label": comm["label"], "flag": comm["flag"], "pairs": top}
-
-    out = {"updated": today_iso, "season": "été 2026", "communities": result}
-    with open(OUT_FILE, "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, indent=2)
-
-    total = sum(len(v["pairs"]) for v in result.values())
-    print(f"✅ {total} paires écrites dans {OUT_FILE}")
+        raise SystemExit("❌ TRAVELPAYOUTS_TOKEN manquant.")
+    ms, today = months(), datetime.date.today().isoformat()
+    result, routes, total = {}, {}, 0
+    with ThreadPoolExecutor(8) as pool:
+        for ck, comm in COMMUNITIES.items():
+            pairs = []
+            for d, city in comm["dests"]:
+                for o, o_city in ORIGINS:
+                    outs, rets, rts = collect(o, d, ms, pool)
+                    cmp_ = compare(outs, rets, rts)
+                    print(f"  {o}→{d} : {len(outs)} allers, {len(rets)} retours, {len(rts)} A/R")
+                    if o == "BRU":
+                        ap = {}
+                        for x in outs:
+                            ap.setdefault(x["from"], x)
+                        routes[d] = {"city": city, "comm": ck, "out": outs[:6], "ret": rets[:6], "rt": rts[:6],
+                                     "stays": cmp_, "by_airport": ap, "out_m": by_month(outs),
+                                     "ret_m": by_month(rets), "rt_m": by_month(rts),
+                                     "airlines": sorted({x["air"] for x in outs + rets + rts if x["stops"] == 0 and x["air"]})}
+                    cand = [(c["pair"], c["rt"]) for c in cmp_.values() if c["pair"]]
+                    if cand:
+                        p, rt = min(cand, key=lambda c: c[0]["total"])
+                        a = p["aller"]
+                        pairs.append({"o": a["from"], "o_city": CITY.get(a["from"], o_city), "d": d, "city": city,
+                                      "aller": a, "retour": p["retour"], "total": p["total"], "gap": p["gap"],
+                                      "month": a["date"][:7], "rt": rt,
+                                      "save": max(0, rt["price"] - p["total"]) if rt else 0})
+            # Belgique d'abord (la maison), puis les moins chers ; coup de cœur = la moins chère de Belgique
+            pairs.sort(key=lambda p: (p["o"] not in ("BRU", "CRL"), p["total"]))
+            be = [p for p in pairs if p["o"] in ("BRU", "CRL")]
+            top = be + [p for p in pairs if p not in be][:max(4, MAX_PER_COMM - len(be))]
+            if top:
+                top[0]["hero"] = True
+            total += len(top)
+            result[ck] = {"label": comm["label"], "flag": comm["flag"], "pairs": top}
+    if not total:
+        raise SystemExit("❌ Aucun prix reçu : on garde les fichiers précédents.")
+    for f, data in (("pairs.json", {"updated": today, "communities": result}),
+                    ("compare.json", {"updated": today, "routes": routes})):
+        with open(f, "w", encoding="utf-8") as h:
+            json.dump(data, h, ensure_ascii=False, indent=1)
+    print(f"✅ {total} combinaisons, {len(routes)} lignes depuis la Belgique")
 
 
 if __name__ == "__main__":

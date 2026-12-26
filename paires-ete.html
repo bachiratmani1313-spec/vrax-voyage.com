@@ -64,7 +64,7 @@
   .hero p.sub{color:#bccadb;font-size:clamp(15px,2vw,18px);max-width:52ch}
   .updated{margin-top:16px;font-family:"Space Mono";font-size:12px;color:#9fb2c6}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;padding:26px 0 10px}
-  .tabs{display:flex;gap:10px;flex-wrap:wrap;margin:-26px auto 8px;position:relative;z-index:5}
+  .tabs{display:flex;gap:10px;flex-wrap:wrap;margin:20px auto 8px;position:relative;z-index:5}
   .tab{flex:1;min-width:100px;background:var(--white);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:14px 10px;text-align:center;font-family:"Space Grotesk";font-weight:700;font-size:16px;cursor:pointer;transition:.2s}
   .tab .f{font-size:22px;display:block;margin-bottom:2px}
   .tab.on{background:var(--ink);color:#fff;border-color:var(--ink)}
@@ -77,7 +77,7 @@
   .total{font-family:"Space Mono";font-weight:700;font-size:20px;color:var(--amber);white-space:nowrap}
   .total small{display:block;font-size:10px;color:var(--muted);font-weight:400;text-align:right}
   html[dir="rtl"] .total small{text-align:left}
-  .badge-hero{display:inline-block;background:var(--amber-soft);color:#B4530F;font-size:11px;font-weight:700;border-radius:100px;padding:3px 10px;margin-bottom:6px}
+  .badge-hero{display:block;width:fit-content;background:var(--amber-soft);color:#B4530F;font-size:11px;font-weight:700;border-radius:100px;padding:3px 10px;margin-bottom:6px}
   .segs{display:flex;flex-direction:column}
   .seg{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 18px;border-bottom:1px solid var(--line)}
   .seg:last-child{border-bottom:none}
@@ -135,8 +135,8 @@
 <section class="hero">
   <div class="wrap hero-inner">
     <span class="eyebrow"><b><span class="fr">ALLER + RETOUR</span><span class="ar">ذهاب + إياب</span></b> · <span class="fr">SÉJOUR MALIN</span><span class="ar">إقامة طويلة</span></span>
-    <h1><span class="fr">Partez, <span class="hl">revenez un mois plus tard.</span></span><span class="ar">سافر، <span class="hl">وعُد بعد شهر.</span></span></h1>
-    <p class="sub"><span class="fr">Deux allers simples valent souvent mieux qu'un aller-retour : nos combinaisons vers le Maroc, l'Algérie et la Tunisie sont recalculées chaque jour à partir des vrais prix.</span><span class="ar">غالبًا ما تكون تذكرتا ذهاب منفصلتان أفضل من تذكرة ذهاب وإياب: نحسب لك يوميًا أفضل التركيبات نحو المغرب والجزائر وتونس انطلاقًا من الأسعار الحقيقية.</span></p>
+    <h1><span class="fr">Deux allers simples, <span class="hl">ou un aller-retour ?</span></span><span class="ar">تذكرتان منفصلتان، <span class="hl">أم ذهاب وإياب؟</span></span></h1>
+    <p class="sub"><span class="fr">On compare les deux pour vous chaque jour, avec des compagnies et des aéroports différents : Maroc, Algérie, Tunisie et Omra.</span><span class="ar">نقارن لك الخيارين كل يوم، مع شركات ومطارات مختلفة: المغرب والجزائر وتونس والعمرة.</span></p>
     <div class="updated" id="updated"></div>
   </div>
 </section>
@@ -155,7 +155,7 @@
 <main class="wrap">
   <div class="tabs" id="tabs"></div>
   <div class="grid" id="grid"></div>
-  <p class="note"><span class="fr">💡 Chaque combinaison = deux réservations séparées (un billet aller, un billet retour). Les prix évoluent en temps réel chez le transporteur : le prix affiché est celui relevé lors de la dernière mise à jour.</span><span class="ar">💡 كل تركيبة = حجزان منفصلان (تذكرة ذهاب وتذكرة إياب). تتغير الأسعار في الوقت الحقيقي لدى الناقل: السعر المعروض هو المسجّل عند آخر تحديث.</span></p>
+  <p class="note"><span class="fr">💡 Chaque combinaison = deux réservations séparées (un billet aller, un billet retour). Si un vol est annulé, l'autre billet n'est pas remboursé. L'aller-retour comparé est le moins cher pour une durée proche, souvent à d'autres dates. Les prix évoluent en temps réel chez le transporteur : le prix affiché est celui relevé lors de la dernière mise à jour.</span><span class="ar">💡 كل تركيبة = حجزان منفصلان (تذكرة ذهاب وتذكرة إياب). إذا أُلغيت رحلة فلن تُسترد قيمة التذكرة الأخرى. تذكرة الذهاب والإياب المقارَنة هي الأرخص لمدة مماثلة، وغالبًا بتواريخ أخرى. تتغير الأسعار في الوقت الحقيقي لدى الناقل: السعر المعروض هو المسجّل عند آخر تحديث.</span></p>
 
   <div class="explain">
     <h2><span class="fr">Pourquoi deux allers simples ?</span><span class="ar">لماذا تذكرتا ذهاب منفصلتان؟</span></h2>
@@ -178,8 +178,8 @@
   var DATA=null, CUR=null;
   function isAr(){return document.documentElement.getAttribute('lang')==='ar';}
   function euro(n){return n+'€';}
-  var COUNTRY_AR={'Maroc':'المغرب','Algérie':'الجزائر','Algerie':'الجزائر','Tunisie':'تونس'};
-  var CITY_AR={'Paris':'باريس','Toulouse':'تولوز','Lyon':'ليون','Marseille':'مرسيليا','Lille':'ليل','Nantes':'نانت','Nice':'نيس','Bordeaux':'بوردو','Bruxelles':'بروكسل','Charleroi':'شارلروا','Fès':'فاس','Fes':'فاس','Casablanca':'الدار البيضاء','Marrakech':'مراكش','Agadir':'أغادير','Tanger':'طنجة','Nador':'الناظور','Oujda':'وجدة','Rabat':'الرباط','Alger':'الجزائر','Oran':'وهران','Constantine':'قسنطينة','Tunis':'تونس','Monastir':'المنستير','Djerba':'جربة'};
+  var COUNTRY_AR={'Omra':'العمرة','Maroc':'المغرب','Algérie':'الجزائر','Algerie':'الجزائر','Tunisie':'تونس'};
+  var CITY_AR={'Djeddah':'جدة','Médine':'المدينة المنورة','Béjaïa':'بجاية','Paris':'باريس','Toulouse':'تولوز','Lyon':'ليون','Marseille':'مرسيليا','Lille':'ليل','Nantes':'نانت','Nice':'نيس','Bordeaux':'بوردو','Bruxelles':'بروكسل','Charleroi':'شارلروا','Fès':'فاس','Fes':'فاس','Casablanca':'الدار البيضاء','Marrakech':'مراكش','Agadir':'أغادير','Tanger':'طنجة','Nador':'الناظور','Oujda':'وجدة','Rabat':'الرباط','Alger':'الجزائر','Oran':'وهران','Constantine':'قسنطينة','Tunis':'تونس','Monastir':'المنستير','Djerba':'جربة'};
   var MONTH_AR={'janvier':'يناير','février':'فبراير','fevrier':'فبراير','mars':'مارس','avril':'أبريل','mai':'مايو','juin':'يونيو','juillet':'يوليو','août':'أغسطس','aout':'أغسطس','septembre':'سبتمبر','octobre':'أكتوبر','novembre':'نوفمبر','décembre':'ديسمبر','decembre':'ديسمبر'};
   function trCity(c){return isAr()?(CITY_AR[c]||c):c;}
   function trDate(s){ if(!isAr()||!s) return s; var out=s; for(var m in MONTH_AR){ out=out.replace(new RegExp(m,'gi'),MONTH_AR[m]); } return out; }
@@ -189,20 +189,30 @@
     var ar=isAr();
     var L=ar?{tot:'ذهاب + إياب',aller:'ذهاب',retour:'إياب',book:'احجز',stay:'الإقامة هناك:',days:'يومًا',fav:'⭐ المفضّل',share:'📤 مشاركة'}
              :{tot:'aller + retour',aller:'ALLER',retour:'RETOUR',book:'Réserver',stay:'Séjour sur place :',days:'jours',fav:'⭐ Coup de cœur',share:'📤 Partager'};
+    function info(s){ if(s.stops===undefined) return '';
+      var t=s.stops?(s.stops+(ar?' توقف':(' escale'+(s.stops>1?'s':'')))):(ar?'مباشر':'direct');
+      if(s.chg) t+=ar?'، تغيير المطار':", changement d'aéroport";
+      return '<small style="display:block;font-weight:400;font-size:12px;color:var(--muted)"><span dir="ltr">'+s.from+' → '+s.to+'</span>'+(s.air?' · <bdi>'+s.air+'</bdi>':'')+'<br>'+t+'</small>'; }
+    var cmp='';
+    if(p.rt){ var win=p.total<p.rt.price;
+      cmp='<div class="gap" style="background:'+(win?'#E8F5F1':'#FFF6EC')+'">'+(win
+        ?(ar?'✅ أرخص بـ <b>'+euro(p.rt.price-p.total)+'</b> من تذكرة ذهاب وإياب ('+euro(p.rt.price)+')':'✅ <span><b>'+euro(p.rt.price-p.total)+' de moins</b> que l\'aller-retour classique ('+euro(p.rt.price)+')</span>')
+        :(p.total===p.rt.price?(ar?'نفس سعر تذكرة الذهاب والإياب':'Même prix que l\'aller-retour classique')
+        :'<span>'+(ar?'💡 تذكرة الذهاب والإياب أرخص: ':'💡 L\'aller-retour classique est moins cher : ')+'<a href="'+p.rt.link+'" target="_blank" rel="nofollow sponsored noopener" style="text-decoration:underline"><b>'+euro(p.rt.price)+'</b> ('+trDate(p.rt.date_fr)+' - '+trDate(p.rt.ret_fr)+')</a></span>'))+'</div>'; }
     var hero = p.hero ? '<span class="badge-hero">'+L.fav+'</span>' : '';
     var arrow = ar ? ' ← ' : ' → ';
     return '<article class="pair' + (p.hero ? ' hero-pick' : '') + '">' +
       '<div class="pair-top"><div class="route">' + hero + trCity(p.o_city) + arrow + trCity(p.city) +
-      '<small>' + p.o + arrow + p.d + '</small></div>' +
+      '<small dir="ltr">' + p.o + ' → ' + p.d + '</small></div>' +
       '<div class="total">' + euro(p.total) + '<small>' + L.tot + '</small></div></div>' +
       '<div class="segs">' +
-        '<div class="seg"><span class="lbl">' + L.aller + '</span><span class="dt">' + trDate(p.aller.date_fr) + '</span>' +
+        '<div class="seg"><span class="lbl">' + L.aller + '</span><span class="dt">' + trDate(p.aller.date_fr) + info(p.aller) + '</span>' +
           '<span class="px">' + euro(p.aller.price) + '</span>' +
           '<a class="go" href="' + p.aller.link + '" target="_blank" rel="nofollow sponsored noopener">' + L.book + '</a></div>' +
-        '<div class="seg"><span class="lbl">' + L.retour + '</span><span class="dt">' + trDate(p.retour.date_fr) + '</span>' +
+        '<div class="seg"><span class="lbl">' + L.retour + '</span><span class="dt">' + trDate(p.retour.date_fr) + info(p.retour) + '</span>' +
           '<span class="px">' + euro(p.retour.price) + '</span>' +
           '<a class="go" href="' + p.retour.link + '" target="_blank" rel="nofollow sponsored noopener">' + L.book + '</a></div>' +
-      '</div>' +
+      '</div>' + cmp +
       '<div class="gap">🗓️ ' + L.stay + ' <b>' + p.gap + ' ' + L.days + '</b>' +
       '<button class="share" onclick="sharePair(' + i + ')">' + L.share + '</button></div>' +
     '</article>';
