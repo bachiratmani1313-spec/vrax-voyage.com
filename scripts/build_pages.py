@@ -126,7 +126,7 @@ def page(d, r, hist, others, updated):
 <meta property="og:image" content="{SITE}images/vrax-og.jpg"><meta name="twitter:card" content="summary_large_image">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>{CSS}</style>
-<script>try{{if(!localStorage.getItem('vraxLang'))localStorage.setItem('vraxLang','fr')}}catch(e){{}}</script>
+<script>try{{if(!localStorage.getItem('vraxLangChoix'))localStorage.setItem('vraxLangChoix','fr')}}catch(e){{}}</script>
 <script async src="https://tpembars.com/NDk5ODAy.js?t=499802"></script>
 <script src="/rajab.js" defer></script>
 </head>

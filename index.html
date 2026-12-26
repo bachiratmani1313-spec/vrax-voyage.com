@@ -36,9 +36,9 @@
   }
   function toggleLang(){
     var cur=document.documentElement.getAttribute('lang')||'ar';
-    applyLang(cur==='ar'?'fr':'ar');
+    var l=cur==='ar'?'fr':'ar';try{localStorage.setItem('vraxLangChoix',l)}catch(e){}applyLang(l);
   }
-  (function(){var l='ar';try{l=localStorage.getItem('vraxLang')||'ar'}catch(e){};applyLang(l);})();
+  (function(){var l=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase().indexOf('fr')===0?'fr':'ar';try{l=localStorage.getItem('vraxLangChoix')||l}catch(e){};applyLang(l);})();
   document.addEventListener('DOMContentLoaded',function(){
     var b=document.getElementById('langBtn');
     if(b) b.textContent=(document.documentElement.getAttribute('lang')==='ar'?'FR':'العربية');
