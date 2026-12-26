@@ -11,6 +11,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-deals            # jamais deux passages en même temps
+  cancel-in-progress: true
+
 jobs:
   deals:
     runs-on: ubuntu-latest
@@ -30,4 +34,4 @@ jobs:
           git config user.email "248935756+bachiratmani1313-spec@users.noreply.github.com"
           git add deals.json price_history.json
           git diff --cached --quiet || git commit -m "🔥 Bons plans + historique mis à jour automatiquement"
-          git push || (git pull --rebase && git push) || (sleep 10 && git pull --rebase && git push)
+          git push || (git pull --rebase -X theirs && git push) || (sleep 10 && git pull --rebase -X theirs && git push)
