@@ -15,7 +15,8 @@
      "from": "CRL",
      "to": "NDR",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0701NDR1"
     },
     {
      "price": 38,
@@ -27,7 +28,8 @@
      "from": "CRL",
      "to": "NDR",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0401NDR1"
     },
     {
      "price": 40,
@@ -39,7 +41,8 @@
      "from": "CRL",
      "to": "NDR",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0301NDR1"
     },
     {
      "price": 41,
@@ -51,7 +54,8 @@
      "from": "CRL",
      "to": "NDR",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0501NDR1"
     },
     {
      "price": 42,
@@ -63,7 +67,8 @@
      "from": "CRL",
      "to": "NDR",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0901NDR1"
     },
     {
      "price": 52,
@@ -75,7 +80,8 @@
      "from": "CRL",
      "to": "NDR",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1803NDR1"
     }
    ],
    "ret": [
@@ -89,7 +95,8 @@
      "from": "NDR",
      "to": "CRL",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=NDR2501CRL1"
     },
     {
      "price": 104,
@@ -101,7 +108,8 @@
      "from": "NDR",
      "to": "CRL",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=NDR0701CRL1"
     },
     {
      "price": 117,
@@ -113,7 +121,8 @@
      "from": "NDR",
      "to": "BRU",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=NDR0801BRU1"
     },
     {
      "price": 172,
@@ -125,7 +134,8 @@
      "from": "NDR",
      "to": "BRU",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=NDR2712BRU1"
     },
     {
      "price": 179,
@@ -137,7 +147,8 @@
      "from": "NDR",
      "to": "BRU",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=NDR3012BRU1"
     },
     {
      "price": 219,
@@ -149,7 +160,8 @@
      "from": "NDR",
      "to": "CRL",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=NDR3112CRL1"
     }
    ],
    "rt": [
@@ -167,6 +179,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1602NDR23021",
      "ret": "2027-02-23",
      "ret_fr": "23 février",
      "gap": 7
@@ -185,6 +198,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1801NDR04021",
      "ret": "2027-02-04",
      "ret_fr": "4 février",
      "gap": 17
@@ -203,6 +217,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL3112NDR23021",
      "ret": "2027-02-23",
      "ret_fr": "23 février",
      "gap": 54
@@ -221,6 +236,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL0501NDR30011",
      "ret": "2027-01-30",
      "ret_fr": "30 janvier",
      "gap": 25
@@ -239,6 +255,7 @@
      "ret_stops": 0,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL0501NDR15011",
      "ret": "2027-01-15",
      "ret_fr": "15 janvier",
      "gap": 10
@@ -257,6 +274,7 @@
      "ret_stops": 0,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL0701NDR31011",
      "ret": "2027-01-31",
      "ret_fr": "31 janvier",
      "gap": 24
@@ -275,7 +293,8 @@
        "from": "CRL",
        "to": "NDR",
        "stops": 1,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=CRL1501NDR1"
       },
       "retour": {
        "price": 52,
@@ -287,7 +306,8 @@
        "from": "NDR",
        "to": "CRL",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=NDR2501CRL1"
       },
       "total": 128,
       "gap": 10
@@ -306,6 +326,7 @@
       "ret_stops": 0,
       "ret_to": "CRL",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=CRL1602NDR23021",
       "ret": "2027-02-23",
       "ret_fr": "23 février",
       "gap": 7
@@ -323,7 +344,8 @@
        "from": "CRL",
        "to": "NDR",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=CRL0701NDR1"
       },
       "retour": {
        "price": 52,
@@ -335,7 +357,8 @@
        "from": "NDR",
        "to": "CRL",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=NDR2501CRL1"
       },
       "total": 86,
       "gap": 18
@@ -354,6 +377,7 @@
       "ret_stops": 0,
       "ret_to": "CRL",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=CRL1801NDR04021",
       "ret": "2027-02-04",
       "ret_fr": "4 février",
       "gap": 17
@@ -371,7 +395,8 @@
        "from": "CRL",
        "to": "NDR",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=CRL0401NDR1"
       },
       "retour": {
        "price": 52,
@@ -383,7 +408,8 @@
        "from": "NDR",
        "to": "CRL",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=NDR2501CRL1"
       },
       "total": 90,
       "gap": 21
@@ -402,6 +428,7 @@
       "ret_stops": 0,
       "ret_to": "CRL",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=CRL0501NDR30011",
       "ret": "2027-01-30",
       "ret_fr": "30 janvier",
       "gap": 25
@@ -419,7 +446,8 @@
      "from": "CRL",
      "to": "NDR",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0701NDR1"
     },
     "BRU": {
      "price": 69,
@@ -431,7 +459,8 @@
      "from": "BRU",
      "to": "NDR",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU3112NDR1"
     }
    },
    "out_m": {
@@ -445,7 +474,8 @@
      "from": "CRL",
      "to": "NDR",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0701NDR1"
     },
     "2027-03": {
      "price": 52,
@@ -457,7 +487,8 @@
      "from": "CRL",
      "to": "NDR",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1803NDR1"
     },
     "2026-12": {
      "price": 69,
@@ -469,7 +500,8 @@
      "from": "BRU",
      "to": "NDR",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU3112NDR1"
     },
     "2027-02": {
      "price": 86,
@@ -481,7 +513,8 @@
      "from": "BRU",
      "to": "NDR",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU0402NDR1"
     },
     "2027-04": {
      "price": 134,
@@ -493,7 +526,8 @@
      "from": "BRU",
      "to": "NDR",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU0104NDR1"
     }
    },
    "ret_m": {
@@ -507,7 +541,8 @@
      "from": "NDR",
      "to": "CRL",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=NDR2501CRL1"
     },
     "2026-12": {
      "price": 172,
@@ -519,7 +554,8 @@
      "from": "NDR",
      "to": "BRU",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=NDR2712BRU1"
     }
    },
    "rt_m": {
@@ -537,6 +573,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1602NDR23021",
      "ret": "2027-02-23",
      "ret_fr": "23 février",
      "gap": 7
@@ -555,6 +592,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1801NDR04021",
      "ret": "2027-02-04",
      "ret_fr": "4 février",
      "gap": 17
@@ -573,6 +611,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL3112NDR23021",
      "ret": "2027-02-23",
      "ret_fr": "23 février",
      "gap": 54
@@ -591,6 +630,7 @@
      "ret_stops": 2,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL3004NDR09051",
      "ret": "2027-05-09",
      "ret_fr": "9 mai",
      "gap": 9
@@ -617,7 +657,8 @@
      "from": "CRL",
      "to": "TNG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0901TNG1"
     },
     {
      "price": 29,
@@ -629,7 +670,8 @@
      "from": "CRL",
      "to": "TNG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0201TNG1"
     },
     {
      "price": 34,
@@ -641,7 +683,8 @@
      "from": "CRL",
      "to": "TNG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0303TNG1"
     },
     {
      "price": 36,
@@ -653,7 +696,8 @@
      "from": "CRL",
      "to": "TNG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0403TNG1"
     },
     {
      "price": 38,
@@ -665,7 +709,8 @@
      "from": "CRL",
      "to": "TNG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL3112TNG1"
     },
     {
      "price": 40,
@@ -677,7 +722,8 @@
      "from": "CRL",
      "to": "TNG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1201TNG1"
     }
    ],
    "ret": [
@@ -691,7 +737,8 @@
      "from": "TNG",
      "to": "CRL",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=TNG2001CRL1"
     },
     {
      "price": 66,
@@ -703,7 +750,8 @@
      "from": "TNG",
      "to": "CRL",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=TNG1101CRL1"
     },
     {
      "price": 85,
@@ -715,7 +763,8 @@
      "from": "TNG",
      "to": "CRL",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=TNG2712CRL1"
     },
     {
      "price": 131,
@@ -727,7 +776,8 @@
      "from": "TNG",
      "to": "BRU",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=TNG3012BRU1"
     }
    ],
    "rt": [
@@ -745,6 +795,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1302TNG23021",
      "ret": "2027-02-23",
      "ret_fr": "23 février",
      "gap": 10
@@ -763,6 +814,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1401TNG21011",
      "ret": "2027-01-21",
      "ret_fr": "21 janvier",
      "gap": 7
@@ -781,6 +833,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1601TNG23011",
      "ret": "2027-01-23",
      "ret_fr": "23 janvier",
      "gap": 7
@@ -799,6 +852,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL2101TNG28011",
      "ret": "2027-01-28",
      "ret_fr": "28 janvier",
      "gap": 7
@@ -817,6 +871,7 @@
      "ret_stops": 1,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL2301TNG30011",
      "ret": "2027-01-30",
      "ret_fr": "30 janvier",
      "gap": 7
@@ -835,6 +890,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1201TNG16011",
      "ret": "2027-01-16",
      "ret_fr": "16 janvier",
      "gap": 4
@@ -853,7 +909,8 @@
        "from": "CRL",
        "to": "TNG",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=CRL1201TNG1"
       },
       "retour": {
        "price": 44,
@@ -865,7 +922,8 @@
        "from": "TNG",
        "to": "CRL",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=TNG2001CRL1"
       },
       "total": 84,
       "gap": 8
@@ -884,6 +942,7 @@
       "ret_stops": 0,
       "ret_to": "CRL",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=CRL1302TNG23021",
       "ret": "2027-02-23",
       "ret_fr": "23 février",
       "gap": 10
@@ -901,7 +960,8 @@
        "from": "CRL",
        "to": "TNG",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=CRL0901TNG1"
       },
       "retour": {
        "price": 44,
@@ -913,7 +973,8 @@
        "from": "TNG",
        "to": "CRL",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=TNG2001CRL1"
       },
       "total": 67,
       "gap": 11
@@ -932,7 +993,8 @@
        "from": "CRL",
        "to": "TNG",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=CRL3012TNG1"
       },
       "retour": {
        "price": 44,
@@ -944,7 +1006,8 @@
        "from": "TNG",
        "to": "CRL",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=TNG2001CRL1"
       },
       "total": 98,
       "gap": 21
@@ -963,7 +1026,8 @@
      "from": "CRL",
      "to": "TNG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0901TNG1"
     },
     "BRU": {
      "price": 131,
@@ -975,7 +1039,8 @@
      "from": "BRU",
      "to": "TNG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU2712TNG1"
     }
    },
    "out_m": {
@@ -989,7 +1054,8 @@
      "from": "CRL",
      "to": "TNG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0901TNG1"
     },
     "2027-03": {
      "price": 34,
@@ -1001,7 +1067,8 @@
      "from": "CRL",
      "to": "TNG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0303TNG1"
     },
     "2026-12": {
      "price": 38,
@@ -1013,7 +1080,8 @@
      "from": "CRL",
      "to": "TNG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL3112TNG1"
     },
     "2027-02": {
      "price": 40,
@@ -1025,7 +1093,8 @@
      "from": "CRL",
      "to": "TNG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0202TNG1"
     }
    },
    "ret_m": {
@@ -1039,7 +1108,8 @@
      "from": "TNG",
      "to": "CRL",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=TNG2001CRL1"
     },
     "2026-12": {
      "price": 85,
@@ -1051,7 +1121,8 @@
      "from": "TNG",
      "to": "CRL",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=TNG2712CRL1"
     }
    },
    "rt_m": {
@@ -1069,6 +1140,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1302TNG23021",
      "ret": "2027-02-23",
      "ret_fr": "23 février",
      "gap": 10
@@ -1087,6 +1159,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1401TNG21011",
      "ret": "2027-01-21",
      "ret_fr": "21 janvier",
      "gap": 7
@@ -1105,6 +1178,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU3112TNG09011",
      "ret": "2027-01-09",
      "ret_fr": "9 janvier",
      "gap": 9
@@ -1123,6 +1197,7 @@
      "ret_stops": 0,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU2603TNG29031",
      "ret": "2027-03-29",
      "ret_fr": "29 mars",
      "gap": 3
@@ -1149,7 +1224,8 @@
      "from": "CRL",
      "to": "OUD",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1701OUD1"
     },
     {
      "price": 46,
@@ -1161,7 +1237,8 @@
      "from": "CRL",
      "to": "OUD",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0201OUD1"
     },
     {
      "price": 46,
@@ -1173,7 +1250,8 @@
      "from": "CRL",
      "to": "OUD",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1203OUD1"
     },
     {
      "price": 52,
@@ -1185,7 +1263,8 @@
      "from": "CRL",
      "to": "OUD",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0301OUD1"
     },
     {
      "price": 69,
@@ -1197,7 +1276,8 @@
      "from": "BRU",
      "to": "OUD",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU0401OUD1"
     },
     {
      "price": 69,
@@ -1209,7 +1289,8 @@
      "from": "CRL",
      "to": "OUD",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0101OUD1"
     }
    ],
    "ret": [
@@ -1223,7 +1304,8 @@
      "from": "OUD",
      "to": "CRL",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=OUD0801CRL1"
     },
     {
      "price": 127,
@@ -1235,7 +1317,8 @@
      "from": "OUD",
      "to": "BRU",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=OUD0901BRU1"
     },
     {
      "price": 130,
@@ -1247,7 +1330,8 @@
      "from": "OUD",
      "to": "BRU",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=OUD0501BRU1"
     },
     {
      "price": 132,
@@ -1259,7 +1343,8 @@
      "from": "OUD",
      "to": "BRU",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=OUD2712BRU1"
     },
     {
      "price": 208,
@@ -1271,7 +1356,8 @@
      "from": "OUD",
      "to": "CRL",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=OUD3112CRL1"
     }
    ],
    "rt": [
@@ -1289,6 +1375,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1402OUD19021",
      "ret": "2027-02-19",
      "ret_fr": "19 février",
      "gap": 5
@@ -1307,6 +1394,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1301OUD05021",
      "ret": "2027-02-05",
      "ret_fr": "5 février",
      "gap": 23
@@ -1325,6 +1413,7 @@
      "ret_stops": 0,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU0403OUD14031",
      "ret": "2027-03-14",
      "ret_fr": "14 mars",
      "gap": 10
@@ -1343,6 +1432,7 @@
      "ret_stops": 2,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1203OUD10051",
      "ret": "2027-05-10",
      "ret_fr": "10 mai",
      "gap": 59
@@ -1361,6 +1451,7 @@
      "ret_stops": 2,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU1405OUD23051",
      "ret": "2027-05-23",
      "ret_fr": "23 mai",
      "gap": 9
@@ -1379,6 +1470,7 @@
      "ret_stops": 2,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU1405OUD24051",
      "ret": "2027-05-24",
      "ret_fr": "24 mai",
      "gap": 10
@@ -1397,7 +1489,8 @@
        "from": "CRL",
        "to": "OUD",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=CRL0201OUD1"
       },
       "retour": {
        "price": 127,
@@ -1409,7 +1502,8 @@
        "from": "OUD",
        "to": "CRL",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=OUD0801CRL1"
       },
       "total": 173,
       "gap": 6
@@ -1428,6 +1522,7 @@
       "ret_stops": 0,
       "ret_to": "CRL",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=CRL1402OUD19021",
       "ret": "2027-02-19",
       "ret_fr": "19 février",
       "gap": 5
@@ -1449,6 +1544,7 @@
       "ret_stops": 1,
       "ret_to": "CRL",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=CRL2204OUD12051",
       "ret": "2027-05-12",
       "ret_fr": "12 mai",
       "gap": 20
@@ -1470,6 +1566,7 @@
       "ret_stops": 0,
       "ret_to": "CRL",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=CRL1301OUD05021",
       "ret": "2027-02-05",
       "ret_fr": "5 février",
       "gap": 23
@@ -1487,7 +1584,8 @@
      "from": "CRL",
      "to": "OUD",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1701OUD1"
     },
     "BRU": {
      "price": 69,
@@ -1499,7 +1597,8 @@
      "from": "BRU",
      "to": "OUD",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU0401OUD1"
     }
    },
    "out_m": {
@@ -1513,7 +1612,8 @@
      "from": "CRL",
      "to": "OUD",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1701OUD1"
     },
     "2027-03": {
      "price": 46,
@@ -1525,7 +1625,8 @@
      "from": "CRL",
      "to": "OUD",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1203OUD1"
     },
     "2026-12": {
      "price": 77,
@@ -1537,7 +1638,8 @@
      "from": "CRL",
      "to": "OUD",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL3012OUD1"
     }
    },
    "ret_m": {
@@ -1551,7 +1653,8 @@
      "from": "OUD",
      "to": "CRL",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=OUD0801CRL1"
     },
     "2026-12": {
      "price": 132,
@@ -1563,7 +1666,8 @@
      "from": "OUD",
      "to": "BRU",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=OUD2712BRU1"
     }
    },
    "rt_m": {
@@ -1581,6 +1685,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1402OUD19021",
      "ret": "2027-02-19",
      "ret_fr": "19 février",
      "gap": 5
@@ -1599,6 +1704,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1301OUD05021",
      "ret": "2027-02-05",
      "ret_fr": "5 février",
      "gap": 23
@@ -1617,6 +1723,7 @@
      "ret_stops": 0,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU0403OUD14031",
      "ret": "2027-03-14",
      "ret_fr": "14 mars",
      "gap": 10
@@ -1635,6 +1742,7 @@
      "ret_stops": 2,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU1405OUD23051",
      "ret": "2027-05-23",
      "ret_fr": "23 mai",
      "gap": 9
@@ -1653,6 +1761,7 @@
      "ret_stops": 1,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL2204OUD12051",
      "ret": "2027-05-12",
      "ret_fr": "12 mai",
      "gap": 20
@@ -1677,7 +1786,8 @@
      "from": "CRL",
      "to": "CMN",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1201CMN1"
     },
     {
      "price": 68,
@@ -1689,7 +1799,8 @@
      "from": "CRL",
      "to": "CMN",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1101CMN1"
     },
     {
      "price": 69,
@@ -1701,7 +1812,8 @@
      "from": "CRL",
      "to": "CMN",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1003CMN1"
     },
     {
      "price": 81,
@@ -1713,7 +1825,8 @@
      "from": "CRL",
      "to": "CMN",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1002CMN1"
     },
     {
      "price": 86,
@@ -1725,7 +1838,8 @@
      "from": "BRU",
      "to": "CMN",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU1202CMN1"
     },
     {
      "price": 86,
@@ -1737,7 +1851,8 @@
      "from": "BRU",
      "to": "CMN",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU1605CMN1"
     }
    ],
    "ret": [
@@ -1751,7 +1866,8 @@
      "from": "CMN",
      "to": "CRL",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CMN0303CRL1"
     },
     {
      "price": 76,
@@ -1763,7 +1879,8 @@
      "from": "CMN",
      "to": "BRU",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CMN2101BRU1"
     },
     {
      "price": 76,
@@ -1775,7 +1892,8 @@
      "from": "CMN",
      "to": "BRU",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CMN0103BRU1"
     },
     {
      "price": 78,
@@ -1787,7 +1905,8 @@
      "from": "CMN",
      "to": "BRU",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CMN2402BRU1"
     },
     {
      "price": 163,
@@ -1799,7 +1918,8 @@
      "from": "CMN",
      "to": "CRL",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CMN1001CRL1"
     },
     {
      "price": 191,
@@ -1811,7 +1931,8 @@
      "from": "CMN",
      "to": "BRU",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CMN3112BRU1"
     }
    ],
    "rt": [
@@ -1829,6 +1950,7 @@
      "ret_stops": 0,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1201CMN27011",
      "ret": "2027-01-27",
      "ret_fr": "27 janvier",
      "gap": 15
@@ -1847,6 +1969,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1201CMN26011",
      "ret": "2027-01-26",
      "ret_fr": "26 janvier",
      "gap": 14
@@ -1865,6 +1988,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1501CMN30011",
      "ret": "2027-01-30",
      "ret_fr": "30 janvier",
      "gap": 15
@@ -1883,6 +2007,7 @@
      "ret_stops": 1,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1601CMN31011",
      "ret": "2027-01-31",
      "ret_fr": "31 janvier",
      "gap": 15
@@ -1901,6 +2026,7 @@
      "ret_stops": 0,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU1005CMN18051",
      "ret": "2027-05-18",
      "ret_fr": "18 mai",
      "gap": 8
@@ -1919,6 +2045,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU1301CMN28011",
      "ret": "2027-01-28",
      "ret_fr": "28 janvier",
      "gap": 15
@@ -1937,7 +2064,8 @@
        "from": "CRL",
        "to": "CMN",
        "stops": 1,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=CRL1201CMN1"
       },
       "retour": {
        "price": 76,
@@ -1949,7 +2077,8 @@
        "from": "CMN",
        "to": "BRU",
        "stops": 1,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=CMN2101BRU1"
       },
       "total": 140,
       "gap": 9
@@ -1968,6 +2097,7 @@
       "ret_stops": 0,
       "ret_to": "BRU",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=BRU1005CMN18051",
       "ret": "2027-05-18",
       "ret_fr": "18 mai",
       "gap": 8
@@ -1985,7 +2115,8 @@
        "from": "BRU",
        "to": "CMN",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=BRU1202CMN1"
       },
       "retour": {
        "price": 67,
@@ -1997,7 +2128,8 @@
        "from": "CMN",
        "to": "CRL",
        "stops": 1,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=CMN0303CRL1"
       },
       "total": 153,
       "gap": 19
@@ -2016,6 +2148,7 @@
       "ret_stops": 0,
       "ret_to": "BRU",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=CRL1201CMN27011",
       "ret": "2027-01-27",
       "ret_fr": "27 janvier",
       "gap": 15
@@ -2033,7 +2166,8 @@
        "from": "CRL",
        "to": "CMN",
        "stops": 1,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=CRL1201CMN1"
       },
       "retour": {
        "price": 78,
@@ -2045,7 +2179,8 @@
        "from": "CMN",
        "to": "BRU",
        "stops": 1,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=CMN2402BRU1"
       },
       "total": 142,
       "gap": 43
@@ -2064,6 +2199,7 @@
       "ret_stops": 0,
       "ret_to": "BRU",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=BRU0701CMN29011",
       "ret": "2027-01-29",
       "ret_fr": "29 janvier",
       "gap": 22
@@ -2081,7 +2217,8 @@
      "from": "CRL",
      "to": "CMN",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1201CMN1"
     },
     "BRU": {
      "price": 86,
@@ -2093,7 +2230,8 @@
      "from": "BRU",
      "to": "CMN",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU1202CMN1"
     }
    },
    "out_m": {
@@ -2107,7 +2245,8 @@
      "from": "CRL",
      "to": "CMN",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1201CMN1"
     },
     "2027-03": {
      "price": 69,
@@ -2119,7 +2258,8 @@
      "from": "CRL",
      "to": "CMN",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1003CMN1"
     },
     "2027-02": {
      "price": 81,
@@ -2131,7 +2271,8 @@
      "from": "CRL",
      "to": "CMN",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1002CMN1"
     },
     "2027-05": {
      "price": 86,
@@ -2143,7 +2284,8 @@
      "from": "BRU",
      "to": "CMN",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU1605CMN1"
     },
     "2026-12": {
      "price": 100,
@@ -2155,7 +2297,8 @@
      "from": "BRU",
      "to": "CMN",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU3012CMN1"
     }
    },
    "ret_m": {
@@ -2169,7 +2312,8 @@
      "from": "CMN",
      "to": "CRL",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CMN0303CRL1"
     },
     "2027-01": {
      "price": 76,
@@ -2181,7 +2325,8 @@
      "from": "CMN",
      "to": "BRU",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CMN2101BRU1"
     },
     "2027-02": {
      "price": 78,
@@ -2193,7 +2338,8 @@
      "from": "CMN",
      "to": "BRU",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CMN2402BRU1"
     },
     "2026-12": {
      "price": 191,
@@ -2205,7 +2351,8 @@
      "from": "CMN",
      "to": "BRU",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CMN3112BRU1"
     }
    },
    "rt_m": {
@@ -2223,6 +2370,7 @@
      "ret_stops": 0,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1201CMN27011",
      "ret": "2027-01-27",
      "ret_fr": "27 janvier",
      "gap": 15
@@ -2241,6 +2389,7 @@
      "ret_stops": 0,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU1005CMN18051",
      "ret": "2027-05-18",
      "ret_fr": "18 mai",
      "gap": 8
@@ -2259,6 +2408,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL2402CMN27021",
      "ret": "2027-02-27",
      "ret_fr": "27 février",
      "gap": 3
@@ -2277,6 +2427,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU2812CMN31121",
      "ret": "2026-12-31",
      "ret_fr": "31 décembre",
      "gap": 3
@@ -2302,7 +2453,8 @@
      "from": "CRL",
      "to": "RAK",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0701RAK1"
     },
     {
      "price": 35,
@@ -2314,7 +2466,8 @@
      "from": "CRL",
      "to": "RAK",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1101RAK1"
     },
     {
      "price": 38,
@@ -2326,7 +2479,8 @@
      "from": "CRL",
      "to": "RAK",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0101RAK1"
     },
     {
      "price": 43,
@@ -2338,7 +2492,8 @@
      "from": "BRU",
      "to": "RAK",
      "stops": 1,
-     "chg": true
+     "chg": true,
+     "live": "/resultats.html?flightSearch=BRU1201RAK1"
     },
     {
      "price": 46,
@@ -2350,7 +2505,8 @@
      "from": "CRL",
      "to": "RAK",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1401RAK1"
     },
     {
      "price": 46,
@@ -2362,7 +2518,8 @@
      "from": "CRL",
      "to": "RAK",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0801RAK1"
     }
    ],
    "ret": [
@@ -2376,7 +2533,8 @@
      "from": "RAK",
      "to": "BRU",
      "stops": 1,
-     "chg": true
+     "chg": true,
+     "live": "/resultats.html?flightSearch=RAK2702BRU1"
     },
     {
      "price": 53,
@@ -2388,7 +2546,8 @@
      "from": "RAK",
      "to": "BRU",
      "stops": 1,
-     "chg": true
+     "chg": true,
+     "live": "/resultats.html?flightSearch=RAK0303BRU1"
     },
     {
      "price": 56,
@@ -2400,7 +2559,8 @@
      "from": "RAK",
      "to": "CRL",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RAK1303CRL1"
     },
     {
      "price": 68,
@@ -2412,7 +2572,8 @@
      "from": "RAK",
      "to": "BRU",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RAK1001BRU1"
     },
     {
      "price": 80,
@@ -2424,7 +2585,8 @@
      "from": "RAK",
      "to": "BRU",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RAK1101BRU1"
     },
     {
      "price": 102,
@@ -2436,7 +2598,8 @@
      "from": "RAK",
      "to": "BRU",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RAK0801BRU1"
     }
    ],
    "rt": [
@@ -2454,6 +2617,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1002RAK18021",
      "ret": "2027-02-18",
      "ret_fr": "18 février",
      "gap": 8
@@ -2472,6 +2636,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1302RAK18021",
      "ret": "2027-02-18",
      "ret_fr": "18 février",
      "gap": 5
@@ -2490,6 +2655,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL0901RAK16011",
      "ret": "2027-01-16",
      "ret_fr": "16 janvier",
      "gap": 7
@@ -2508,6 +2674,7 @@
      "ret_stops": 1,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU1702RAK21021",
      "ret": "2027-02-21",
      "ret_fr": "21 février",
      "gap": 4
@@ -2526,6 +2693,7 @@
      "ret_stops": 1,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU1802RAK21021",
      "ret": "2027-02-21",
      "ret_fr": "21 février",
      "gap": 3
@@ -2544,6 +2712,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU2812RAK31121",
      "ret": "2026-12-31",
      "ret_fr": "31 décembre",
      "gap": 3
@@ -2562,7 +2731,8 @@
        "from": "CRL",
        "to": "RAK",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=CRL0101RAK1"
       },
       "retour": {
        "price": 68,
@@ -2574,7 +2744,8 @@
        "from": "RAK",
        "to": "BRU",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=RAK1001BRU1"
       },
       "total": 106,
       "gap": 9
@@ -2593,6 +2764,7 @@
       "ret_stops": 0,
       "ret_to": "CRL",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=CRL1002RAK18021",
       "ret": "2027-02-18",
       "ret_fr": "18 février",
       "gap": 8
@@ -2610,7 +2782,8 @@
        "from": "CRL",
        "to": "RAK",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=CRL3112RAK1"
       },
       "retour": {
        "price": 80,
@@ -2622,7 +2795,8 @@
        "from": "RAK",
        "to": "BRU",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=RAK1101BRU1"
       },
       "total": 131,
       "gap": 11
@@ -2641,7 +2815,8 @@
        "from": "CRL",
        "to": "RAK",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=CRL1401RAK1"
       },
       "retour": {
        "price": 53,
@@ -2653,7 +2828,8 @@
        "from": "RAK",
        "to": "BRU",
        "stops": 1,
-       "chg": true
+       "chg": true,
+       "live": "/resultats.html?flightSearch=RAK2702BRU1"
       },
       "total": 99,
       "gap": 44
@@ -2672,7 +2848,8 @@
      "from": "CRL",
      "to": "RAK",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0701RAK1"
     },
     "BRU": {
      "price": 43,
@@ -2684,7 +2861,8 @@
      "from": "BRU",
      "to": "RAK",
      "stops": 1,
-     "chg": true
+     "chg": true,
+     "live": "/resultats.html?flightSearch=BRU1201RAK1"
     }
    },
    "out_m": {
@@ -2698,7 +2876,8 @@
      "from": "CRL",
      "to": "RAK",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0701RAK1"
     },
     "2026-12": {
      "price": 51,
@@ -2710,7 +2889,8 @@
      "from": "CRL",
      "to": "RAK",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL3112RAK1"
     },
     "2027-03": {
      "price": 62,
@@ -2722,7 +2902,8 @@
      "from": "CRL",
      "to": "RAK",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1703RAK1"
     }
    },
    "ret_m": {
@@ -2736,7 +2917,8 @@
      "from": "RAK",
      "to": "BRU",
      "stops": 1,
-     "chg": true
+     "chg": true,
+     "live": "/resultats.html?flightSearch=RAK2702BRU1"
     },
     "2027-03": {
      "price": 53,
@@ -2748,7 +2930,8 @@
      "from": "RAK",
      "to": "BRU",
      "stops": 1,
-     "chg": true
+     "chg": true,
+     "live": "/resultats.html?flightSearch=RAK0303BRU1"
     },
     "2027-01": {
      "price": 68,
@@ -2760,7 +2943,8 @@
      "from": "RAK",
      "to": "BRU",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RAK1001BRU1"
     },
     "2026-12": {
      "price": 124,
@@ -2772,7 +2956,8 @@
      "from": "RAK",
      "to": "CRL",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RAK3112CRL1"
     }
    },
    "rt_m": {
@@ -2790,6 +2975,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1002RAK18021",
      "ret": "2027-02-18",
      "ret_fr": "18 février",
      "gap": 8
@@ -2808,6 +2994,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL0901RAK16011",
      "ret": "2027-01-16",
      "ret_fr": "16 janvier",
      "gap": 7
@@ -2826,6 +3013,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU2812RAK31121",
      "ret": "2026-12-31",
      "ret_fr": "31 décembre",
      "gap": 3
@@ -2852,7 +3040,8 @@
      "from": "CRL",
      "to": "FEZ",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0301FEZ1"
     },
     {
      "price": 47,
@@ -2864,7 +3053,8 @@
      "from": "CRL",
      "to": "FEZ",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0101FEZ1"
     },
     {
      "price": 81,
@@ -2876,7 +3066,8 @@
      "from": "BRU",
      "to": "FEZ",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU3112FEZ1"
     },
     {
      "price": 84,
@@ -2888,7 +3079,8 @@
      "from": "CRL",
      "to": "FEZ",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0201FEZ1"
     },
     {
      "price": 113,
@@ -2900,7 +3092,8 @@
      "from": "CRL",
      "to": "FEZ",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL3012FEZ1"
     }
    ],
    "ret": [
@@ -2914,7 +3107,8 @@
      "from": "FEZ",
      "to": "CRL",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=FEZ0801CRL1"
     },
     {
      "price": 131,
@@ -2926,7 +3120,8 @@
      "from": "FEZ",
      "to": "BRU",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=FEZ3012BRU1"
     }
    ],
    "rt": [
@@ -2944,6 +3139,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1402FEZ19021",
      "ret": "2027-02-19",
      "ret_fr": "19 février",
      "gap": 5
@@ -2962,6 +3158,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1301FEZ20011",
      "ret": "2027-01-20",
      "ret_fr": "20 janvier",
      "gap": 7
@@ -2980,6 +3177,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL2104FEZ01051",
      "ret": "2027-05-01",
      "ret_fr": "1 mai",
      "gap": 10
@@ -2998,6 +3196,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL2812FEZ31121",
      "ret": "2026-12-31",
      "ret_fr": "31 décembre",
      "gap": 3
@@ -3016,7 +3215,8 @@
        "from": "CRL",
        "to": "FEZ",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=CRL0301FEZ1"
       },
       "retour": {
        "price": 120,
@@ -3028,7 +3228,8 @@
        "from": "FEZ",
        "to": "CRL",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=FEZ0801CRL1"
       },
       "total": 155,
       "gap": 5
@@ -3047,6 +3248,7 @@
       "ret_stops": 0,
       "ret_to": "CRL",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=CRL1402FEZ19021",
       "ret": "2027-02-19",
       "ret_fr": "19 février",
       "gap": 5
@@ -3064,7 +3266,8 @@
      "from": "CRL",
      "to": "FEZ",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0301FEZ1"
     },
     "BRU": {
      "price": 81,
@@ -3076,7 +3279,8 @@
      "from": "BRU",
      "to": "FEZ",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU3112FEZ1"
     }
    },
    "out_m": {
@@ -3090,7 +3294,8 @@
      "from": "CRL",
      "to": "FEZ",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0301FEZ1"
     },
     "2026-12": {
      "price": 81,
@@ -3102,7 +3307,8 @@
      "from": "BRU",
      "to": "FEZ",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU3112FEZ1"
     }
    },
    "ret_m": {
@@ -3116,7 +3322,8 @@
      "from": "FEZ",
      "to": "CRL",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=FEZ0801CRL1"
     },
     "2026-12": {
      "price": 131,
@@ -3128,7 +3335,8 @@
      "from": "FEZ",
      "to": "BRU",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=FEZ3012BRU1"
     }
    },
    "rt_m": {
@@ -3146,6 +3354,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1402FEZ19021",
      "ret": "2027-02-19",
      "ret_fr": "19 février",
      "gap": 5
@@ -3164,6 +3373,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1301FEZ20011",
      "ret": "2027-01-20",
      "ret_fr": "20 janvier",
      "gap": 7
@@ -3182,6 +3392,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL2104FEZ01051",
      "ret": "2027-05-01",
      "ret_fr": "1 mai",
      "gap": 10
@@ -3200,6 +3411,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL2812FEZ31121",
      "ret": "2026-12-31",
      "ret_fr": "31 décembre",
      "gap": 3
@@ -3224,7 +3436,8 @@
      "from": "CRL",
      "to": "AGA",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL3112AGA1"
     },
     {
      "price": 37,
@@ -3236,7 +3449,8 @@
      "from": "CRL",
      "to": "AGA",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1102AGA1"
     },
     {
      "price": 39,
@@ -3248,7 +3462,8 @@
      "from": "CRL",
      "to": "AGA",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0401AGA1"
     },
     {
      "price": 48,
@@ -3260,7 +3475,8 @@
      "from": "BRU",
      "to": "AGA",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU1901AGA1"
     },
     {
      "price": 50,
@@ -3272,7 +3488,8 @@
      "from": "CRL",
      "to": "AGA",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1201AGA1"
     },
     {
      "price": 51,
@@ -3284,7 +3501,8 @@
      "from": "CRL",
      "to": "AGA",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL2702AGA1"
     }
    ],
    "ret": [
@@ -3298,7 +3516,8 @@
      "from": "AGA",
      "to": "CRL",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=AGA2202CRL1"
     },
     {
      "price": 44,
@@ -3310,7 +3529,8 @@
      "from": "AGA",
      "to": "CRL",
      "stops": 1,
-     "chg": true
+     "chg": true,
+     "live": "/resultats.html?flightSearch=AGA2301CRL1"
     },
     {
      "price": 52,
@@ -3322,7 +3542,8 @@
      "from": "AGA",
      "to": "CRL",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=AGA2101CRL1"
     },
     {
      "price": 144,
@@ -3334,7 +3555,8 @@
      "from": "AGA",
      "to": "BRU",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=AGA0601BRU1"
     },
     {
      "price": 185,
@@ -3346,7 +3568,8 @@
      "from": "AGA",
      "to": "CRL",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=AGA0401CRL1"
     }
    ],
    "rt": [
@@ -3364,6 +3587,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1202AGA21021",
      "ret": "2027-02-21",
      "ret_fr": "21 février",
      "gap": 9
@@ -3382,6 +3606,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1502AGA22021",
      "ret": "2027-02-22",
      "ret_fr": "22 février",
      "gap": 7
@@ -3400,6 +3625,7 @@
      "ret_stops": 1,
      "ret_to": "CRL",
      "ret_chg": true,
+     "live": "/resultats.html?flightSearch=CRL1703AGA20031",
      "ret": "2027-03-20",
      "ret_fr": "20 mars",
      "gap": 3
@@ -3418,6 +3644,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": true,
+     "live": "/resultats.html?flightSearch=CRL2903AGA10041",
      "ret": "2027-04-10",
      "ret_fr": "10 avril",
      "gap": 12
@@ -3436,7 +3663,8 @@
        "from": "BRU",
        "to": "AGA",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=BRU1901AGA1"
       },
       "retour": {
        "price": 44,
@@ -3448,7 +3676,8 @@
        "from": "AGA",
        "to": "CRL",
        "stops": 1,
-       "chg": true
+       "chg": true,
+       "live": "/resultats.html?flightSearch=AGA2301CRL1"
       },
       "total": 92,
       "gap": 4
@@ -3467,6 +3696,7 @@
       "ret_stops": 0,
       "ret_to": "CRL",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=CRL1202AGA21021",
       "ret": "2027-02-21",
       "ret_fr": "21 février",
       "gap": 9
@@ -3484,7 +3714,8 @@
        "from": "CRL",
        "to": "AGA",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=CRL1102AGA1"
       },
       "retour": {
        "price": 38,
@@ -3496,7 +3727,8 @@
        "from": "AGA",
        "to": "CRL",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=AGA2202CRL1"
       },
       "total": 75,
       "gap": 11
@@ -3515,6 +3747,7 @@
       "ret_stops": 1,
       "ret_to": "BRU",
       "ret_chg": true,
+      "live": "/resultats.html?flightSearch=CRL2903AGA10041",
       "ret": "2027-04-10",
       "ret_fr": "10 avril",
       "gap": 12
@@ -3532,7 +3765,8 @@
        "from": "CRL",
        "to": "AGA",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=CRL3112AGA1"
       },
       "retour": {
        "price": 44,
@@ -3544,7 +3778,8 @@
        "from": "AGA",
        "to": "CRL",
        "stops": 1,
-       "chg": true
+       "chg": true,
+       "live": "/resultats.html?flightSearch=AGA2301CRL1"
       },
       "total": 80,
       "gap": 23
@@ -3563,7 +3798,8 @@
      "from": "CRL",
      "to": "AGA",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL3112AGA1"
     },
     "BRU": {
      "price": 48,
@@ -3575,7 +3811,8 @@
      "from": "BRU",
      "to": "AGA",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU1901AGA1"
     }
    },
    "out_m": {
@@ -3589,7 +3826,8 @@
      "from": "CRL",
      "to": "AGA",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL3112AGA1"
     },
     "2027-02": {
      "price": 37,
@@ -3601,7 +3839,8 @@
      "from": "CRL",
      "to": "AGA",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1102AGA1"
     },
     "2027-01": {
      "price": 39,
@@ -3613,7 +3852,8 @@
      "from": "CRL",
      "to": "AGA",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0401AGA1"
     }
    },
    "ret_m": {
@@ -3627,7 +3867,8 @@
      "from": "AGA",
      "to": "CRL",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=AGA2202CRL1"
     },
     "2027-01": {
      "price": 44,
@@ -3639,7 +3880,8 @@
      "from": "AGA",
      "to": "CRL",
      "stops": 1,
-     "chg": true
+     "chg": true,
+     "live": "/resultats.html?flightSearch=AGA2301CRL1"
     }
    },
    "rt_m": {
@@ -3657,6 +3899,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1202AGA21021",
      "ret": "2027-02-21",
      "ret_fr": "21 février",
      "gap": 9
@@ -3675,6 +3918,7 @@
      "ret_stops": 1,
      "ret_to": "CRL",
      "ret_chg": true,
+     "live": "/resultats.html?flightSearch=CRL1703AGA20031",
      "ret": "2027-03-20",
      "ret_fr": "20 mars",
      "gap": 3
@@ -3699,7 +3943,8 @@
      "from": "CRL",
      "to": "RBA",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1801RBA1"
     },
     {
      "price": 52,
@@ -3711,7 +3956,8 @@
      "from": "CRL",
      "to": "RBA",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0302RBA1"
     },
     {
      "price": 56,
@@ -3723,7 +3969,8 @@
      "from": "CRL",
      "to": "RBA",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL3112RBA1"
     },
     {
      "price": 79,
@@ -3735,7 +3982,8 @@
      "from": "CRL",
      "to": "RBA",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0502RBA1"
     },
     {
      "price": 82,
@@ -3747,7 +3995,8 @@
      "from": "BRU",
      "to": "RBA",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU3012RBA1"
     },
     {
      "price": 83,
@@ -3759,7 +4008,8 @@
      "from": "CRL",
      "to": "RBA",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL2912RBA1"
     }
    ],
    "ret": [
@@ -3773,7 +4023,8 @@
      "from": "RBA",
      "to": "CRL",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RBA2501CRL1"
     },
     {
      "price": 69,
@@ -3785,7 +4036,8 @@
      "from": "RBA",
      "to": "CRL",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RBA1201CRL1"
     },
     {
      "price": 104,
@@ -3797,7 +4049,8 @@
      "from": "RBA",
      "to": "BRU",
      "stops": 2,
-     "chg": true
+     "chg": true,
+     "live": "/resultats.html?flightSearch=RBA0801BRU1"
     },
     {
      "price": 161,
@@ -3809,7 +4062,8 @@
      "from": "RBA",
      "to": "CRL",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RBA2912CRL1"
     },
     {
      "price": 173,
@@ -3821,7 +4075,8 @@
      "from": "RBA",
      "to": "BRU",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RBA2712BRU1"
     },
     {
      "price": 253,
@@ -3833,7 +4088,8 @@
      "from": "RBA",
      "to": "BRU",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RBA0401BRU1"
     }
    ],
    "rt": [
@@ -3851,6 +4107,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL0602RBA09021",
      "ret": "2027-02-09",
      "ret_fr": "9 février",
      "gap": 3
@@ -3869,6 +4126,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": true,
+     "live": "/resultats.html?flightSearch=CRL0403RBA10031",
      "ret": "2027-03-10",
      "ret_fr": "10 mars",
      "gap": 6
@@ -3887,6 +4145,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL0502RBA11021",
      "ret": "2027-02-11",
      "ret_fr": "11 février",
      "gap": 6
@@ -3905,6 +4164,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": true,
+     "live": "/resultats.html?flightSearch=BRU2901RBA01021",
      "ret": "2027-02-01",
      "ret_fr": "1 février",
      "gap": 3
@@ -3923,6 +4183,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL0101RBA11011",
      "ret": "2027-01-11",
      "ret_fr": "11 janvier",
      "gap": 10
@@ -3941,6 +4202,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1005RBA18051",
      "ret": "2027-05-18",
      "ret_fr": "18 mai",
      "gap": 8
@@ -3959,7 +4221,8 @@
        "from": "CRL",
        "to": "RBA",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=CRL1801RBA1"
       },
       "retour": {
        "price": 52,
@@ -3971,7 +4234,8 @@
        "from": "RBA",
        "to": "CRL",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=RBA2501CRL1"
       },
       "total": 80,
       "gap": 7
@@ -3990,6 +4254,7 @@
       "ret_stops": 1,
       "ret_to": "BRU",
       "ret_chg": true,
+      "live": "/resultats.html?flightSearch=CRL0403RBA10031",
       "ret": "2027-03-10",
       "ret_fr": "10 mars",
       "gap": 6
@@ -4007,7 +4272,8 @@
        "from": "CRL",
        "to": "RBA",
        "stops": 1,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=CRL3112RBA1"
       },
       "retour": {
        "price": 69,
@@ -4019,7 +4285,8 @@
        "from": "RBA",
        "to": "CRL",
        "stops": 1,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=RBA1201CRL1"
       },
       "total": 125,
       "gap": 12
@@ -4038,7 +4305,8 @@
        "from": "CRL",
        "to": "RBA",
        "stops": 1,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=CRL3112RBA1"
       },
       "retour": {
        "price": 52,
@@ -4050,7 +4318,8 @@
        "from": "RBA",
        "to": "CRL",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=RBA2501CRL1"
       },
       "total": 108,
       "gap": 25
@@ -4069,7 +4338,8 @@
      "from": "CRL",
      "to": "RBA",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1801RBA1"
     },
     "BRU": {
      "price": 82,
@@ -4081,7 +4351,8 @@
      "from": "BRU",
      "to": "RBA",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU3012RBA1"
     }
    },
    "out_m": {
@@ -4095,7 +4366,8 @@
      "from": "CRL",
      "to": "RBA",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1801RBA1"
     },
     "2027-02": {
      "price": 52,
@@ -4107,7 +4379,8 @@
      "from": "CRL",
      "to": "RBA",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0302RBA1"
     },
     "2026-12": {
      "price": 56,
@@ -4119,7 +4392,8 @@
      "from": "CRL",
      "to": "RBA",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL3112RBA1"
     }
    },
    "ret_m": {
@@ -4133,7 +4407,8 @@
      "from": "RBA",
      "to": "CRL",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RBA2501CRL1"
     },
     "2026-12": {
      "price": 161,
@@ -4145,7 +4420,8 @@
      "from": "RBA",
      "to": "CRL",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RBA2912CRL1"
     }
    },
    "rt_m": {
@@ -4163,6 +4439,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL0602RBA09021",
      "ret": "2027-02-09",
      "ret_fr": "9 février",
      "gap": 3
@@ -4181,6 +4458,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": true,
+     "live": "/resultats.html?flightSearch=CRL0403RBA10031",
      "ret": "2027-03-10",
      "ret_fr": "10 mars",
      "gap": 6
@@ -4199,6 +4477,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": true,
+     "live": "/resultats.html?flightSearch=BRU2901RBA01021",
      "ret": "2027-02-01",
      "ret_fr": "1 février",
      "gap": 3
@@ -4217,6 +4496,7 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1005RBA18051",
      "ret": "2027-05-18",
      "ret_fr": "18 mai",
      "gap": 8
@@ -4235,6 +4515,7 @@
      "ret_stops": 1,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU2812RBA31121",
      "ret": "2026-12-31",
      "ret_fr": "31 décembre",
      "gap": 3
@@ -4260,7 +4541,8 @@
      "from": "BRU",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU1501ALG1"
     },
     {
      "price": 88,
@@ -4272,7 +4554,8 @@
      "from": "BRU",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU2901ALG1"
     },
     {
      "price": 103,
@@ -4284,7 +4567,8 @@
      "from": "CRL",
      "to": "ALG",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL3001ALG1"
     },
     {
      "price": 135,
@@ -4296,7 +4580,8 @@
      "from": "BRU",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU2812ALG1"
     }
    ],
    "ret": [
@@ -4310,7 +4595,8 @@
      "from": "ALG",
      "to": "CRL",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ALG2303CRL1"
     },
     {
      "price": 117,
@@ -4322,7 +4608,8 @@
      "from": "ALG",
      "to": "BRU",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ALG3012BRU1"
     }
    ],
    "rt": [
@@ -4340,6 +4627,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU2603ALG04041",
      "ret": "2027-04-04",
      "ret_fr": "4 avril",
      "gap": 9
@@ -4358,6 +4646,7 @@
      "ret_stops": 1,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU2912ALG02011",
      "ret": "2027-01-02",
      "ret_fr": "2 janvier",
      "gap": 4
@@ -4380,6 +4669,7 @@
       "ret_stops": 1,
       "ret_to": "BRU",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=BRU2603ALG04041",
       "ret": "2027-04-04",
       "ret_fr": "4 avril",
       "gap": 9
@@ -4397,7 +4687,8 @@
      "from": "BRU",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU1501ALG1"
     },
     "CRL": {
      "price": 103,
@@ -4409,7 +4700,8 @@
      "from": "CRL",
      "to": "ALG",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL3001ALG1"
     }
    },
    "out_m": {
@@ -4423,7 +4715,8 @@
      "from": "BRU",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU1501ALG1"
     },
     "2026-12": {
      "price": 135,
@@ -4435,7 +4728,8 @@
      "from": "BRU",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU2812ALG1"
     }
    },
    "ret_m": {
@@ -4449,7 +4743,8 @@
      "from": "ALG",
      "to": "CRL",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ALG2303CRL1"
     },
     "2026-12": {
      "price": 117,
@@ -4461,7 +4756,8 @@
      "from": "ALG",
      "to": "BRU",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ALG3012BRU1"
     }
    },
    "rt_m": {
@@ -4479,6 +4775,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU2603ALG04041",
      "ret": "2027-04-04",
      "ret_fr": "4 avril",
      "gap": 9
@@ -4497,6 +4794,7 @@
      "ret_stops": 1,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU2912ALG02011",
      "ret": "2027-01-02",
      "ret_fr": "2 janvier",
      "gap": 4
@@ -4520,7 +4818,8 @@
      "from": "BRU",
      "to": "ORN",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU1101ORN1"
     },
     {
      "price": 119,
@@ -4532,7 +4831,8 @@
      "from": "BRU",
      "to": "ORN",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU2901ORN1"
     }
    ],
    "ret": [],
@@ -4551,6 +4851,7 @@
      "ret_stops": 2,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1301ORN24011",
      "ret": "2027-01-24",
      "ret_fr": "24 janvier",
      "gap": 11
@@ -4569,6 +4870,7 @@
      "ret_stops": 1,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU3112ORN07011",
      "ret": "2027-01-07",
      "ret_fr": "7 janvier",
      "gap": 7
@@ -4591,6 +4893,7 @@
       "ret_stops": 1,
       "ret_to": "CRL",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=BRU3112ORN07011",
       "ret": "2027-01-07",
       "ret_fr": "7 janvier",
       "gap": 7
@@ -4612,6 +4915,7 @@
       "ret_stops": 2,
       "ret_to": "CRL",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=CRL1301ORN24011",
       "ret": "2027-01-24",
       "ret_fr": "24 janvier",
       "gap": 11
@@ -4629,7 +4933,8 @@
      "from": "BRU",
      "to": "ORN",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU1101ORN1"
     }
    },
    "out_m": {
@@ -4643,7 +4948,8 @@
      "from": "BRU",
      "to": "ORN",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU1101ORN1"
     }
    },
    "ret_m": {},
@@ -4662,6 +4968,7 @@
      "ret_stops": 2,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1301ORN24011",
      "ret": "2027-01-24",
      "ret_fr": "24 janvier",
      "gap": 11
@@ -4680,6 +4987,7 @@
      "ret_stops": 1,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU3112ORN07011",
      "ret": "2027-01-07",
      "ret_fr": "7 janvier",
      "gap": 7
@@ -4729,7 +5037,8 @@
      "from": "BRU",
      "to": "TUN",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU1101TUN1"
     },
     {
      "price": 98,
@@ -4741,7 +5050,8 @@
      "from": "BRU",
      "to": "TUN",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU1301TUN1"
     },
     {
      "price": 101,
@@ -4753,7 +5063,8 @@
      "from": "BRU",
      "to": "TUN",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU1401TUN1"
     },
     {
      "price": 174,
@@ -4765,7 +5076,8 @@
      "from": "CRL",
      "to": "TUN",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL3012TUN1"
     },
     {
      "price": 206,
@@ -4777,7 +5089,8 @@
      "from": "BRU",
      "to": "TUN",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU2712TUN1"
     },
     {
      "price": 221,
@@ -4789,7 +5102,8 @@
      "from": "BRU",
      "to": "TUN",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU2812TUN1"
     }
    ],
    "ret": [
@@ -4803,7 +5117,8 @@
      "from": "TUN",
      "to": "BRU",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=TUN0103BRU1"
     },
     {
      "price": 80,
@@ -4815,7 +5130,8 @@
      "from": "TUN",
      "to": "CRL",
      "stops": 1,
-     "chg": true
+     "chg": true,
+     "live": "/resultats.html?flightSearch=TUN3001CRL1"
     },
     {
      "price": 90,
@@ -4827,7 +5143,8 @@
      "from": "TUN",
      "to": "CRL",
      "stops": 1,
-     "chg": true
+     "chg": true,
+     "live": "/resultats.html?flightSearch=TUN3101CRL1"
     },
     {
      "price": 154,
@@ -4839,7 +5156,8 @@
      "from": "TUN",
      "to": "BRU",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=TUN0801BRU1"
     },
     {
      "price": 158,
@@ -4851,7 +5169,8 @@
      "from": "TUN",
      "to": "BRU",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=TUN3112BRU1"
     },
     {
      "price": 170,
@@ -4863,7 +5182,8 @@
      "from": "TUN",
      "to": "BRU",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=TUN3012BRU1"
     }
    ],
    "rt": [
@@ -4881,6 +5201,7 @@
      "ret_stops": 0,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU0202TUN09021",
      "ret": "2027-02-09",
      "ret_fr": "9 février",
      "gap": 7
@@ -4899,6 +5220,7 @@
      "ret_stops": 0,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU1101TUN17011",
      "ret": "2027-01-17",
      "ret_fr": "17 janvier",
      "gap": 6
@@ -4917,6 +5239,7 @@
      "ret_stops": 0,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU1101TUN15011",
      "ret": "2027-01-15",
      "ret_fr": "15 janvier",
      "gap": 4
@@ -4935,6 +5258,7 @@
      "ret_stops": 0,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU2101TUN16031",
      "ret": "2027-03-16",
      "ret_fr": "16 mars",
      "gap": 54
@@ -4953,6 +5277,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU1601TUN15031",
      "ret": "2027-03-15",
      "ret_fr": "15 mars",
      "gap": 58
@@ -4971,7 +5296,8 @@
        "from": "CRL",
        "to": "TUN",
        "stops": 1,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=CRL3012TUN1"
       },
       "retour": {
        "price": 154,
@@ -4983,7 +5309,8 @@
        "from": "TUN",
        "to": "BRU",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=TUN0801BRU1"
       },
       "total": 328,
       "gap": 9
@@ -5002,6 +5329,7 @@
       "ret_stops": 0,
       "ret_to": "BRU",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=BRU0202TUN09021",
       "ret": "2027-02-09",
       "ret_fr": "9 février",
       "gap": 7
@@ -5019,7 +5347,8 @@
        "from": "BRU",
        "to": "TUN",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=BRU1101TUN1"
       },
       "retour": {
        "price": 80,
@@ -5031,7 +5360,8 @@
        "from": "TUN",
        "to": "CRL",
        "stops": 1,
-       "chg": true
+       "chg": true,
+       "live": "/resultats.html?flightSearch=TUN3001CRL1"
       },
       "total": 159,
       "gap": 19
@@ -5050,7 +5380,8 @@
        "from": "CRL",
        "to": "TUN",
        "stops": 1,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=CRL3012TUN1"
       },
       "retour": {
        "price": 80,
@@ -5062,7 +5393,8 @@
        "from": "TUN",
        "to": "CRL",
        "stops": 1,
-       "chg": true
+       "chg": true,
+       "live": "/resultats.html?flightSearch=TUN3001CRL1"
       },
       "total": 254,
       "gap": 31
@@ -5081,7 +5413,8 @@
      "from": "BRU",
      "to": "TUN",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU1101TUN1"
     },
     "CRL": {
      "price": 174,
@@ -5093,7 +5426,8 @@
      "from": "CRL",
      "to": "TUN",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL3012TUN1"
     }
    },
    "out_m": {
@@ -5107,7 +5441,8 @@
      "from": "BRU",
      "to": "TUN",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU1101TUN1"
     },
     "2026-12": {
      "price": 174,
@@ -5119,7 +5454,8 @@
      "from": "CRL",
      "to": "TUN",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL3012TUN1"
     }
    },
    "ret_m": {
@@ -5133,7 +5469,8 @@
      "from": "TUN",
      "to": "BRU",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=TUN0103BRU1"
     },
     "2027-01": {
      "price": 80,
@@ -5145,7 +5482,8 @@
      "from": "TUN",
      "to": "CRL",
      "stops": 1,
-     "chg": true
+     "chg": true,
+     "live": "/resultats.html?flightSearch=TUN3001CRL1"
     },
     "2026-12": {
      "price": 158,
@@ -5157,7 +5495,8 @@
      "from": "TUN",
      "to": "BRU",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=TUN3112BRU1"
     }
    },
    "rt_m": {
@@ -5175,6 +5514,7 @@
      "ret_stops": 0,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU0202TUN09021",
      "ret": "2027-02-09",
      "ret_fr": "9 février",
      "gap": 7
@@ -5193,6 +5533,7 @@
      "ret_stops": 0,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU1101TUN17011",
      "ret": "2027-01-17",
      "ret_fr": "17 janvier",
      "gap": 6
@@ -5217,7 +5558,8 @@
      "from": "BRU",
      "to": "DJE",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU0201DJE1"
     },
     {
      "price": 160,
@@ -5229,7 +5571,8 @@
      "from": "BRU",
      "to": "DJE",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU1601DJE1"
     },
     {
      "price": 192,
@@ -5241,7 +5584,8 @@
      "from": "CRL",
      "to": "DJE",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL2912DJE1"
     }
    ],
    "ret": [
@@ -5255,7 +5599,8 @@
      "from": "DJE",
      "to": "BRU",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=DJE2912BRU1"
     },
     {
      "price": 305,
@@ -5267,7 +5612,8 @@
      "from": "DJE",
      "to": "CRL",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=DJE0301CRL1"
     },
     {
      "price": 328,
@@ -5279,7 +5625,8 @@
      "from": "DJE",
      "to": "CRL",
      "stops": 3,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=DJE0101CRL1"
     }
    ],
    "rt": [],
@@ -5296,7 +5643,8 @@
        "from": "CRL",
        "to": "DJE",
        "stops": 1,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=CRL2912DJE1"
       },
       "retour": {
        "price": 305,
@@ -5308,7 +5656,8 @@
        "from": "DJE",
        "to": "CRL",
        "stops": 1,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=DJE0301CRL1"
       },
       "total": 497,
       "gap": 5
@@ -5327,7 +5676,8 @@
      "from": "BRU",
      "to": "DJE",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU0201DJE1"
     },
     "CRL": {
      "price": 192,
@@ -5339,7 +5689,8 @@
      "from": "CRL",
      "to": "DJE",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL2912DJE1"
     }
    },
    "out_m": {
@@ -5353,7 +5704,8 @@
      "from": "BRU",
      "to": "DJE",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU0201DJE1"
     },
     "2026-12": {
      "price": 192,
@@ -5365,7 +5717,8 @@
      "from": "CRL",
      "to": "DJE",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL2912DJE1"
     }
    },
    "ret_m": {
@@ -5379,7 +5732,8 @@
      "from": "DJE",
      "to": "BRU",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=DJE2912BRU1"
     },
     "2027-01": {
      "price": 305,
@@ -5391,7 +5745,8 @@
      "from": "DJE",
      "to": "CRL",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=DJE0301CRL1"
     }
    },
    "rt_m": {},
@@ -5414,7 +5769,8 @@
      "from": "CRL",
      "to": "JED",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0401JED1"
     },
     {
      "price": 159,
@@ -5426,7 +5782,8 @@
      "from": "CRL",
      "to": "JED",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0501JED1"
     },
     {
      "price": 161,
@@ -5438,7 +5795,8 @@
      "from": "CRL",
      "to": "JED",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0601JED1"
     },
     {
      "price": 162,
@@ -5450,7 +5808,8 @@
      "from": "CRL",
      "to": "JED",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0801JED1"
     },
     {
      "price": 167,
@@ -5462,7 +5821,8 @@
      "from": "CRL",
      "to": "JED",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1802JED1"
     },
     {
      "price": 195,
@@ -5474,7 +5834,8 @@
      "from": "BRU",
      "to": "JED",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU0203JED1"
     }
    ],
    "ret": [
@@ -5488,7 +5849,8 @@
      "from": "JED",
      "to": "BRU",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=JED1401BRU1"
     },
     {
      "price": 229,
@@ -5500,7 +5862,8 @@
      "from": "JED",
      "to": "CRL",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=JED1403CRL1"
     },
     {
      "price": 230,
@@ -5512,7 +5875,8 @@
      "from": "JED",
      "to": "CRL",
      "stops": 2,
-     "chg": true
+     "chg": true,
+     "live": "/resultats.html?flightSearch=JED1303CRL1"
     },
     {
      "price": 234,
@@ -5524,7 +5888,8 @@
      "from": "JED",
      "to": "BRU",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=JED1101BRU1"
     },
     {
      "price": 293,
@@ -5536,7 +5901,8 @@
      "from": "JED",
      "to": "BRU",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=JED1203BRU1"
     },
     {
      "price": 297,
@@ -5548,7 +5914,8 @@
      "from": "JED",
      "to": "CRL",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=JED3112CRL1"
     }
    ],
    "rt": [
@@ -5566,6 +5933,7 @@
      "ret_stops": 1,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU3101JED08021",
      "ret": "2027-02-08",
      "ret_fr": "8 février",
      "gap": 8
@@ -5584,6 +5952,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU1002JED18021",
      "ret": "2027-02-18",
      "ret_fr": "18 février",
      "gap": 8
@@ -5602,6 +5971,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL0502JED13021",
      "ret": "2027-02-13",
      "ret_fr": "13 février",
      "gap": 8
@@ -5620,6 +5990,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU0202JED07021",
      "ret": "2027-02-07",
      "ret_fr": "7 février",
      "gap": 5
@@ -5638,6 +6009,7 @@
      "ret_stops": 2,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL3012JED12011",
      "ret": "2027-01-12",
      "ret_fr": "12 janvier",
      "gap": 13
@@ -5656,6 +6028,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU0102JED09021",
      "ret": "2027-02-09",
      "ret_fr": "9 février",
      "gap": 8
@@ -5674,7 +6047,8 @@
        "from": "CRL",
        "to": "JED",
        "stops": 2,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=CRL0401JED1"
       },
       "retour": {
        "price": 187,
@@ -5686,7 +6060,8 @@
        "from": "JED",
        "to": "BRU",
        "stops": 1,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=JED1401BRU1"
       },
       "total": 341,
       "gap": 10
@@ -5705,6 +6080,7 @@
       "ret_stops": 1,
       "ret_to": "CRL",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=BRU3101JED08021",
       "ret": "2027-02-08",
       "ret_fr": "8 février",
       "gap": 8
@@ -5722,7 +6098,8 @@
        "from": "BRU",
        "to": "JED",
        "stops": 2,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=BRU2912JED1"
       },
       "retour": {
        "price": 187,
@@ -5734,7 +6111,8 @@
        "from": "JED",
        "to": "BRU",
        "stops": 1,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=JED1401BRU1"
       },
       "total": 409,
       "gap": 16
@@ -5753,6 +6131,7 @@
       "ret_stops": 2,
       "ret_to": "BRU",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=CRL3012JED12011",
       "ret": "2027-01-12",
       "ret_fr": "12 janvier",
       "gap": 13
@@ -5770,7 +6149,8 @@
        "from": "CRL",
        "to": "JED",
        "stops": 2,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=CRL1802JED1"
       },
       "retour": {
        "price": 229,
@@ -5782,7 +6162,8 @@
        "from": "JED",
        "to": "CRL",
        "stops": 2,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=JED1403CRL1"
       },
       "total": 396,
       "gap": 24
@@ -5801,7 +6182,8 @@
      "from": "CRL",
      "to": "JED",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0401JED1"
     },
     "BRU": {
      "price": 195,
@@ -5813,7 +6195,8 @@
      "from": "BRU",
      "to": "JED",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU0203JED1"
     }
    },
    "out_m": {
@@ -5827,7 +6210,8 @@
      "from": "CRL",
      "to": "JED",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL0401JED1"
     },
     "2027-02": {
      "price": 167,
@@ -5839,7 +6223,8 @@
      "from": "CRL",
      "to": "JED",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1802JED1"
     },
     "2027-03": {
      "price": 195,
@@ -5851,7 +6236,8 @@
      "from": "BRU",
      "to": "JED",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU0203JED1"
     },
     "2026-12": {
      "price": 222,
@@ -5863,7 +6249,8 @@
      "from": "BRU",
      "to": "JED",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU2912JED1"
     }
    },
    "ret_m": {
@@ -5877,7 +6264,8 @@
      "from": "JED",
      "to": "BRU",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=JED1401BRU1"
     },
     "2027-03": {
      "price": 229,
@@ -5889,7 +6277,8 @@
      "from": "JED",
      "to": "CRL",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=JED1403CRL1"
     },
     "2026-12": {
      "price": 297,
@@ -5901,7 +6290,8 @@
      "from": "JED",
      "to": "CRL",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=JED3112CRL1"
     }
    },
    "rt_m": {
@@ -5919,6 +6309,7 @@
      "ret_stops": 1,
      "ret_to": "CRL",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU3101JED08021",
      "ret": "2027-02-08",
      "ret_fr": "8 février",
      "gap": 8
@@ -5937,6 +6328,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU1002JED18021",
      "ret": "2027-02-18",
      "ret_fr": "18 février",
      "gap": 8
@@ -5955,6 +6347,7 @@
      "ret_stops": 2,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL3012JED12011",
      "ret": "2027-01-12",
      "ret_fr": "12 janvier",
      "gap": 13
@@ -5973,6 +6366,7 @@
      "ret_stops": 2,
      "ret_to": "CRL",
      "ret_chg": true,
+     "live": "/resultats.html?flightSearch=BRU0303JED13031",
      "ret": "2027-03-13",
      "ret_fr": "13 mars",
      "gap": 10
@@ -5996,7 +6390,8 @@
      "from": "BRU",
      "to": "MED",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU3101MED1"
     },
     {
      "price": 221,
@@ -6008,7 +6403,8 @@
      "from": "CRL",
      "to": "MED",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL2701MED1"
     },
     {
      "price": 294,
@@ -6020,7 +6416,8 @@
      "from": "CRL",
      "to": "MED",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1203MED1"
     }
    ],
    "ret": [
@@ -6034,7 +6431,8 @@
      "from": "MED",
      "to": "BRU",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=MED0701BRU1"
     },
     {
      "price": 202,
@@ -6046,7 +6444,8 @@
      "from": "MED",
      "to": "BRU",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=MED1101BRU1"
     },
     {
      "price": 238,
@@ -6058,7 +6457,8 @@
      "from": "MED",
      "to": "BRU",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=MED0501BRU1"
     },
     {
      "price": 289,
@@ -6070,7 +6470,8 @@
      "from": "MED",
      "to": "BRU",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=MED0401BRU1"
     },
     {
      "price": 300,
@@ -6082,7 +6483,8 @@
      "from": "MED",
      "to": "BRU",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=MED0601BRU1"
     },
     {
      "price": 416,
@@ -6094,7 +6496,8 @@
      "from": "MED",
      "to": "CRL",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=MED0301CRL1"
     }
    ],
    "rt": [
@@ -6112,6 +6515,7 @@
      "ret_stops": 0,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL2402MED15031",
      "ret": "2027-03-15",
      "ret_fr": "15 mars",
      "gap": 19
@@ -6130,6 +6534,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL2402MED16031",
      "ret": "2027-03-16",
      "ret_fr": "16 mars",
      "gap": 20
@@ -6148,6 +6553,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU1902MED15031",
      "ret": "2027-03-15",
      "ret_fr": "15 mars",
      "gap": 24
@@ -6166,6 +6572,7 @@
      "ret_stops": 2,
      "ret_to": "BRU",
      "ret_chg": true,
+     "live": "/resultats.html?flightSearch=BRU2701MED07021",
      "ret": "2027-02-07",
      "ret_fr": "7 février",
      "gap": 11
@@ -6184,6 +6591,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL2202MED14031",
      "ret": "2027-03-14",
      "ret_fr": "14 mars",
      "gap": 20
@@ -6202,6 +6610,7 @@
      "ret_stops": 1,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BRU2502MED05031",
      "ret": "2027-03-05",
      "ret_fr": "5 mars",
      "gap": 8
@@ -6224,6 +6633,7 @@
       "ret_stops": 1,
       "ret_to": "BRU",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=BRU2502MED05031",
       "ret": "2027-03-05",
       "ret_fr": "5 mars",
       "gap": 8
@@ -6245,6 +6655,7 @@
       "ret_stops": 0,
       "ret_to": "BRU",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=CRL2402MED15031",
       "ret": "2027-03-15",
       "ret_fr": "15 mars",
       "gap": 19
@@ -6266,6 +6677,7 @@
       "ret_stops": 1,
       "ret_to": "BRU",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=BRU1902MED15031",
       "ret": "2027-03-15",
       "ret_fr": "15 mars",
       "gap": 24
@@ -6283,7 +6695,8 @@
      "from": "BRU",
      "to": "MED",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU3101MED1"
     },
     "CRL": {
      "price": 221,
@@ -6295,7 +6708,8 @@
      "from": "CRL",
      "to": "MED",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL2701MED1"
     }
    },
    "out_m": {
@@ -6309,7 +6723,8 @@
      "from": "BRU",
      "to": "MED",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BRU3101MED1"
     },
     "2027-03": {
      "price": 294,
@@ -6321,7 +6736,8 @@
      "from": "CRL",
      "to": "MED",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CRL1203MED1"
     }
    },
    "ret_m": {
@@ -6335,7 +6751,8 @@
      "from": "MED",
      "to": "BRU",
      "stops": 2,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=MED0701BRU1"
     }
    },
    "rt_m": {
@@ -6353,6 +6770,7 @@
      "ret_stops": 0,
      "ret_to": "BRU",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL2402MED15031",
      "ret": "2027-03-15",
      "ret_fr": "15 mars",
      "gap": 19
@@ -6371,6 +6789,7 @@
      "ret_stops": 2,
      "ret_to": "BRU",
      "ret_chg": true,
+     "live": "/resultats.html?flightSearch=BRU2701MED07021",
      "ret": "2027-02-07",
      "ret_fr": "7 février",
      "gap": 11
@@ -6396,7 +6815,8 @@
      "from": "BVA",
      "to": "RAK",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BVA1601RAK1"
     },
     {
      "price": 23,
@@ -6408,7 +6828,8 @@
      "from": "BVA",
      "to": "RAK",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BVA2401RAK1"
     },
     {
      "price": 23,
@@ -6420,7 +6841,8 @@
      "from": "BVA",
      "to": "RAK",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BVA1201RAK1"
     },
     {
      "price": 29,
@@ -6432,7 +6854,8 @@
      "from": "BVA",
      "to": "RAK",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BVA0701RAK1"
     },
     {
      "price": 34,
@@ -6444,7 +6867,8 @@
      "from": "BVA",
      "to": "RAK",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BVA1701RAK1"
     },
     {
      "price": 36,
@@ -6456,7 +6880,8 @@
      "from": "BVA",
      "to": "RAK",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BVA0501RAK1"
     }
    ],
    "ret": [
@@ -6470,7 +6895,8 @@
      "from": "RAK",
      "to": "BVA",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RAK0402BVA1"
     },
     {
      "price": 25,
@@ -6482,7 +6908,8 @@
      "from": "RAK",
      "to": "BVA",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RAK1401BVA1"
     },
     {
      "price": 29,
@@ -6494,7 +6921,8 @@
      "from": "RAK",
      "to": "ORY",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RAK2801ORY1"
     },
     {
      "price": 29,
@@ -6506,7 +6934,8 @@
      "from": "RAK",
      "to": "ORY",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RAK0502ORY1"
     },
     {
      "price": 30,
@@ -6518,7 +6947,8 @@
      "from": "RAK",
      "to": "BVA",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RAK2701BVA1"
     },
     {
      "price": 32,
@@ -6530,7 +6960,8 @@
      "from": "RAK",
      "to": "ORY",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RAK2302ORY1"
     }
    ],
    "rt": [
@@ -6548,6 +6979,7 @@
      "ret_stops": 0,
      "ret_to": "BVA",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BVA2601RAK04021",
      "ret": "2027-02-04",
      "ret_fr": "4 février",
      "gap": 9
@@ -6566,6 +6998,7 @@
      "ret_stops": 0,
      "ret_to": "BVA",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BVA1201RAK19011",
      "ret": "2027-01-19",
      "ret_fr": "19 janvier",
      "gap": 7
@@ -6584,6 +7017,7 @@
      "ret_stops": 0,
      "ret_to": "BVA",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BVA1702RAK24021",
      "ret": "2027-02-24",
      "ret_fr": "24 février",
      "gap": 7
@@ -6602,6 +7036,7 @@
      "ret_stops": 0,
      "ret_to": "BVA",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BVA1701RAK20011",
      "ret": "2027-01-20",
      "ret_fr": "20 janvier",
      "gap": 3
@@ -6620,6 +7055,7 @@
      "ret_stops": 0,
      "ret_to": "BVA",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BVA1601RAK19011",
      "ret": "2027-01-19",
      "ret_fr": "19 janvier",
      "gap": 3
@@ -6638,6 +7074,7 @@
      "ret_stops": 0,
      "ret_to": "BVA",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BVA2601RAK02021",
      "ret": "2027-02-02",
      "ret_fr": "2 février",
      "gap": 7
@@ -6656,7 +7093,8 @@
        "from": "BVA",
        "to": "RAK",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=BVA2401RAK1"
       },
       "retour": {
        "price": 29,
@@ -6668,7 +7106,8 @@
        "from": "RAK",
        "to": "ORY",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=RAK2801ORY1"
       },
       "total": 52,
       "gap": 4
@@ -6687,6 +7126,7 @@
       "ret_stops": 0,
       "ret_to": "BVA",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=BVA2601RAK04021",
       "ret": "2027-02-04",
       "ret_fr": "4 février",
       "gap": 9
@@ -6704,7 +7144,8 @@
        "from": "BVA",
        "to": "RAK",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=BVA1601RAK1"
       },
       "retour": {
        "price": 21,
@@ -6716,7 +7157,8 @@
        "from": "RAK",
        "to": "BVA",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=RAK0402BVA1"
       },
       "total": 44,
       "gap": 19
@@ -6735,6 +7177,7 @@
       "ret_stops": 1,
       "ret_to": "ORY",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=BVA1601RAK31011",
       "ret": "2027-01-31",
       "ret_fr": "31 janvier",
       "gap": 15
@@ -6752,7 +7195,8 @@
        "from": "BVA",
        "to": "RAK",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=BVA1201RAK1"
       },
       "retour": {
        "price": 21,
@@ -6764,7 +7208,8 @@
        "from": "RAK",
        "to": "BVA",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=RAK0402BVA1"
       },
       "total": 44,
       "gap": 23
@@ -6783,6 +7228,7 @@
       "ret_stops": 0,
       "ret_to": "CDG",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=BVA0302RAK12031",
       "ret": "2027-03-12",
       "ret_fr": "12 mars",
       "gap": 37
@@ -6800,7 +7246,8 @@
      "from": "BVA",
      "to": "RAK",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BVA1601RAK1"
     },
     "ORY": {
      "price": 60,
@@ -6812,7 +7259,8 @@
      "from": "ORY",
      "to": "RAK",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ORY1301RAK1"
     },
     "CDG": {
      "price": 64,
@@ -6824,7 +7272,8 @@
      "from": "CDG",
      "to": "RAK",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CDG2302RAK1"
     }
    },
    "out_m": {
@@ -6838,7 +7287,8 @@
      "from": "BVA",
      "to": "RAK",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BVA1601RAK1"
     },
     "2027-03": {
      "price": 37,
@@ -6850,7 +7300,8 @@
      "from": "BVA",
      "to": "RAK",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BVA1603RAK1"
     },
     "2027-02": {
      "price": 49,
@@ -6862,7 +7313,8 @@
      "from": "BVA",
      "to": "RAK",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BVA0102RAK1"
     },
     "2027-05": {
      "price": 65,
@@ -6874,7 +7326,8 @@
      "from": "BVA",
      "to": "RAK",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BVA1105RAK1"
     },
     "2027-04": {
      "price": 71,
@@ -6886,7 +7339,8 @@
      "from": "BVA",
      "to": "RAK",
      "stops": 1,
-     "chg": true
+     "chg": true,
+     "live": "/resultats.html?flightSearch=BVA0504RAK1"
     },
     "2026-12": {
      "price": 77,
@@ -6898,7 +7352,8 @@
      "from": "BVA",
      "to": "RAK",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BVA3112RAK1"
     }
    },
    "ret_m": {
@@ -6912,7 +7367,8 @@
      "from": "RAK",
      "to": "BVA",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RAK0402BVA1"
     },
     "2027-01": {
      "price": 25,
@@ -6924,7 +7380,8 @@
      "from": "RAK",
      "to": "BVA",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RAK1401BVA1"
     },
     "2027-04": {
      "price": 34,
@@ -6936,7 +7393,8 @@
      "from": "RAK",
      "to": "ORY",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RAK0104ORY1"
     },
     "2027-03": {
      "price": 41,
@@ -6948,7 +7406,8 @@
      "from": "RAK",
      "to": "CDG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RAK1503CDG1"
     },
     "2027-05": {
      "price": 75,
@@ -6960,7 +7419,8 @@
      "from": "RAK",
      "to": "ORY",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RAK1505ORY1"
     },
     "2026-12": {
      "price": 100,
@@ -6972,7 +7432,8 @@
      "from": "RAK",
      "to": "ORY",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RAK2812ORY1"
     }
    },
    "rt_m": {
@@ -6990,6 +7451,7 @@
      "ret_stops": 0,
      "ret_to": "BVA",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BVA2601RAK04021",
      "ret": "2027-02-04",
      "ret_fr": "4 février",
      "gap": 9
@@ -7008,6 +7470,7 @@
      "ret_stops": 0,
      "ret_to": "BVA",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BVA1702RAK24021",
      "ret": "2027-02-24",
      "ret_fr": "24 février",
      "gap": 7
@@ -7026,6 +7489,7 @@
      "ret_stops": 0,
      "ret_to": "CDG",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BVA1003RAK15031",
      "ret": "2027-03-15",
      "ret_fr": "15 mars",
      "gap": 5
@@ -7044,6 +7508,7 @@
      "ret_stops": 0,
      "ret_to": "CDG",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=ORY0104RAK08041",
      "ret": "2027-04-08",
      "ret_fr": "8 avril",
      "gap": 7
@@ -7062,6 +7527,7 @@
      "ret_stops": 0,
      "ret_to": "BVA",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CDG2712RAK12011",
      "ret": "2027-01-12",
      "ret_fr": "12 janvier",
      "gap": 16
@@ -7080,6 +7546,7 @@
      "ret_stops": 1,
      "ret_to": "ORY",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BVA0605RAK08051",
      "ret": "2027-05-08",
      "ret_fr": "8 mai",
      "gap": 2
@@ -7107,7 +7574,8 @@
      "from": "ORY",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ORY0701ALG1"
     },
     {
      "price": 66,
@@ -7119,7 +7587,8 @@
      "from": "ORY",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ORY2001ALG1"
     },
     {
      "price": 67,
@@ -7131,7 +7600,8 @@
      "from": "ORY",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ORY0401ALG1"
     },
     {
      "price": 67,
@@ -7143,7 +7613,8 @@
      "from": "ORY",
      "to": "ALG",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ORY1902ALG1"
     },
     {
      "price": 68,
@@ -7155,7 +7626,8 @@
      "from": "ORY",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ORY1101ALG1"
     },
     {
      "price": 68,
@@ -7167,7 +7639,8 @@
      "from": "BVA",
      "to": "ALG",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BVA1302ALG1"
     }
    ],
    "ret": [
@@ -7181,7 +7654,8 @@
      "from": "ALG",
      "to": "ORY",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ALG2701ORY1"
     },
     {
      "price": 41,
@@ -7193,7 +7667,8 @@
      "from": "ALG",
      "to": "ORY",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ALG3001ORY1"
     },
     {
      "price": 51,
@@ -7205,7 +7680,8 @@
      "from": "ALG",
      "to": "ORY",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ALG0102ORY1"
     },
     {
      "price": 52,
@@ -7217,7 +7693,8 @@
      "from": "ALG",
      "to": "ORY",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ALG3101ORY1"
     },
     {
      "price": 56,
@@ -7229,7 +7706,8 @@
      "from": "ALG",
      "to": "ORY",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ALG2501ORY1"
     },
     {
      "price": 60,
@@ -7241,7 +7719,8 @@
      "from": "ALG",
      "to": "CDG",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ALG0404CDG1"
     }
    ],
    "rt": [
@@ -7259,6 +7738,7 @@
      "ret_stops": 0,
      "ret_to": "ORY",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=ORY1101ALG13021",
      "ret": "2027-02-13",
      "ret_fr": "13 février",
      "gap": 33
@@ -7277,6 +7757,7 @@
      "ret_stops": 0,
      "ret_to": "ORY",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=ORY2001ALG26011",
      "ret": "2027-01-26",
      "ret_fr": "26 janvier",
      "gap": 6
@@ -7295,6 +7776,7 @@
      "ret_stops": 0,
      "ret_to": "ORY",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=ORY1501ALG28011",
      "ret": "2027-01-28",
      "ret_fr": "28 janvier",
      "gap": 13
@@ -7313,6 +7795,7 @@
      "ret_stops": 0,
      "ret_to": "ORY",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=ORY1202ALG26021",
      "ret": "2027-02-26",
      "ret_fr": "26 février",
      "gap": 14
@@ -7331,6 +7814,7 @@
      "ret_stops": 0,
      "ret_to": "ORY",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BVA1802ALG04031",
      "ret": "2027-03-04",
      "ret_fr": "4 mars",
      "gap": 14
@@ -7349,6 +7833,7 @@
      "ret_stops": 0,
      "ret_to": "ORY",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=ORY2101ALG02021",
      "ret": "2027-02-02",
      "ret_fr": "2 février",
      "gap": 12
@@ -7367,7 +7852,8 @@
        "from": "ORY",
        "to": "ALG",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=ORY2001ALG1"
       },
       "retour": {
        "price": 41,
@@ -7379,7 +7865,8 @@
        "from": "ALG",
        "to": "ORY",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=ALG2701ORY1"
       },
       "total": 107,
       "gap": 7
@@ -7398,6 +7885,7 @@
       "ret_stops": 0,
       "ret_to": "ORY",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=ORY2001ALG26011",
       "ret": "2027-01-26",
       "ret_fr": "26 janvier",
       "gap": 6
@@ -7415,7 +7903,8 @@
        "from": "ORY",
        "to": "ALG",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=ORY0701ALG1"
       },
       "retour": {
        "price": 41,
@@ -7427,7 +7916,8 @@
        "from": "ALG",
        "to": "ORY",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=ALG2701ORY1"
       },
       "total": 106,
       "gap": 20
@@ -7446,6 +7936,7 @@
       "ret_stops": 0,
       "ret_to": "ORY",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=ORY1501ALG28011",
       "ret": "2027-01-28",
       "ret_fr": "28 janvier",
       "gap": 13
@@ -7463,7 +7954,8 @@
        "from": "ORY",
        "to": "ALG",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=ORY0701ALG1"
       },
       "retour": {
        "price": 41,
@@ -7475,7 +7967,8 @@
        "from": "ALG",
        "to": "ORY",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=ALG3001ORY1"
       },
       "total": 106,
       "gap": 23
@@ -7494,6 +7987,7 @@
       "ret_stops": 0,
       "ret_to": "ORY",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=ORY1101ALG13021",
       "ret": "2027-02-13",
       "ret_fr": "13 février",
       "gap": 33
@@ -7511,7 +8005,8 @@
      "from": "ORY",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ORY0701ALG1"
     },
     "BVA": {
      "price": 68,
@@ -7523,7 +8018,8 @@
      "from": "BVA",
      "to": "ALG",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=BVA1302ALG1"
     },
     "CDG": {
      "price": 88,
@@ -7535,7 +8031,8 @@
      "from": "CDG",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CDG3012ALG1"
     }
    },
    "out_m": {
@@ -7549,7 +8046,8 @@
      "from": "ORY",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ORY0701ALG1"
     },
     "2027-02": {
      "price": 67,
@@ -7561,7 +8059,8 @@
      "from": "ORY",
      "to": "ALG",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ORY1902ALG1"
     },
     "2027-03": {
      "price": 72,
@@ -7573,7 +8072,8 @@
      "from": "ORY",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ORY1603ALG1"
     },
     "2027-05": {
      "price": 75,
@@ -7585,7 +8085,8 @@
      "from": "BVA",
      "to": "ALG",
      "stops": 1,
-     "chg": true
+     "chg": true,
+     "live": "/resultats.html?flightSearch=BVA1005ALG1"
     },
     "2027-04": {
      "price": 82,
@@ -7597,7 +8098,8 @@
      "from": "ORY",
      "to": "ALG",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ORY1204ALG1"
     },
     "2026-12": {
      "price": 88,
@@ -7609,7 +8111,8 @@
      "from": "CDG",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=CDG3012ALG1"
     }
    },
    "ret_m": {
@@ -7623,7 +8126,8 @@
      "from": "ALG",
      "to": "ORY",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ALG2701ORY1"
     },
     "2027-02": {
      "price": 51,
@@ -7635,7 +8139,8 @@
      "from": "ALG",
      "to": "ORY",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ALG0102ORY1"
     },
     "2027-04": {
      "price": 60,
@@ -7647,7 +8152,8 @@
      "from": "ALG",
      "to": "CDG",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ALG0404CDG1"
     },
     "2026-12": {
      "price": 110,
@@ -7659,7 +8165,8 @@
      "from": "ALG",
      "to": "ORY",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ALG2712ORY1"
     }
    },
    "rt_m": {
@@ -7677,6 +8184,7 @@
      "ret_stops": 0,
      "ret_to": "ORY",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=ORY1101ALG13021",
      "ret": "2027-02-13",
      "ret_fr": "13 février",
      "gap": 33
@@ -7695,6 +8203,7 @@
      "ret_stops": 0,
      "ret_to": "ORY",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=ORY1202ALG26021",
      "ret": "2027-02-26",
      "ret_fr": "26 février",
      "gap": 14
@@ -7713,6 +8222,7 @@
      "ret_stops": 0,
      "ret_to": "ORY",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BVA0603ALG15031",
      "ret": "2027-03-15",
      "ret_fr": "15 mars",
      "gap": 9
@@ -7731,6 +8241,7 @@
      "ret_stops": 0,
      "ret_to": "CDG",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=ORY1704ALG01051",
      "ret": "2027-05-01",
      "ret_fr": "1 mai",
      "gap": 14
@@ -7749,6 +8260,7 @@
      "ret_stops": 1,
      "ret_to": "ORY",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=ORY0705ALG14051",
      "ret": "2027-05-14",
      "ret_fr": "14 mai",
      "gap": 7
@@ -7767,6 +8279,7 @@
      "ret_stops": 0,
      "ret_to": "ORY",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=ORY2912ALG13011",
      "ret": "2027-01-13",
      "ret_fr": "13 janvier",
      "gap": 15
@@ -7793,7 +8306,8 @@
      "from": "MRS",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=MRS3112ALG1"
     },
     {
      "price": 43,
@@ -7805,7 +8319,8 @@
      "from": "MRS",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=MRS0301ALG1"
     },
     {
      "price": 46,
@@ -7817,7 +8332,8 @@
      "from": "MRS",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=MRS0901ALG1"
     },
     {
      "price": 46,
@@ -7829,7 +8345,8 @@
      "from": "MRS",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=MRS2501ALG1"
     },
     {
      "price": 46,
@@ -7841,7 +8358,8 @@
      "from": "MRS",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=MRS0801ALG1"
     },
     {
      "price": 47,
@@ -7853,7 +8371,8 @@
      "from": "MRS",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=MRS0201ALG1"
     }
    ],
    "ret": [
@@ -7867,7 +8386,8 @@
      "from": "ALG",
      "to": "MRS",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ALG1201MRS1"
     },
     {
      "price": 39,
@@ -7879,7 +8399,8 @@
      "from": "ALG",
      "to": "MRS",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ALG1401MRS1"
     },
     {
      "price": 39,
@@ -7891,7 +8412,8 @@
      "from": "ALG",
      "to": "MRS",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ALG2101MRS1"
     },
     {
      "price": 44,
@@ -7903,7 +8425,8 @@
      "from": "ALG",
      "to": "MRS",
      "stops": 1,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ALG1001MRS1"
     },
     {
      "price": 59,
@@ -7915,7 +8438,8 @@
      "from": "ALG",
      "to": "MRS",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ALG1101MRS1"
     },
     {
      "price": 68,
@@ -7927,7 +8451,8 @@
      "from": "ALG",
      "to": "MRS",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ALG2712MRS1"
     }
    ],
    "rt": [
@@ -7945,6 +8470,7 @@
      "ret_stops": 0,
      "ret_to": "MRS",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=MRS0805ALG21051",
      "ret": "2027-05-21",
      "ret_fr": "21 mai",
      "gap": 13
@@ -7963,6 +8489,7 @@
      "ret_stops": 0,
      "ret_to": "MRS",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=MRS1202ALG28021",
      "ret": "2027-02-28",
      "ret_fr": "28 février",
      "gap": 16
@@ -7981,6 +8508,7 @@
      "ret_stops": 0,
      "ret_to": "MRS",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=MRS2802ALG12031",
      "ret": "2027-03-12",
      "ret_fr": "12 mars",
      "gap": 12
@@ -7999,6 +8527,7 @@
      "ret_stops": 0,
      "ret_to": "MRS",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=MRS2201ALG28011",
      "ret": "2027-01-28",
      "ret_fr": "28 janvier",
      "gap": 6
@@ -8017,6 +8546,7 @@
      "ret_stops": 0,
      "ret_to": "MRS",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=MRS1601ALG22011",
      "ret": "2027-01-22",
      "ret_fr": "22 janvier",
      "gap": 6
@@ -8035,6 +8565,7 @@
      "ret_stops": 0,
      "ret_to": "MRS",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=MRS2501ALG31011",
      "ret": "2027-01-31",
      "ret_fr": "31 janvier",
      "gap": 6
@@ -8053,7 +8584,8 @@
        "from": "MRS",
        "to": "ALG",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=MRS0301ALG1"
       },
       "retour": {
        "price": 38,
@@ -8065,7 +8597,8 @@
        "from": "ALG",
        "to": "MRS",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=ALG1201MRS1"
       },
       "total": 81,
       "gap": 9
@@ -8084,6 +8617,7 @@
       "ret_stops": 0,
       "ret_to": "MRS",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=MRS2201ALG28011",
       "ret": "2027-01-28",
       "ret_fr": "28 janvier",
       "gap": 6
@@ -8101,7 +8635,8 @@
        "from": "MRS",
        "to": "ALG",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=MRS3112ALG1"
       },
       "retour": {
        "price": 38,
@@ -8113,7 +8648,8 @@
        "from": "ALG",
        "to": "MRS",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=ALG1201MRS1"
       },
       "total": 81,
       "gap": 12
@@ -8132,6 +8668,7 @@
       "ret_stops": 0,
       "ret_to": "MRS",
       "ret_chg": false,
+      "live": "/resultats.html?flightSearch=MRS0805ALG21051",
       "ret": "2027-05-21",
       "ret_fr": "21 mai",
       "gap": 13
@@ -8149,7 +8686,8 @@
        "from": "MRS",
        "to": "ALG",
        "stops": 0,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=MRS3112ALG1"
       },
       "retour": {
        "price": 39,
@@ -8161,7 +8699,8 @@
        "from": "ALG",
        "to": "MRS",
        "stops": 1,
-       "chg": false
+       "chg": false,
+       "live": "/resultats.html?flightSearch=ALG2101MRS1"
       },
       "total": 82,
       "gap": 21
@@ -8180,7 +8719,8 @@
      "from": "MRS",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=MRS3112ALG1"
     }
    },
    "out_m": {
@@ -8194,7 +8734,8 @@
      "from": "MRS",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=MRS3112ALG1"
     },
     "2027-01": {
      "price": 43,
@@ -8206,7 +8747,8 @@
      "from": "MRS",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=MRS0301ALG1"
     },
     "2027-03": {
      "price": 49,
@@ -8218,7 +8760,8 @@
      "from": "MRS",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=MRS0503ALG1"
     },
     "2027-05": {
      "price": 49,
@@ -8230,7 +8773,8 @@
      "from": "MRS",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=MRS0705ALG1"
     },
     "2027-02": {
      "price": 50,
@@ -8242,7 +8786,8 @@
      "from": "MRS",
      "to": "ALG",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=MRS1502ALG1"
     }
    },
    "ret_m": {
@@ -8256,7 +8801,8 @@
      "from": "ALG",
      "to": "MRS",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ALG1201MRS1"
     },
     "2026-12": {
      "price": 68,
@@ -8268,7 +8814,8 @@
      "from": "ALG",
      "to": "MRS",
      "stops": 0,
-     "chg": false
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ALG2712MRS1"
     }
    },
    "rt_m": {
@@ -8286,6 +8833,7 @@
      "ret_stops": 0,
      "ret_to": "MRS",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=MRS0805ALG21051",
      "ret": "2027-05-21",
      "ret_fr": "21 mai",
      "gap": 13
@@ -8304,6 +8852,7 @@
      "ret_stops": 0,
      "ret_to": "MRS",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=MRS1202ALG28021",
      "ret": "2027-02-28",
      "ret_fr": "28 février",
      "gap": 16
@@ -8322,6 +8871,7 @@
      "ret_stops": 0,
      "ret_to": "MRS",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=MRS2201ALG28011",
      "ret": "2027-01-28",
      "ret_fr": "28 janvier",
      "gap": 6
@@ -8340,6 +8890,7 @@
      "ret_stops": 1,
      "ret_to": "MRS",
      "ret_chg": false,
+     "live": "/resultats.html?flightSearch=MRS3012ALG02011",
      "ret": "2027-01-02",
      "ret_fr": "2 janvier",
      "gap": 3
