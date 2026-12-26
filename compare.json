@@ -616,6 +616,25 @@
      "ret_fr": "23 février",
      "gap": 54
     },
+    "2027-03": {
+     "price": 125,
+     "date": "2027-03-09",
+     "date_fr": "9 mars",
+     "air": "Ryanair",
+     "seen": "2026-12-26",
+     "link": "https://www.aviasales.com/search/BRU0903NDR14031?t=FR18045786001804585500000175CRLNDR18050055001805109600001675NDRCMNTTUBRU_24454741bc3c788123063efe5b0350b5_10971&search_date=26122026&expected_price_uuid=01a2b190-f1e7-8030-e19c-2509fbce5c9c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=W73Iajy_v0bAMIndo4Sg1w&expected_price_source=share&expected_price_currency=eur&expected_price=125&marker=704469",
+     "from": "CRL",
+     "to": "NDR",
+     "stops": 0,
+     "chg": false,
+     "ret_stops": 2,
+     "ret_to": "BRU",
+     "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL0903NDR14031",
+     "ret": "2027-03-14",
+     "ret_fr": "14 mars",
+     "gap": 5
+    },
     "2027-04": {
      "price": 228,
      "date": "2027-04-30",
@@ -2414,17 +2433,17 @@
      "gap": 3
     },
     "2026-12": {
-     "price": 337,
+     "price": 323,
      "date": "2026-12-28",
      "date_fr": "28 décembre",
      "air": "TUI fly",
-     "seen": "2026-12-25",
-     "link": "https://www.aviasales.com/search/BRU2812CMN31121?t=TB17984658001798476300000235BRUCMN17987304001798756500000375CMNMADBRU_87cfe05c07ea2734c76430753fad15ef_29631&search_date=25122026&expected_price_uuid=01a2ad4c-a6f4-8030-6cfe-72e68a3aa977&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dBe1R2AF06KTRNQfOKpp2A&expected_price_source=share&expected_price_currency=eur&expected_price=337&marker=704469",
+     "seen": "2026-12-26",
+     "link": "https://www.aviasales.com/search/BRU2812CMN31121?t=TB17984658001798476300000235BRUCMN17987118001798797000001360CMNAGPMADBRU_6d77a812fcc66b31b58bb442d2540255_28355&search_date=26122026&expected_price_uuid=01a2b165-76fc-8031-232d-b9426a00fb47&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7PA23PLWOV-KG1xtp6ntXA&expected_price_source=share&expected_price_currency=eur&expected_price=323&marker=704469",
      "from": "BRU",
      "to": "CMN",
      "stops": 0,
      "chg": false,
-     "ret_stops": 1,
+     "ret_stops": 2,
      "ret_to": "BRU",
      "ret_chg": false,
      "live": "/resultats.html?flightSearch=BRU2812CMN31121",
@@ -2524,6 +2543,19 @@
    ],
    "ret": [
     {
+     "price": 30,
+     "date": "2027-01-22",
+     "date_fr": "22 janvier",
+     "air": "Ryanair",
+     "seen": "2026-12-26",
+     "link": "https://www.aviasales.com/search/RAK2201BRU1?t=FR18005976001800614100000215RAKCRL_d61f6a3d592a1de637e8aeae9c11eb7a_2670&search_date=26122026&expected_price_uuid=01a2b07d-fada-8030-29e6-4d5b80c75647&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dDUaXIaKhCJHtmcrG25BKg&expected_price_source=share&expected_price_currency=eur&expected_price=30&marker=704469",
+     "from": "RAK",
+     "to": "CRL",
+     "stops": 0,
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RAK2201CRL1"
+    },
+    {
      "price": 53,
      "date": "2027-02-27",
      "date_fr": "27 février",
@@ -2587,19 +2619,6 @@
      "stops": 0,
      "chg": false,
      "live": "/resultats.html?flightSearch=RAK1101BRU1"
-    },
-    {
-     "price": 102,
-     "date": "2027-01-08",
-     "date_fr": "8 janvier",
-     "air": "Transavia",
-     "seen": "2026-12-22",
-     "link": "https://www.aviasales.com/search/RAK0801BRU1?t=HV17994273001799444700000230RAKBRU_d3230fc7fc7214cccb4373a838268a81_9026&search_date=22122026&expected_price_uuid=01a29edc-58ab-8030-60a1-957360c25eed&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=28_8TARBAVQLhh0opPwghg&expected_price_source=share&expected_price_currency=eur&expected_price=102&marker=704469",
-     "from": "RAK",
-     "to": "BRU",
-     "stops": 0,
-     "chg": false,
-     "live": "/resultats.html?flightSearch=RAK0801BRU1"
     }
    ],
    "rt": [
@@ -2722,33 +2741,33 @@
     "court": {
      "pair": {
       "aller": {
-       "price": 38,
-       "date": "2027-01-01",
-       "date_fr": "1 janvier",
-       "air": "Ryanair",
-       "seen": "2026-12-24",
-       "link": "https://www.aviasales.com/search/BRU0101RAK1?t=FR17988381001798847100000210CRLRAK_6cf18f1a0ea4ed8cc5e4a89babae2cce_3351&search_date=24122026&expected_price_uuid=01a2a5d9-a2bf-8040-228b-6b7ef89f1ed1&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iSWpXujVoD6A-Mh2LW7stw&expected_price_source=share&expected_price_currency=eur&expected_price=38&marker=704469",
-       "from": "CRL",
+       "price": 43,
+       "date": "2027-01-12",
+       "date_fr": "12 janvier",
+       "air": "easyJet",
+       "seen": "2026-12-23",
+       "link": "https://www.aviasales.com/search/BRU1201RAK1?t=FR17997879001799829900000760BRULINBGYRAK_cb6900db49f4d8fcd96da7e7a425a42b_3792&search_date=23122026&expected_price_uuid=01a2a32c-7fca-8031-2999-0bbafa7aa8d8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Qmu6gsnGYHV4QhFvh_AudQ&expected_price_source=share&expected_price_currency=eur&expected_price=43&marker=704469",
+       "from": "BRU",
        "to": "RAK",
-       "stops": 0,
-       "chg": false,
-       "live": "/resultats.html?flightSearch=CRL0101RAK1"
+       "stops": 1,
+       "chg": true,
+       "live": "/resultats.html?flightSearch=BRU1201RAK1"
       },
       "retour": {
-       "price": 68,
-       "date": "2027-01-10",
-       "date_fr": "10 janvier",
-       "air": "TUI fly",
-       "seen": "2026-12-24",
-       "link": "https://www.aviasales.com/search/RAK1001BRU1?t=TB17996118001799629800000240RAKBRU_a27015d8a97d6bf8246678dd3527b12b_6016&search_date=24122026&expected_price_uuid=01a2a5fe-24cb-8031-614d-1d452687ca9c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Vhmyr2eo-UuYxprNyyyJIg&expected_price_source=share&expected_price_currency=eur&expected_price=68&marker=704469",
+       "price": 30,
+       "date": "2027-01-22",
+       "date_fr": "22 janvier",
+       "air": "Ryanair",
+       "seen": "2026-12-26",
+       "link": "https://www.aviasales.com/search/RAK2201BRU1?t=FR18005976001800614100000215RAKCRL_d61f6a3d592a1de637e8aeae9c11eb7a_2670&search_date=26122026&expected_price_uuid=01a2b07d-fada-8030-29e6-4d5b80c75647&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dDUaXIaKhCJHtmcrG25BKg&expected_price_source=share&expected_price_currency=eur&expected_price=30&marker=704469",
        "from": "RAK",
-       "to": "BRU",
+       "to": "CRL",
        "stops": 0,
        "chg": false,
-       "live": "/resultats.html?flightSearch=RAK1001BRU1"
+       "live": "/resultats.html?flightSearch=RAK2201CRL1"
       },
-      "total": 106,
-      "gap": 9
+      "total": 73,
+      "gap": 10
      },
      "rt": {
       "price": 50,
@@ -2773,66 +2792,66 @@
     "moyen": {
      "pair": {
       "aller": {
-       "price": 51,
-       "date": "2026-12-31",
-       "date_fr": "31 décembre",
+       "price": 32,
+       "date": "2027-01-07",
+       "date_fr": "7 janvier",
        "air": "Ryanair",
        "seen": "2026-12-24",
-       "link": "https://www.aviasales.com/search/BRU3112RAK1?t=FR17987262001798735200000210CRLRAK_2fd98af3aa8a60f972d342f3ace01769_4479&search_date=24122026&expected_price_uuid=01a2a9a3-0589-8030-6f6a-b94410e3fad8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gSqJayyxVSCymzn24V89iA&expected_price_source=share&expected_price_currency=eur&expected_price=51&marker=704469",
+       "link": "https://www.aviasales.com/search/BRU0701RAK1?t=FR17993202001799329200000210CRLRAK_c56a4bf4bd97ccf987e7a5d52716d151_2789&search_date=24122026&expected_price_uuid=01a2a99f-9f45-8030-2c60-093c22388d42&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XHfUm0dhxO3kvGOXrClu7g&expected_price_source=share&expected_price_currency=eur&expected_price=32&marker=704469",
        "from": "CRL",
        "to": "RAK",
        "stops": 0,
        "chg": false,
-       "live": "/resultats.html?flightSearch=CRL3112RAK1"
+       "live": "/resultats.html?flightSearch=CRL0701RAK1"
       },
       "retour": {
-       "price": 80,
-       "date": "2027-01-11",
-       "date_fr": "11 janvier",
-       "air": "Transavia",
-       "seen": "2026-12-24",
-       "link": "https://www.aviasales.com/search/RAK1101BRU1?t=HV17996619001799679300000230RAKBRU_bd20ebb892ad192da7cc37f395cbaffa_7077&search_date=24122026&expected_price_uuid=01a2a5fe-25b2-8030-eb8e-9519c17091bf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=P8kca4XTaB8RDErZ1iyE4A&expected_price_source=share&expected_price_currency=eur&expected_price=80&marker=704469",
+       "price": 30,
+       "date": "2027-01-22",
+       "date_fr": "22 janvier",
+       "air": "Ryanair",
+       "seen": "2026-12-26",
+       "link": "https://www.aviasales.com/search/RAK2201BRU1?t=FR18005976001800614100000215RAKCRL_d61f6a3d592a1de637e8aeae9c11eb7a_2670&search_date=26122026&expected_price_uuid=01a2b07d-fada-8030-29e6-4d5b80c75647&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dDUaXIaKhCJHtmcrG25BKg&expected_price_source=share&expected_price_currency=eur&expected_price=30&marker=704469",
        "from": "RAK",
-       "to": "BRU",
+       "to": "CRL",
        "stops": 0,
        "chg": false,
-       "live": "/resultats.html?flightSearch=RAK1101BRU1"
+       "live": "/resultats.html?flightSearch=RAK2201CRL1"
       },
-      "total": 131,
-      "gap": 11
+      "total": 62,
+      "gap": 15
      },
      "rt": null
     },
     "long": {
      "pair": {
       "aller": {
-       "price": 46,
-       "date": "2027-01-14",
-       "date_fr": "14 janvier",
+       "price": 38,
+       "date": "2027-01-01",
+       "date_fr": "1 janvier",
        "air": "Ryanair",
        "seen": "2026-12-24",
-       "link": "https://www.aviasales.com/search/BRU1401RAK1?t=FR17999250001799934000000210CRLRAK_4409fd237db09c9fd31178a49b042ae1_4070&search_date=24122026&expected_price_uuid=01a2a695-9753-8030-2941-4829638708a4&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XHfUm0dhxO3kvGOXrClu7g&expected_price_source=share&expected_price_currency=eur&expected_price=46&marker=704469",
+       "link": "https://www.aviasales.com/search/BRU0101RAK1?t=FR17988381001798847100000210CRLRAK_6cf18f1a0ea4ed8cc5e4a89babae2cce_3351&search_date=24122026&expected_price_uuid=01a2a5d9-a2bf-8040-228b-6b7ef89f1ed1&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iSWpXujVoD6A-Mh2LW7stw&expected_price_source=share&expected_price_currency=eur&expected_price=38&marker=704469",
        "from": "CRL",
        "to": "RAK",
        "stops": 0,
        "chg": false,
-       "live": "/resultats.html?flightSearch=CRL1401RAK1"
+       "live": "/resultats.html?flightSearch=CRL0101RAK1"
       },
       "retour": {
-       "price": 53,
-       "date": "2027-02-27",
-       "date_fr": "27 février",
-       "air": "Wizz Air",
-       "seen": "2026-12-22",
-       "link": "https://www.aviasales.com/search/RAK2702BRU1?t=W418037641001803804000000605RAKMXPLINBRU_4778fed13064d15544165f738a08ee5f_4691&search_date=22122026&expected_price_uuid=01a29f8f-972b-8030-6c59-d62819e574e7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0QOvRsXYNSYMKYCPyEM7Pw&expected_price_source=share&expected_price_currency=eur&expected_price=53&marker=704469",
+       "price": 30,
+       "date": "2027-01-22",
+       "date_fr": "22 janvier",
+       "air": "Ryanair",
+       "seen": "2026-12-26",
+       "link": "https://www.aviasales.com/search/RAK2201BRU1?t=FR18005976001800614100000215RAKCRL_d61f6a3d592a1de637e8aeae9c11eb7a_2670&search_date=26122026&expected_price_uuid=01a2b07d-fada-8030-29e6-4d5b80c75647&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dDUaXIaKhCJHtmcrG25BKg&expected_price_source=share&expected_price_currency=eur&expected_price=30&marker=704469",
        "from": "RAK",
-       "to": "BRU",
-       "stops": 1,
-       "chg": true,
-       "live": "/resultats.html?flightSearch=RAK2702BRU1"
+       "to": "CRL",
+       "stops": 0,
+       "chg": false,
+       "live": "/resultats.html?flightSearch=RAK2201CRL1"
       },
-      "total": 99,
-      "gap": 44
+      "total": 68,
+      "gap": 21
      },
      "rt": null
     }
@@ -2907,6 +2926,19 @@
     }
    },
    "ret_m": {
+    "2027-01": {
+     "price": 30,
+     "date": "2027-01-22",
+     "date_fr": "22 janvier",
+     "air": "Ryanair",
+     "seen": "2026-12-26",
+     "link": "https://www.aviasales.com/search/RAK2201BRU1?t=FR18005976001800614100000215RAKCRL_d61f6a3d592a1de637e8aeae9c11eb7a_2670&search_date=26122026&expected_price_uuid=01a2b07d-fada-8030-29e6-4d5b80c75647&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dDUaXIaKhCJHtmcrG25BKg&expected_price_source=share&expected_price_currency=eur&expected_price=30&marker=704469",
+     "from": "RAK",
+     "to": "CRL",
+     "stops": 0,
+     "chg": false,
+     "live": "/resultats.html?flightSearch=RAK2201CRL1"
+    },
     "2027-02": {
      "price": 53,
      "date": "2027-02-27",
@@ -2933,26 +2965,13 @@
      "chg": true,
      "live": "/resultats.html?flightSearch=RAK0303BRU1"
     },
-    "2027-01": {
-     "price": 68,
-     "date": "2027-01-10",
-     "date_fr": "10 janvier",
-     "air": "TUI fly",
-     "seen": "2026-12-24",
-     "link": "https://www.aviasales.com/search/RAK1001BRU1?t=TB17996118001799629800000240RAKBRU_a27015d8a97d6bf8246678dd3527b12b_6016&search_date=24122026&expected_price_uuid=01a2a5fe-24cb-8031-614d-1d452687ca9c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Vhmyr2eo-UuYxprNyyyJIg&expected_price_source=share&expected_price_currency=eur&expected_price=68&marker=704469",
-     "from": "RAK",
-     "to": "BRU",
-     "stops": 0,
-     "chg": false,
-     "live": "/resultats.html?flightSearch=RAK1001BRU1"
-    },
     "2026-12": {
-     "price": 124,
+     "price": 125,
      "date": "2026-12-31",
      "date_fr": "31 décembre",
      "air": "Wizz Air",
-     "seen": "2026-12-25",
-     "link": "https://www.aviasales.com/search/RAK3112BRU1?t=W617987478001798791900000675RAKBUDCRL_1345f7a51313323a7ee7b20527165825_10887&search_date=25122026&expected_price_uuid=01a2af74-4bfc-8030-e33c-a35dc8824b47&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dbKIMjxx1bgUK3Ru3C56_w&expected_price_source=share&expected_price_currency=eur&expected_price=124&marker=704469",
+     "seen": "2026-12-26",
+     "link": "https://www.aviasales.com/search/RAK3112BRU1?t=W617987478001798791900000675RAKBUDCRL_1345f7a51313323a7ee7b20527165825_10973&search_date=26122026&expected_price_uuid=01a2b119-1d2b-8030-e162-89d317466e2b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dbKIMjxx1bgUK3Ru3C56_w&expected_price_source=share&expected_price_currency=eur&expected_price=125&marker=704469",
      "from": "RAK",
      "to": "CRL",
      "stops": 1,
@@ -3574,25 +3593,6 @@
    ],
    "rt": [
     {
-     "price": 58,
-     "date": "2027-02-12",
-     "date_fr": "12 février",
-     "air": "Ryanair",
-     "seen": "2026-12-22",
-     "link": "https://www.aviasales.com/search/BRU1202AGA21021?t=FR18024144001802424300000225CRLAGA18031896001803207000000230AGACRL_9269d206ae39b81f780dc563a41b14b3_5144&search_date=22122026&expected_price_uuid=01a29fb7-6d99-8031-662b-d83ed99f266d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Dx92jVbF6MSvNO_mwpnbXg&expected_price_source=share&expected_price_currency=eur&expected_price=58&marker=704469",
-     "from": "CRL",
-     "to": "AGA",
-     "stops": 0,
-     "chg": false,
-     "ret_stops": 0,
-     "ret_to": "CRL",
-     "ret_chg": false,
-     "live": "/resultats.html?flightSearch=CRL1202AGA21021",
-     "ret": "2027-02-21",
-     "ret_fr": "21 février",
-     "gap": 9
-    },
-    {
      "price": 69,
      "date": "2027-02-15",
      "date_fr": "15 février",
@@ -3612,12 +3612,31 @@
      "gap": 7
     },
     {
-     "price": 88,
+     "price": 69,
+     "date": "2027-02-12",
+     "date_fr": "12 février",
+     "air": "Ryanair",
+     "seen": "2026-12-26",
+     "link": "https://www.aviasales.com/search/BRU1202AGA21021?t=FR18024144001802424300000225CRLAGA18031896001803207000000230AGACRL_9269d206ae39b81f780dc563a41b14b3_6058&search_date=26122026&expected_price_uuid=01a2b0b9-4e5b-8030-63af-3cfee7208257&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Dx92jVbF6MSvNO_mwpnbXg&expected_price_source=share&expected_price_currency=eur&expected_price=69&marker=704469",
+     "from": "CRL",
+     "to": "AGA",
+     "stops": 0,
+     "chg": false,
+     "ret_stops": 0,
+     "ret_to": "CRL",
+     "ret_chg": false,
+     "live": "/resultats.html?flightSearch=CRL1202AGA21021",
+     "ret": "2027-02-21",
+     "ret_fr": "21 février",
+     "gap": 9
+    },
+    {
+     "price": 91,
      "date": "2027-03-17",
      "date_fr": "17 mars",
      "air": "Ryanair",
-     "seen": "2026-12-25",
-     "link": "https://www.aviasales.com/search/BRU1703AGA20031?t=FR18053112001805321100000225CRLAGA18055323001805581500000760AGAMXPBGYCRL_ca72112999f975f0aaa4a2c2edce9cad_7729&search_date=25122026&expected_price_uuid=01a2acb0-dc1c-8031-6755-aff3cccd741e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pCPAYOE6pq5lMXTBhlwgRQ&expected_price_source=share&expected_price_currency=eur&expected_price=88&marker=704469",
+     "seen": "2026-12-26",
+     "link": "https://www.aviasales.com/search/BRU1703AGA20031?t=FR18053112001805321100000225CRLAGA18055323001805581500000760AGAMXPBGYCRL_ca72112999f975f0aaa4a2c2edce9cad_7989&search_date=26122026&expected_price_uuid=01a2b1d9-5974-8030-6edd-36fbdbc9a3af&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pCPAYOE6pq5lMXTBhlwgRQ&expected_price_source=share&expected_price_currency=eur&expected_price=91&marker=704469",
      "from": "CRL",
      "to": "AGA",
      "stops": 0,
@@ -3683,12 +3702,12 @@
       "gap": 4
      },
      "rt": {
-      "price": 58,
-      "date": "2027-02-12",
-      "date_fr": "12 février",
+      "price": 69,
+      "date": "2027-02-15",
+      "date_fr": "15 février",
       "air": "Ryanair",
-      "seen": "2026-12-22",
-      "link": "https://www.aviasales.com/search/BRU1202AGA21021?t=FR18024144001802424300000225CRLAGA18031896001803207000000230AGACRL_9269d206ae39b81f780dc563a41b14b3_5144&search_date=22122026&expected_price_uuid=01a29fb7-6d99-8031-662b-d83ed99f266d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Dx92jVbF6MSvNO_mwpnbXg&expected_price_source=share&expected_price_currency=eur&expected_price=58&marker=704469",
+      "seen": "2026-12-25",
+      "link": "https://www.aviasales.com/search/BRU1502AGA22021?t=FR18027237001802733600000225CRLAGA18033096001803327000000230AGACRL_5d492baad7e3b9238d6b28e9c0506fba_6060&search_date=25122026&expected_price_uuid=01a2aead-a745-8030-65a0-5287fb389986&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WWi-BrRw_K-CK5dDpzVoEw&expected_price_source=share&expected_price_currency=eur&expected_price=69&marker=704469",
       "from": "CRL",
       "to": "AGA",
       "stops": 0,
@@ -3696,10 +3715,10 @@
       "ret_stops": 0,
       "ret_to": "CRL",
       "ret_chg": false,
-      "live": "/resultats.html?flightSearch=CRL1202AGA21021",
-      "ret": "2027-02-21",
-      "ret_fr": "21 février",
-      "gap": 9
+      "live": "/resultats.html?flightSearch=CRL1502AGA22021",
+      "ret": "2027-02-22",
+      "ret_fr": "22 février",
+      "gap": 7
      }
     },
     "moyen": {
@@ -3886,12 +3905,12 @@
    },
    "rt_m": {
     "2027-02": {
-     "price": 58,
-     "date": "2027-02-12",
-     "date_fr": "12 février",
+     "price": 69,
+     "date": "2027-02-15",
+     "date_fr": "15 février",
      "air": "Ryanair",
-     "seen": "2026-12-22",
-     "link": "https://www.aviasales.com/search/BRU1202AGA21021?t=FR18024144001802424300000225CRLAGA18031896001803207000000230AGACRL_9269d206ae39b81f780dc563a41b14b3_5144&search_date=22122026&expected_price_uuid=01a29fb7-6d99-8031-662b-d83ed99f266d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Dx92jVbF6MSvNO_mwpnbXg&expected_price_source=share&expected_price_currency=eur&expected_price=58&marker=704469",
+     "seen": "2026-12-25",
+     "link": "https://www.aviasales.com/search/BRU1502AGA22021?t=FR18027237001802733600000225CRLAGA18033096001803327000000230AGACRL_5d492baad7e3b9238d6b28e9c0506fba_6060&search_date=25122026&expected_price_uuid=01a2aead-a745-8030-65a0-5287fb389986&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WWi-BrRw_K-CK5dDpzVoEw&expected_price_source=share&expected_price_currency=eur&expected_price=69&marker=704469",
      "from": "CRL",
      "to": "AGA",
      "stops": 0,
@@ -3899,18 +3918,18 @@
      "ret_stops": 0,
      "ret_to": "CRL",
      "ret_chg": false,
-     "live": "/resultats.html?flightSearch=CRL1202AGA21021",
-     "ret": "2027-02-21",
-     "ret_fr": "21 février",
-     "gap": 9
+     "live": "/resultats.html?flightSearch=CRL1502AGA22021",
+     "ret": "2027-02-22",
+     "ret_fr": "22 février",
+     "gap": 7
     },
     "2027-03": {
-     "price": 88,
+     "price": 91,
      "date": "2027-03-17",
      "date_fr": "17 mars",
      "air": "Ryanair",
-     "seen": "2026-12-25",
-     "link": "https://www.aviasales.com/search/BRU1703AGA20031?t=FR18053112001805321100000225CRLAGA18055323001805581500000760AGAMXPBGYCRL_ca72112999f975f0aaa4a2c2edce9cad_7729&search_date=25122026&expected_price_uuid=01a2acb0-dc1c-8031-6755-aff3cccd741e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pCPAYOE6pq5lMXTBhlwgRQ&expected_price_source=share&expected_price_currency=eur&expected_price=88&marker=704469",
+     "seen": "2026-12-26",
+     "link": "https://www.aviasales.com/search/BRU1703AGA20031?t=FR18053112001805321100000225CRLAGA18055323001805581500000760AGAMXPBGYCRL_ca72112999f975f0aaa4a2c2edce9cad_7989&search_date=26122026&expected_price_uuid=01a2b1d9-5974-8030-6edd-36fbdbc9a3af&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pCPAYOE6pq5lMXTBhlwgRQ&expected_price_source=share&expected_price_currency=eur&expected_price=91&marker=704469",
      "from": "CRL",
      "to": "AGA",
      "stops": 0,
@@ -5892,6 +5911,19 @@
      "live": "/resultats.html?flightSearch=JED1101BRU1"
     },
     {
+     "price": 269,
+     "date": "2026-12-29",
+     "date_fr": "29 décembre",
+     "air": "Pegasus",
+     "seen": "2026-12-26",
+     "link": "https://www.aviasales.com/search/JED2912BRU1?t=PC17985102001798539900000615JEDSAWCRL_6164cac4f33193cf33f62f0684ba41a3_23632&search_date=26122026&expected_price_uuid=01a2b0a8-76e3-8031-6843-d3c9e813d57e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6YZbGQ0Wod9vErQdR97ckw&expected_price_source=share&expected_price_currency=eur&expected_price=269&marker=704469",
+     "from": "JED",
+     "to": "CRL",
+     "stops": 1,
+     "chg": false,
+     "live": "/resultats.html?flightSearch=JED2912CRL1"
+    },
+    {
      "price": 293,
      "date": "2027-03-12",
      "date_fr": "12 mars",
@@ -5903,19 +5935,6 @@
      "stops": 1,
      "chg": false,
      "live": "/resultats.html?flightSearch=JED1203BRU1"
-    },
-    {
-     "price": 297,
-     "date": "2026-12-31",
-     "date_fr": "31 décembre",
-     "air": "AJet",
-     "seen": "2026-12-25",
-     "link": "https://www.aviasales.com/search/JED3112BRU1?t=VF17986971001798812900002050JEDESBOTPCRL_2d25bd81255cda56db9967ed29b9248c_26081&search_date=25122026&expected_price_uuid=01a2ac1a-ca99-8030-ed59-90b7f64624a5&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cUmDnurQq9o7MH5UzhwjNw&expected_price_source=share&expected_price_currency=eur&expected_price=297&marker=704469",
-     "from": "JED",
-     "to": "CRL",
-     "stops": 2,
-     "chg": false,
-     "live": "/resultats.html?flightSearch=JED3112CRL1"
     }
    ],
    "rt": [
@@ -6281,17 +6300,17 @@
      "live": "/resultats.html?flightSearch=JED1403CRL1"
     },
     "2026-12": {
-     "price": 297,
-     "date": "2026-12-31",
-     "date_fr": "31 décembre",
-     "air": "AJet",
-     "seen": "2026-12-25",
-     "link": "https://www.aviasales.com/search/JED3112BRU1?t=VF17986971001798812900002050JEDESBOTPCRL_2d25bd81255cda56db9967ed29b9248c_26081&search_date=25122026&expected_price_uuid=01a2ac1a-ca99-8030-ed59-90b7f64624a5&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cUmDnurQq9o7MH5UzhwjNw&expected_price_source=share&expected_price_currency=eur&expected_price=297&marker=704469",
+     "price": 269,
+     "date": "2026-12-29",
+     "date_fr": "29 décembre",
+     "air": "Pegasus",
+     "seen": "2026-12-26",
+     "link": "https://www.aviasales.com/search/JED2912BRU1?t=PC17985102001798539900000615JEDSAWCRL_6164cac4f33193cf33f62f0684ba41a3_23632&search_date=26122026&expected_price_uuid=01a2b0a8-76e3-8031-6843-d3c9e813d57e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6YZbGQ0Wod9vErQdR97ckw&expected_price_source=share&expected_price_currency=eur&expected_price=269&marker=704469",
      "from": "JED",
      "to": "CRL",
-     "stops": 2,
+     "stops": 1,
      "chg": false,
-     "live": "/resultats.html?flightSearch=JED3112CRL1"
+     "live": "/resultats.html?flightSearch=JED2912CRL1"
     }
    },
    "rt_m": {
@@ -7023,25 +7042,6 @@
      "gap": 7
     },
     {
-     "price": 61,
-     "date": "2027-01-17",
-     "date_fr": "17 janvier",
-     "air": "Ryanair",
-     "seen": "2026-12-23",
-     "link": "https://www.aviasales.com/search/PAR1701RAK20011?t=FR18002169001800225300000200BVARAK18004254001800441000000200RAKBVA_f47e218ba7fd17cd8739c7304c924b74_5381&search_date=23122026&expected_price_uuid=01a2a2cc-ef90-8030-69c5-221e5fe289d9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zHzgd2MtEqzIpV-rydqp0Q&expected_price_source=share&expected_price_currency=eur&expected_price=61&marker=704469",
-     "from": "BVA",
-     "to": "RAK",
-     "stops": 0,
-     "chg": false,
-     "ret_stops": 0,
-     "ret_to": "BVA",
-     "ret_chg": false,
-     "live": "/resultats.html?flightSearch=BVA1701RAK20011",
-     "ret": "2027-01-20",
-     "ret_fr": "20 janvier",
-     "gap": 3
-    },
-    {
      "price": 65,
      "date": "2027-01-16",
      "date_fr": "16 janvier",
@@ -7078,6 +7078,25 @@
      "ret": "2027-02-02",
      "ret_fr": "2 février",
      "gap": 7
+    },
+    {
+     "price": 73,
+     "date": "2027-01-17",
+     "date_fr": "17 janvier",
+     "air": "Ryanair",
+     "seen": "2026-12-26",
+     "link": "https://www.aviasales.com/search/PAR1701RAK20011?t=FR18002169001800225300000200BVARAK18004254001800441000000200RAKBVA_f47e218ba7fd17cd8739c7304c924b74_6447&search_date=26122026&expected_price_uuid=01a2b197-6e02-8030-ab69-5be54bf46662&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zHzgd2MtEqzIpV-rydqp0Q&expected_price_source=share&expected_price_currency=eur&expected_price=73&marker=704469",
+     "from": "BVA",
+     "to": "RAK",
+     "stops": 0,
+     "chg": false,
+     "ret_stops": 0,
+     "ret_to": "BVA",
+     "ret_chg": false,
+     "live": "/resultats.html?flightSearch=BVA1701RAK20011",
+     "ret": "2027-01-20",
+     "ret_fr": "20 janvier",
+     "gap": 3
     }
    ],
    "stays": {
@@ -7565,19 +7584,6 @@
    "comm": "algerie",
    "out": [
     {
-     "price": 65,
-     "date": "2027-01-07",
-     "date_fr": "7 janvier",
-     "air": "Transavia France",
-     "seen": "2026-12-25",
-     "link": "https://www.aviasales.com/search/PAR0701ALG1?t=TO17993070001799315700000145ORYALG_14931a31bdfa86b3c0d1bba069401e74_5709&search_date=25122026&expected_price_uuid=01a2ae85-41f0-8030-ef72-0121069c3302&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ttdf7GITN5MVvKAju9Vnyw&expected_price_source=share&expected_price_currency=eur&expected_price=65&marker=704469",
-     "from": "ORY",
-     "to": "ALG",
-     "stops": 0,
-     "chg": false,
-     "live": "/resultats.html?flightSearch=ORY0701ALG1"
-    },
-    {
      "price": 66,
      "date": "2027-01-20",
      "date_fr": "20 janvier",
@@ -7628,6 +7634,19 @@
      "stops": 0,
      "chg": false,
      "live": "/resultats.html?flightSearch=ORY1101ALG1"
+    },
+    {
+     "price": 68,
+     "date": "2027-01-07",
+     "date_fr": "7 janvier",
+     "air": "Transavia France",
+     "seen": "2026-12-26",
+     "link": "https://www.aviasales.com/search/PAR0701ALG1?t=TO17993070001799315700000145ORYALG_14931a31bdfa86b3c0d1bba069401e74_5970&search_date=26122026&expected_price_uuid=01a2b1e4-1349-8040-a67e-3d46aa875247&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ttdf7GITN5MVvKAju9Vnyw&expected_price_source=share&expected_price_currency=eur&expected_price=68&marker=704469",
+     "from": "ORY",
+     "to": "ALG",
+     "stops": 0,
+     "chg": false,
+     "live": "/resultats.html?flightSearch=ORY0701ALG1"
     },
     {
      "price": 68,
@@ -7764,25 +7783,6 @@
     },
     {
      "price": 105,
-     "date": "2027-01-15",
-     "date_fr": "15 janvier",
-     "air": "Transavia France",
-     "seen": "2026-12-24",
-     "link": "https://www.aviasales.com/search/PAR1501ALG28011?t=TO17999976001800006300000145ORYALG18011343001801143300000150ALGORY_e031dbb27c41c7185ee1c9aca8b0ee19_9222&search_date=24122026&expected_price_uuid=01a2a9ec-6df3-8030-676f-337395a524ae&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ZtryPfPdBKaRTHhd8yr5tg&expected_price_source=share&expected_price_currency=eur&expected_price=105&marker=704469",
-     "from": "ORY",
-     "to": "ALG",
-     "stops": 0,
-     "chg": false,
-     "ret_stops": 0,
-     "ret_to": "ORY",
-     "ret_chg": false,
-     "live": "/resultats.html?flightSearch=ORY1501ALG28011",
-     "ret": "2027-01-28",
-     "ret_fr": "28 janvier",
-     "gap": 13
-    },
-    {
-     "price": 105,
      "date": "2027-02-12",
      "date_fr": "12 février",
      "air": "Transavia France",
@@ -7836,6 +7836,25 @@
      "live": "/resultats.html?flightSearch=ORY2101ALG02021",
      "ret": "2027-02-02",
      "ret_fr": "2 février",
+     "gap": 12
+    },
+    {
+     "price": 108,
+     "date": "2027-01-11",
+     "date_fr": "11 janvier",
+     "air": "Transavia France",
+     "seen": "2026-12-24",
+     "link": "https://www.aviasales.com/search/PAR1101ALG23011?t=TO17996514001799660100000145ORYALG18007035001800712500000150ALGORY_ab60dd0b8aa1fdd1c572a444cbffcc0e_9486&search_date=24122026&expected_price_uuid=01a2aa62-0fb1-8040-2b9b-08ce7dd22ca0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=BUeL0JszBNQLPMqXr9CHEQ&expected_price_source=share&expected_price_currency=eur&expected_price=108&marker=704469",
+     "from": "ORY",
+     "to": "ALG",
+     "stops": 0,
+     "chg": false,
+     "ret_stops": 0,
+     "ret_to": "ORY",
+     "ret_chg": false,
+     "live": "/resultats.html?flightSearch=ORY1101ALG23011",
+     "ret": "2027-01-23",
+     "ret_fr": "23 janvier",
      "gap": 12
     }
    ],
@@ -7894,17 +7913,17 @@
     "moyen": {
      "pair": {
       "aller": {
-       "price": 65,
-       "date": "2027-01-07",
-       "date_fr": "7 janvier",
+       "price": 68,
+       "date": "2027-01-11",
+       "date_fr": "11 janvier",
        "air": "Transavia France",
        "seen": "2026-12-25",
-       "link": "https://www.aviasales.com/search/PAR0701ALG1?t=TO17993070001799315700000145ORYALG_14931a31bdfa86b3c0d1bba069401e74_5709&search_date=25122026&expected_price_uuid=01a2ae85-41f0-8030-ef72-0121069c3302&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ttdf7GITN5MVvKAju9Vnyw&expected_price_source=share&expected_price_currency=eur&expected_price=65&marker=704469",
+       "link": "https://www.aviasales.com/search/PAR1101ALG1?t=TO17996514001799660100000145ORYALG_a75c80dac626dbf4b5954fc9a2d8164d_5973&search_date=25122026&expected_price_uuid=01a2abf4-37cb-8030-6425-44eb2fc7b3f6&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=TdKoKbCj_iQxkNKrYsm85w&expected_price_source=share&expected_price_currency=eur&expected_price=68&marker=704469",
        "from": "ORY",
        "to": "ALG",
        "stops": 0,
        "chg": false,
-       "live": "/resultats.html?flightSearch=ORY0701ALG1"
+       "live": "/resultats.html?flightSearch=ORY1101ALG1"
       },
       "retour": {
        "price": 41,
@@ -7919,16 +7938,16 @@
        "chg": false,
        "live": "/resultats.html?flightSearch=ALG2701ORY1"
       },
-      "total": 106,
-      "gap": 20
+      "total": 109,
+      "gap": 16
      },
      "rt": {
       "price": 105,
-      "date": "2027-01-15",
-      "date_fr": "15 janvier",
+      "date": "2027-02-12",
+      "date_fr": "12 février",
       "air": "Transavia France",
-      "seen": "2026-12-24",
-      "link": "https://www.aviasales.com/search/PAR1501ALG28011?t=TO17999976001800006300000145ORYALG18011343001801143300000150ALGORY_e031dbb27c41c7185ee1c9aca8b0ee19_9222&search_date=24122026&expected_price_uuid=01a2a9ec-6df3-8030-676f-337395a524ae&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ZtryPfPdBKaRTHhd8yr5tg&expected_price_source=share&expected_price_currency=eur&expected_price=105&marker=704469",
+      "seen": "2026-12-25",
+      "link": "https://www.aviasales.com/search/PAR1202ALG26021?t=TO18024219001802430600000145ORYALG18036696001803678600000150ALGORY_a182fe24d6ef6f0d458e6f41fb4af0a5_9201&search_date=25122026&expected_price_uuid=01a2aae8-0d82-8030-278e-48ccbe2de595&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=-NnktRD-EM5qD_uSUXOsuw&expected_price_source=share&expected_price_currency=eur&expected_price=105&marker=704469",
       "from": "ORY",
       "to": "ALG",
       "stops": 0,
@@ -7936,41 +7955,41 @@
       "ret_stops": 0,
       "ret_to": "ORY",
       "ret_chg": false,
-      "live": "/resultats.html?flightSearch=ORY1501ALG28011",
-      "ret": "2027-01-28",
-      "ret_fr": "28 janvier",
-      "gap": 13
+      "live": "/resultats.html?flightSearch=ORY1202ALG26021",
+      "ret": "2027-02-26",
+      "ret_fr": "26 février",
+      "gap": 14
      }
     },
     "long": {
      "pair": {
       "aller": {
-       "price": 65,
-       "date": "2027-01-07",
-       "date_fr": "7 janvier",
+       "price": 67,
+       "date": "2027-01-04",
+       "date_fr": "4 janvier",
        "air": "Transavia France",
        "seen": "2026-12-25",
-       "link": "https://www.aviasales.com/search/PAR0701ALG1?t=TO17993070001799315700000145ORYALG_14931a31bdfa86b3c0d1bba069401e74_5709&search_date=25122026&expected_price_uuid=01a2ae85-41f0-8030-ef72-0121069c3302&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ttdf7GITN5MVvKAju9Vnyw&expected_price_source=share&expected_price_currency=eur&expected_price=65&marker=704469",
+       "link": "https://www.aviasales.com/search/PAR0401ALG1?t=TO17990496001799058300000145ORYALG_b76d6f506bcbd3892d8251a510b1eead_5885&search_date=25122026&expected_price_uuid=01a2ae44-4544-8030-e852-2486051f9a84&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=-Bw82XpWa2p4PA4sSZbv8A&expected_price_source=share&expected_price_currency=eur&expected_price=67&marker=704469",
        "from": "ORY",
        "to": "ALG",
        "stops": 0,
        "chg": false,
-       "live": "/resultats.html?flightSearch=ORY0701ALG1"
+       "live": "/resultats.html?flightSearch=ORY0401ALG1"
       },
       "retour": {
        "price": 41,
-       "date": "2027-01-30",
-       "date_fr": "30 janvier",
+       "date": "2027-01-27",
+       "date_fr": "27 janvier",
        "air": "Transavia France",
-       "seen": "2026-12-24",
-       "link": "https://www.aviasales.com/search/ALG3001PAR1?t=TO18013083001801317300000150ALGORY_a904e93c6182abbfca389f570dcefb7e_3601&search_date=24122026&expected_price_uuid=01a2a98d-a4c5-8030-29e0-d375e618ad71&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=H_jw6pupsMy2W6dzraKV8Q&expected_price_source=share&expected_price_currency=eur&expected_price=41&marker=704469",
+       "seen": "2026-12-21",
+       "link": "https://www.aviasales.com/search/ALG2701PAR1?t=TO18010809001801089900000150ALGORY_15a37231414c3428be756a81bc53ad93_3656&search_date=21122026&expected_price_uuid=01a29718-e8d9-8031-2689-39bbae524511&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nJAd0lj-H0utPqINxHQLHA&expected_price_source=share&expected_price_currency=eur&expected_price=41&marker=704469",
        "from": "ALG",
        "to": "ORY",
        "stops": 0,
        "chg": false,
-       "live": "/resultats.html?flightSearch=ALG3001ORY1"
+       "live": "/resultats.html?flightSearch=ALG2701ORY1"
       },
-      "total": 106,
+      "total": 108,
       "gap": 23
      },
      "rt": {
@@ -7996,17 +8015,17 @@
    },
    "by_airport": {
     "ORY": {
-     "price": 65,
-     "date": "2027-01-07",
-     "date_fr": "7 janvier",
+     "price": 66,
+     "date": "2027-01-20",
+     "date_fr": "20 janvier",
      "air": "Transavia France",
-     "seen": "2026-12-25",
-     "link": "https://www.aviasales.com/search/PAR0701ALG1?t=TO17993070001799315700000145ORYALG_14931a31bdfa86b3c0d1bba069401e74_5709&search_date=25122026&expected_price_uuid=01a2ae85-41f0-8030-ef72-0121069c3302&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ttdf7GITN5MVvKAju9Vnyw&expected_price_source=share&expected_price_currency=eur&expected_price=65&marker=704469",
+     "seen": "2026-12-22",
+     "link": "https://www.aviasales.com/search/PAR2001ALG1?t=TO18004632001800471900000145ORYALG_6ef90c465487a29dd684bf16f9870cf6_5841&search_date=22122026&expected_price_uuid=01a29f4a-8daf-8030-ef40-11a3fb54899e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=rLGwe2nNFoXhru7RL8Q2RA&expected_price_source=share&expected_price_currency=eur&expected_price=66&marker=704469",
      "from": "ORY",
      "to": "ALG",
      "stops": 0,
      "chg": false,
-     "live": "/resultats.html?flightSearch=ORY0701ALG1"
+     "live": "/resultats.html?flightSearch=ORY2001ALG1"
     },
     "BVA": {
      "price": 68,
@@ -8037,17 +8056,17 @@
    },
    "out_m": {
     "2027-01": {
-     "price": 65,
-     "date": "2027-01-07",
-     "date_fr": "7 janvier",
+     "price": 66,
+     "date": "2027-01-20",
+     "date_fr": "20 janvier",
      "air": "Transavia France",
-     "seen": "2026-12-25",
-     "link": "https://www.aviasales.com/search/PAR0701ALG1?t=TO17993070001799315700000145ORYALG_14931a31bdfa86b3c0d1bba069401e74_5709&search_date=25122026&expected_price_uuid=01a2ae85-41f0-8030-ef72-0121069c3302&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ttdf7GITN5MVvKAju9Vnyw&expected_price_source=share&expected_price_currency=eur&expected_price=65&marker=704469",
+     "seen": "2026-12-22",
+     "link": "https://www.aviasales.com/search/PAR2001ALG1?t=TO18004632001800471900000145ORYALG_6ef90c465487a29dd684bf16f9870cf6_5841&search_date=22122026&expected_price_uuid=01a29f4a-8daf-8030-ef40-11a3fb54899e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=rLGwe2nNFoXhru7RL8Q2RA&expected_price_source=share&expected_price_currency=eur&expected_price=66&marker=704469",
      "from": "ORY",
      "to": "ALG",
      "stops": 0,
      "chg": false,
-     "live": "/resultats.html?flightSearch=ORY0701ALG1"
+     "live": "/resultats.html?flightSearch=ORY2001ALG1"
     },
     "2027-02": {
      "price": 67,
@@ -8156,15 +8175,15 @@
      "live": "/resultats.html?flightSearch=ALG0404CDG1"
     },
     "2026-12": {
-     "price": 110,
+     "price": 104,
      "date": "2026-12-27",
      "date_fr": "27 décembre",
-     "air": "Air Algérie",
-     "seen": "2026-12-23",
-     "link": "https://www.aviasales.com/search/ALG2712PAR1?t=TO17983476001798381800000570ALGTLMORY_210a80bc000143c0bcd46179fd4ef59c_9680&search_date=23122026&expected_price_uuid=01a2a337-1a97-8040-2d9c-cf617425bdd3&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0TPgKCmDyzd1T4GYmCN0cw&expected_price_source=share&expected_price_currency=eur&expected_price=110&marker=704469",
+     "air": "Transavia France",
+     "seen": "2026-12-26",
+     "link": "https://www.aviasales.com/search/ALG2712PAR1?t=TO17983659001798374900000150ALGORY_406c15af6cb90cef461d852293c2432d_9130&search_date=26122026&expected_price_uuid=01a2b188-b8e2-8040-ae83-800e71773530&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=TjIjpFHFWoLOK1-Y6UVjtQ&expected_price_source=share&expected_price_currency=eur&expected_price=104&marker=704469",
      "from": "ALG",
      "to": "ORY",
-     "stops": 1,
+     "stops": 0,
      "chg": false,
      "live": "/resultats.html?flightSearch=ALG2712ORY1"
     }
@@ -8298,19 +8317,6 @@
    "out": [
     {
      "price": 43,
-     "date": "2026-12-31",
-     "date_fr": "31 décembre",
-     "air": "Transavia France",
-     "seen": "2026-12-25",
-     "link": "https://www.aviasales.com/search/MRS3112ALG1?t=TO17986974001798703400000100MRSALG_b4263a6519d5a534079f1989915e7bb8_3777&search_date=25122026&expected_price_uuid=01a2adab-110d-8040-a4c9-652634015896&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nhI9Bky1_thk-LIrmFTp6A&expected_price_source=share&expected_price_currency=eur&expected_price=43&marker=704469",
-     "from": "MRS",
-     "to": "ALG",
-     "stops": 0,
-     "chg": false,
-     "live": "/resultats.html?flightSearch=MRS3112ALG1"
-    },
-    {
-     "price": 43,
      "date": "2027-01-03",
      "date_fr": "3 janvier",
      "air": "Volotea",
@@ -8321,6 +8327,19 @@
      "stops": 0,
      "chg": false,
      "live": "/resultats.html?flightSearch=MRS0301ALG1"
+    },
+    {
+     "price": 45,
+     "date": "2026-12-31",
+     "date_fr": "31 décembre",
+     "air": "Volotea",
+     "seen": "2026-12-26",
+     "link": "https://www.aviasales.com/search/MRS3112ALG1?t=V717986977001798703700000100MRSALG_f7daba0aba25d26e3e822f4c4130ac19_3951&search_date=26122026&expected_price_uuid=01a2b194-2f70-8040-68c5-d4820027518e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=u50DE8faYw2fbPlZebs-eA&expected_price_source=share&expected_price_currency=eur&expected_price=45&marker=704469",
+     "from": "MRS",
+     "to": "ALG",
+     "stops": 0,
+     "chg": false,
+     "live": "/resultats.html?flightSearch=MRS3112ALG1"
     },
     {
      "price": 46,
@@ -8627,32 +8646,32 @@
      "pair": {
       "aller": {
        "price": 43,
-       "date": "2026-12-31",
-       "date_fr": "31 décembre",
-       "air": "Transavia France",
-       "seen": "2026-12-25",
-       "link": "https://www.aviasales.com/search/MRS3112ALG1?t=TO17986974001798703400000100MRSALG_b4263a6519d5a534079f1989915e7bb8_3777&search_date=25122026&expected_price_uuid=01a2adab-110d-8040-a4c9-652634015896&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nhI9Bky1_thk-LIrmFTp6A&expected_price_source=share&expected_price_currency=eur&expected_price=43&marker=704469",
+       "date": "2027-01-03",
+       "date_fr": "3 janvier",
+       "air": "Volotea",
+       "seen": "2026-12-24",
+       "link": "https://www.aviasales.com/search/MRS0301ALG1?t=V717989569001798962900000100MRSALG_7745c64ae08f387333086ff7a71f537f_3811&search_date=24122026&expected_price_uuid=01a2a733-8f86-8030-6935-91797c1c81ae&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=u50DE8faYw2fbPlZebs-eA&expected_price_source=share&expected_price_currency=eur&expected_price=43&marker=704469",
        "from": "MRS",
        "to": "ALG",
        "stops": 0,
        "chg": false,
-       "live": "/resultats.html?flightSearch=MRS3112ALG1"
+       "live": "/resultats.html?flightSearch=MRS0301ALG1"
       },
       "retour": {
-       "price": 38,
-       "date": "2027-01-12",
-       "date_fr": "12 janvier",
+       "price": 39,
+       "date": "2027-01-14",
+       "date_fr": "14 janvier",
        "air": "Air Algérie",
-       "seen": "2026-12-24",
-       "link": "https://www.aviasales.com/search/ALG1201MRS1?t=AH17997759001799781300000090ALGMRS_957683f1088ccba2130c3ced289ffeda_3346&search_date=24122026&expected_price_uuid=01a2a98f-efd8-8030-688a-426530c6daf5&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xNnxVtSczQ4sEZAclwj9xw&expected_price_source=share&expected_price_currency=eur&expected_price=38&marker=704469",
+       "seen": "2026-12-25",
+       "link": "https://www.aviasales.com/search/ALG1401MRS1?t=AH17999151001799950500000590ALGBJAMRS_5afee0226394eb32a0aba38b6892eec3_3437&search_date=25122026&expected_price_uuid=01a2acb1-fdc5-8031-6c28-d98cc10d508b&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=Yf431XHtl7ajqVSbLWhN9Q&expected_price_source=share&expected_price_currency=eur&expected_price=39&marker=704469",
        "from": "ALG",
        "to": "MRS",
-       "stops": 0,
+       "stops": 1,
        "chg": false,
-       "live": "/resultats.html?flightSearch=ALG1201MRS1"
+       "live": "/resultats.html?flightSearch=ALG1401MRS1"
       },
-      "total": 81,
-      "gap": 12
+      "total": 82,
+      "gap": 11
      },
      "rt": {
       "price": 83,
@@ -8677,12 +8696,12 @@
     "long": {
      "pair": {
       "aller": {
-       "price": 43,
+       "price": 45,
        "date": "2026-12-31",
        "date_fr": "31 décembre",
-       "air": "Transavia France",
-       "seen": "2026-12-25",
-       "link": "https://www.aviasales.com/search/MRS3112ALG1?t=TO17986974001798703400000100MRSALG_b4263a6519d5a534079f1989915e7bb8_3777&search_date=25122026&expected_price_uuid=01a2adab-110d-8040-a4c9-652634015896&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nhI9Bky1_thk-LIrmFTp6A&expected_price_source=share&expected_price_currency=eur&expected_price=43&marker=704469",
+       "air": "Volotea",
+       "seen": "2026-12-26",
+       "link": "https://www.aviasales.com/search/MRS3112ALG1?t=V717986977001798703700000100MRSALG_f7daba0aba25d26e3e822f4c4130ac19_3951&search_date=26122026&expected_price_uuid=01a2b194-2f70-8040-68c5-d4820027518e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=u50DE8faYw2fbPlZebs-eA&expected_price_source=share&expected_price_currency=eur&expected_price=45&marker=704469",
        "from": "MRS",
        "to": "ALG",
        "stops": 0,
@@ -8702,7 +8721,7 @@
        "chg": false,
        "live": "/resultats.html?flightSearch=ALG2101MRS1"
       },
-      "total": 82,
+      "total": 84,
       "gap": 21
      },
      "rt": null
@@ -8711,32 +8730,19 @@
    "by_airport": {
     "MRS": {
      "price": 43,
-     "date": "2026-12-31",
-     "date_fr": "31 décembre",
-     "air": "Transavia France",
-     "seen": "2026-12-25",
-     "link": "https://www.aviasales.com/search/MRS3112ALG1?t=TO17986974001798703400000100MRSALG_b4263a6519d5a534079f1989915e7bb8_3777&search_date=25122026&expected_price_uuid=01a2adab-110d-8040-a4c9-652634015896&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nhI9Bky1_thk-LIrmFTp6A&expected_price_source=share&expected_price_currency=eur&expected_price=43&marker=704469",
+     "date": "2027-01-03",
+     "date_fr": "3 janvier",
+     "air": "Volotea",
+     "seen": "2026-12-24",
+     "link": "https://www.aviasales.com/search/MRS0301ALG1?t=V717989569001798962900000100MRSALG_7745c64ae08f387333086ff7a71f537f_3811&search_date=24122026&expected_price_uuid=01a2a733-8f86-8030-6935-91797c1c81ae&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=u50DE8faYw2fbPlZebs-eA&expected_price_source=share&expected_price_currency=eur&expected_price=43&marker=704469",
      "from": "MRS",
      "to": "ALG",
      "stops": 0,
      "chg": false,
-     "live": "/resultats.html?flightSearch=MRS3112ALG1"
+     "live": "/resultats.html?flightSearch=MRS0301ALG1"
     }
    },
    "out_m": {
-    "2026-12": {
-     "price": 43,
-     "date": "2026-12-31",
-     "date_fr": "31 décembre",
-     "air": "Transavia France",
-     "seen": "2026-12-25",
-     "link": "https://www.aviasales.com/search/MRS3112ALG1?t=TO17986974001798703400000100MRSALG_b4263a6519d5a534079f1989915e7bb8_3777&search_date=25122026&expected_price_uuid=01a2adab-110d-8040-a4c9-652634015896&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nhI9Bky1_thk-LIrmFTp6A&expected_price_source=share&expected_price_currency=eur&expected_price=43&marker=704469",
-     "from": "MRS",
-     "to": "ALG",
-     "stops": 0,
-     "chg": false,
-     "live": "/resultats.html?flightSearch=MRS3112ALG1"
-    },
     "2027-01": {
      "price": 43,
      "date": "2027-01-03",
@@ -8749,6 +8755,19 @@
      "stops": 0,
      "chg": false,
      "live": "/resultats.html?flightSearch=MRS0301ALG1"
+    },
+    "2026-12": {
+     "price": 45,
+     "date": "2026-12-31",
+     "date_fr": "31 décembre",
+     "air": "Volotea",
+     "seen": "2026-12-26",
+     "link": "https://www.aviasales.com/search/MRS3112ALG1?t=V717986977001798703700000100MRSALG_f7daba0aba25d26e3e822f4c4130ac19_3951&search_date=26122026&expected_price_uuid=01a2b194-2f70-8040-68c5-d4820027518e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=u50DE8faYw2fbPlZebs-eA&expected_price_source=share&expected_price_currency=eur&expected_price=45&marker=704469",
+     "from": "MRS",
+     "to": "ALG",
+     "stops": 0,
+     "chg": false,
+     "live": "/resultats.html?flightSearch=MRS3112ALG1"
     },
     "2027-03": {
      "price": 49,
