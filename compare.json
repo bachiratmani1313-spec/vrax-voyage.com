@@ -140,12 +140,12 @@
      "chg": false
     },
     {
-     "price": 203,
+     "price": 219,
      "date": "2026-12-31",
      "date_fr": "31 décembre",
      "air": "Air Arabia Maroc",
-     "seen": "2026-12-22",
-     "link": "https://www.aviasales.com/search/NDR3112BRU1?t=FR17987250001798798800001170NDRRMUMANCRL_d83b76201c029ad2751855acf61ec896_17980&search_date=22122026&expected_price_uuid=01a29f9a-bf35-8031-2ccf-0eeebe51ee51&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pySLcMBJHOjy5PPKuq7bcw&expected_price_source=share&expected_price_currency=eur&expected_price=203&marker=704469",
+     "seen": "2026-12-26",
+     "link": "https://www.aviasales.com/search/NDR3112BRU1?t=FR17987250001798798800001170NDRRMUMANCRL_d83b76201c029ad2751855acf61ec896_19196&search_date=26122026&expected_price_uuid=01a2b002-5297-8040-239f-1e552033c67c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pySLcMBJHOjy5PPKuq7bcw&expected_price_source=share&expected_price_currency=eur&expected_price=219&marker=704469",
      "from": "NDR",
      "to": "CRL",
      "stops": 2,
