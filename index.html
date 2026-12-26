@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="fr" dir="ltr">
 <head>
 <!-- Hello Travelpayouts -->
 <meta charset="UTF-8" />
@@ -8,26 +8,30 @@
 <link rel="canonical" href="https://vrax-voyage.com/" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Vrax Voyage" />
-<meta property="og:locale" content="ar_AR" />
-<meta property="og:locale:alternate" content="fr_FR" />
-<meta property="og:title" content="Vrax Voyage — أرخص تذكرة طيران، في ثوانٍ" />
-<meta property="og:description" content="مقارن رحلات الطيران من فرنسا وبلجيكا نحو المغرب والجزائر وتونس والعالم. أفضل الأسعار تلقائيًا وعروض مختارة." />
+<meta property="og:locale" content="fr_FR" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:title" content="Vrax Voyage : le vol le moins cher, en quelques secondes !" />
+<meta property="og:description" content="Comparez les vols pas chers entre la Belgique, la France et le Maghreb : Nador, Tanger, Oujda, Alger, Tunis, et la Omra. Prix relevés chaque jour." />
 <meta property="og:url" content="https://vrax-voyage.com/" />
 <meta property="og:image" content="https://vrax-voyage.com/images/vrax-og.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="https://vrax-voyage.com/images/vrax-og.jpg" />
-<title>Vrax Voyage — أرخص تذكرة طيران وعروض السفر</title>
-<meta name="description" content="قارن رحلات الطيران بلجيكا ↔ المغرب العربي وأبعد. نتائج بالعربية وعروض في الوقت الحقيقي. / Comparez les vols Belgique ↔ Maghreb." />
+<title>Vol pas cher Belgique – Maghreb : comparateur de billets d'avion | Vrax Voyage</title>
+<meta name="description" content="Comparez les vols pas chers entre la Belgique, la France et le Maghreb : Nador, Tanger, Oujda, Alger, Tunis, et la Omra. Prix relevés chaque jour." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
 <script>
+  /* Le module de recherche change la langue de la page : on remet celle du visiteur. */
+  if(window.MutationObserver)new MutationObserver(function(){var h=document.documentElement,l=window.VRAX_L;if(!l)return;var d=l==='ar'?'rtl':'ltr';if(h.getAttribute('lang')!==l)h.setAttribute('lang',l);if(h.getAttribute('dir')!==d)h.setAttribute('dir',d);}).observe(document.documentElement,{attributes:true,attributeFilter:['lang','dir']});
+  function vraxAuto(){var n=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase().slice(0,2),z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}return n==='ar'||(n!=='fr'&&/^Africa\/(Algiers|Casablanca|Tunis|Tripoli|Cairo|El_Aaiun)$/.test(z))?'ar':'fr';}
+  var VRAX_T={"fr": "Vol pas cher Belgique – Maghreb : comparateur de billets d'avion | Vrax Voyage", "ar": "Vrax Voyage — أرخص تذكرة طيران وعروض السفر"};
   function applyLang(l){
     var h=document.documentElement;
-    h.setAttribute('lang',l);
+    h.setAttribute('lang',l);window.VRAX_L=l;document.title=VRAX_T[l]||VRAX_T.fr;
     h.setAttribute('dir', l==='ar'?'rtl':'ltr');
     try{localStorage.setItem('vraxLang',l)}catch(e){}
     var b=document.getElementById('langBtn');
@@ -35,10 +39,10 @@
     if(window.renderDealsCurrent) window.renderDealsCurrent();
   }
   function toggleLang(){
-    var cur=document.documentElement.getAttribute('lang')||'ar';
+    var cur=document.documentElement.getAttribute('lang')||'fr';
     var l=cur==='ar'?'fr':'ar';try{localStorage.setItem('vraxLangChoix',l)}catch(e){}applyLang(l);
   }
-  (function(){var l=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase().indexOf('fr')===0?'fr':'ar';try{l=localStorage.getItem('vraxLangChoix')||l}catch(e){};applyLang(l);})();
+  (function(){var l=vraxAuto();try{l=localStorage.getItem('vraxLangChoix')||l}catch(e){};applyLang(l);})();
   document.addEventListener('DOMContentLoaded',function(){
     var b=document.getElementById('langBtn');
     if(b) b.textContent=(document.documentElement.getAttribute('lang')==='ar'?'FR':'العربية');
@@ -198,7 +202,7 @@
 <!-- White Label Travelpayouts (wl_id=18677) -->
 <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1">
   (function () {
-    window.TPWL_CONFIGURATION = { ...window.TPWL_CONFIGURATION, resultsURL: "https://vrax-voyage.com/resultats.html", locale: "ar" };
+    window.TPWL_CONFIGURATION = { ...window.TPWL_CONFIGURATION, resultsURL: "https://vrax-voyage.com/resultats.html", locale: document.documentElement.getAttribute('lang')||'fr' };
     var script = document.createElement("script");
     script.async = 1;
     script.type = "module";
@@ -322,7 +326,7 @@
       <p><span class="fr">Touchez une destination pour voir son prix — parfait pour repérer (et partager) les bons plans soleil. ☀️</span><span class="ar">المس وجهة لعرض سعرها — مثالي لاكتشاف (ومشاركة) عروض الشمس. ☀️</span></p>
     </div>
     <div style="border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#fff">
-      <script async src="https://tpemd.com/content?currency=eur&trs=499802&shmarker=704469.704469&lat=&lng=&powered_by=true&search_host=www.aviasales.fr%2Fsearch&locale=ar&origin=PAR&value_min=0&value_max=1000000&round_trip=true&only_direct=false&radius=1&draggable=true&disable_zoom=false&show_logo=false&scrollwheel=false&primary=%23EE7B33&secondary=%23EE7B33&light=%23ffffff&width=1100&height=500&zoom=2&promo_id=4054&campaign_id=100" charset="utf-8"></script>
+      <script>(function(){var s=document.createElement("script");s.async=1;s.charset="utf-8";s.src="https://tpemd.com/content?currency=eur&trs=499802&shmarker=704469.704469&lat=&lng=&powered_by=true&search_host=www.aviasales.fr%2Fsearch&locale=ar&origin=PAR&value_min=0&value_max=1000000&round_trip=true&only_direct=false&radius=1&draggable=true&disable_zoom=false&show_logo=false&scrollwheel=false&primary=%23EE7B33&secondary=%23EE7B33&light=%23ffffff&width=1100&height=500&zoom=2&promo_id=4054&campaign_id=100".replace("locale=ar","locale="+(document.documentElement.getAttribute("lang")||"fr"));document.currentScript.parentNode.appendChild(s);})();</script>
     </div>
   </div>
 </section>
@@ -349,7 +353,7 @@
     </style>
     <div class="hb-lab">🔎 <span class="fr">Rechercher un hôtel ou un appartement — directement ici</span><span class="ar">ابحث عن فندق أو شقة — مباشرة هنا</span></div>
     <div style="border-radius:16px;overflow:hidden;box-shadow:var(--shadow);margin:8px 0 22px;border:1px solid var(--line)">
-      <iframe id="stay22-widget" width="100%" height="460" src="https://www.stay22.com/embed/6a9fd7a110fb99ee3ecd442b?lang=ar" frameborder="0" style="display:block;border:0"></iframe>
+      <iframe id="stay22-widget" width="100%" height="460" src="https://www.stay22.com/embed/6a9fd7a110fb99ee3ecd442b?lang=fr" frameborder="0" style="display:block;border:0"></iframe><script>if(document.documentElement.getAttribute("lang")==="ar"){var w=document.getElementById("stay22-widget");w.src=w.src.replace("lang=fr","lang=ar");}</script>
     </div>
     <a id="vol-hotel" href="https://www.expedia.com/Vacation-Packages" target="_blank" rel="sponsored noopener" style="display:block;text-decoration:none;background:linear-gradient(135deg,var(--teal),var(--ink));border-radius:16px;padding:20px 22px;margin:6px 0 22px;box-shadow:var(--shadow)">
       <div style="font-family:'Space Grotesk',sans-serif;font-weight:800;font-size:clamp(18px,3.5vw,22px);color:#fff;margin-bottom:6px">✈️ + 🏨 <span class="fr">Vol + Hôtel : réservez ensemble et économisez</span><span class="ar">طيران + فندق: احجز معًا ووفّر</span></div>

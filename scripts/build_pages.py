@@ -17,7 +17,11 @@ ARABE = {"NDR": "bruxelles-nador.html", "TNG": "bruxelles-tanger.html", "RAK": "
 MOIS = ["", "janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre",
         "novembre", "décembre"]
 STAY = {"court": "4 à 10 jours", "moyen": "11 à 20 jours", "long": "3 à 6 semaines"}
-AIR = {"BRU": "Zaventem", "CRL": "Charleroi"}
+AIR = {"BRU": "Zaventem", "CRL": "Charleroi", "CDG": "Paris CDG", "ORY": "Orly", "BVA": "Beauvais", "MRS": "Marseille"}
+# départ : nom, adresse, phrase d'accroche, aéroports (historique), « entre … et »
+ORIG = {"BRU": ("Bruxelles", "bruxelles", "Départ de Zaventem ou de Charleroi.", ("BRU", "CRL"), "la Belgique"),
+        "PAR": ("Paris", "paris", "Départ de Paris CDG, Orly ou Beauvais.", ("CDG", "ORY"), "Paris"),
+        "MRS": ("Marseille", "marseille", "Départ de Marseille Provence.", ("MRS",), "Marseille")}
 WA = "https://whatsapp.com/channel/0029Vb7Pp9x9Bb64TG0GCS2K"
 
 CSS = """*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,sans-serif;background:#FAF7F2;color:#14202E;line-height:1.6}
@@ -75,14 +79,14 @@ def rt_line(x):
     return s + f' · {E(x["air"])}</span><span>Aller {esc_txt(x["stops"], x["chg"])} · retour {esc_txt(x["ret_stops"], x["ret_chg"])}</span>'
 
 
-def trend(hist, d):
+def trend(hist, d, oris=("BRU", "CRL")):
     """Prix aller-retour du moment comparé à nos propres relevés (price_history.json)."""
     today = datetime.date.today()
     out = []
     for i in range(1, 4):
         ym = f"{today.year + (today.month - 1 + i) // 12:04d}-{(today.month - 1 + i) % 12 + 1:02d}"
         h = {}
-        for o in ("BRU", "CRL"):
+        for o in oris:
             for r in hist.get(f"{o}-{d}-{ym}", []):
                 h[r["date"]] = min(r["p"], h.get(r["date"], 10**9))
         if len(h) >= 6:
@@ -93,8 +97,11 @@ def trend(hist, d):
     return out
 
 
-def page(d, r, hist, others, updated):
-    city, slug = r["city"], SLUG[d]
+def page(d, r, hist, others, updated, o="BRU"):
+    city = r["city"]
+    ville, vs, depart, oris, pays = ORIG[o]
+    slug = f"{vs}-{SLUG[d]}"
+    arabe = ARABE.get(d) if o == "BRU" else f"{slug}.html"
     omra = r["comm"] == "omra"
     for k in ("out", "ret", "rt"):
         for x in r[k]:
@@ -103,13 +110,14 @@ def page(d, r, hist, others, updated):
         if s["pair"]:
             s["pair"]["aller"]["_c"] = s["pair"]["retour"]["_c"] = city
     out, ret, rt = (r[k][0] if r[k] else None for k in ("out", "ret", "rt"))
-    title = (f"Vol Bruxelles – {city} pas cher : dès {rt['price']} € aller-retour !" if rt else
-             f"Vol Bruxelles – {city} pas cher : dès {out['price']} € l'aller !")
+    title = (f"Vol {ville} – {city} pas cher : dès {rt['price']} € aller-retour !" if rt else
+             f"Vol {ville} – {city} pas cher : dès {out['price']} € l'aller !")
+    lien_ar = (f'''<a href="/{arabe}" hreflang="ar" lang="ar" onclick="try{{localStorage.setItem(&#39;vraxLangChoix&#39;,&#39;ar&#39;)}}catch(e){{}}">العربية</a>''' if arabe else "")
     bits = []
     if out: bits.append(f"aller simple dès {out['price']} €")
     if ret: bits.append(f"retour dès {ret['price']} €")
     if rt: bits.append(f"aller-retour dès {rt['price']} €")
-    desc = f"Bruxelles-Zaventem ou Charleroi vers {city} : {', '.join(bits)}. Deux allers simples ou un aller-retour ? On compare pour vous."
+    desc = f"{'Bruxelles-Zaventem ou Charleroi' if o == 'BRU' else ville} vers {city} : {', '.join(bits)}. Deux allers simples ou un aller-retour ? On compare pour vous."
     H = [f"""<!DOCTYPE html>
 <html lang="fr" dir="ltr">
 <head>
@@ -117,12 +125,12 @@ def page(d, r, hist, others, updated):
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
-<link rel="canonical" href="{SITE}vol-bruxelles-{slug}.html">
-<link rel="alternate" hreflang="fr" href="{SITE}vol-bruxelles-{slug}.html">"""]
-    if d in ARABE:
-        H.append(f'<link rel="alternate" hreflang="ar" href="{SITE}{ARABE[d]}">')
+<link rel="canonical" href="{SITE}vol-{slug}.html">
+<link rel="alternate" hreflang="fr" href="{SITE}vol-{slug}.html">"""]
+    if arabe:
+        H.append(f'<link rel="alternate" hreflang="ar" href="{SITE}{arabe}">')
     H.append(f"""<meta property="og:type" content="website"><meta property="og:title" content="{E(title)}">
-<meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{SITE}vol-bruxelles-{slug}.html">
+<meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{SITE}vol-{slug}.html">
 <meta property="og:image" content="{SITE}images/vrax-og.jpg"><meta name="twitter:card" content="summary_large_image">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>{CSS}</style>
@@ -131,9 +139,9 @@ def page(d, r, hist, others, updated):
 <script src="/rajab.js" defer></script>
 </head>
 <body>
-<header><div class="w"><a href="/">✈ Vrax Voyage</a><div class="l"><a href="/paires-ete.html">Aller + Retour</a><a href="/guides.html">Guides</a></div></div></header>
-<div class="h"><div class="w"><h1>Vol Bruxelles – {E(city)} pas cher !</h1>
-<p>Départ de Zaventem ou de Charleroi. Nous relevons les prix chaque jour et nous comparons l'aller-retour classique avec deux allers simples. Mis à jour le {fr(updated, True)}.</p>
+<header><div class="w"><a href="/">✈ Vrax Voyage</a><div class="l"><a href="/paires-ete.html">Aller + Retour</a><a href="/guides.html">Guides</a>{lien_ar}</div></div></header>
+<div class="h"><div class="w"><h1>Vol {ville} – {E(city)} pas cher !</h1>
+<p>{depart} Nous relevons les prix chaque jour et nous comparons l'aller-retour classique avec deux allers simples. Mis à jour le {fr(updated, True)}.</p>
 <a class="b" href="/#recherche">Chercher mes dates en direct</a></div></div>
 <main class="w">""")
     H.append("<h2>Les prix les plus bas en ce moment</h2><div class=\"g\">")
@@ -177,7 +185,7 @@ def page(d, r, hist, others, updated):
         H += [f'<tr><td>{mois(m).capitalize()}</td><td>{c(r["out_m"], m)}</td><td>{c(r["ret_m"], m)}</td><td>{c(r["rt_m"], m)}</td></tr>' for m in ms]
         H.append('</table></div><p class="n">La date entre parenthèses est le jour de départ. « – » : aucun prix récent trouvé pour ce mois.</p>')
 
-    tr = trend(hist, d)
+    tr = trend(hist, d, oris)
     if tr:
         H.append("<h2>Est-ce le bon moment pour acheter ?</h2>")
         for ym, now, med, low, n in tr:
@@ -185,11 +193,11 @@ def page(d, r, hist, others, updated):
             H.append(f"<p><b>{mois(ym).capitalize()}</b> : aller-retour à {now} €, {e} (prix habituel dans nos relevés : {med} €, plus bas vu : {low} €, sur {n} jours de relevés).</p>")
 
     if r["airlines"]:
-        H.append(f"<h2>Qui vole en direct entre la Belgique et {E(city)} ?</h2><p>Dans nos relevés récents : {E(', '.join(r['airlines']))}. La liste change selon la saison.</p>")
+        H.append(f"<h2>Qui vole en direct entre {pays} et {E(city)} ?</h2><p>Dans nos relevés récents : {E(', '.join(r['airlines']))}. La liste change selon la saison.</p>")
     if omra:
         H.append("<h2>Avant de réserver pour la Omra</h2><p>Vérifiez les conditions d'entrée et de visa en Arabie saoudite auprès des sites officiels avant d'acheter un billet non remboursable. Comparez aussi Djeddah et Médine : arriver dans une ville et repartir de l'autre peut éviter un trajet.</p>")
     H.append(f'<h2>Recevoir les bons prix</h2><p>Les meilleurs tarifs partent vite. <a href="{WA}" target="_blank" rel="noopener">Rejoignez la chaîne WhatsApp Les Pépites de Bachir</a>.</p>')
-    H.append('<h2>Autres vols depuis Bruxelles</h2><div class="r">' + "".join(f'<a href="/vol-bruxelles-{SLUG[k]}.html">{E(c)}</a>' for k, c in others if k != d) + "</div>")
+    H.append('<h2>Autres vols depuis Bruxelles</h2><div class="r">' + "".join(f'<a href="/vol-bruxelles-{SLUG[k]}.html">{E(c)}</a>' for k, c in others if o != "BRU" or k != d) + "</div>")
     H.append("""</main>
 <footer><div class="w"><p>© 2026 Vrax Voyage. Les réservations se font chez nos partenaires. Nous pouvons recevoir une commission, sans surcoût pour vous.</p>
 <p><a href="/">Accueil</a> · <a href="/guide-preparer-vol-maghreb.html">Préparer son vol</a> · <a href="/mentions-legales.html">Mentions légales</a> · <a href="/politique-confidentialite.html">Confidentialité</a></p></div></footer>
@@ -215,6 +223,11 @@ def main():
     for d, r in R.items():
         with open(f"vol-bruxelles-{SLUG[d]}.html", "w", encoding="utf-8") as f:
             f.write(page(d, r, hist, have, data["updated"]))
+    for cle, r in data.get("autres", {}).items():
+        o, d = cle.split("-")
+        if r["out"] or r["rt"]:
+            with open(f"vol-{ORIG[o][1]}-{SLUG[d]}.html", "w", encoding="utf-8") as f:
+                f.write(page(d, r, hist, have, data["updated"], o))
     # Accueil : liste des lignes, avec le prix du jour
     li = []
     for d, city in have:

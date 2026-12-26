@@ -20,6 +20,8 @@ MAX_PER_COMM = 8
 STAYS = [("court", 4, 10), ("moyen", 11, 20), ("long", 21, 45)]
 ORIGINS = [("BRU", "Bruxelles"), ("PAR", "Paris"), ("LYS", "Lyon"), ("MRS", "Marseille"),
            ("TLS", "Toulouse"), ("LIL", "Lille")]
+# Autres lignes qui ont aussi leur page (voir build_pages.py)
+AUTRES = {("PAR", "ALG"), ("PAR", "RAK"), ("MRS", "ALG")}
 COMMUNITIES = {
     "maroc": {"label": "Maroc", "flag": "🇲🇦",
               "dests": [("NDR", "Nador"), ("TNG", "Tanger"), ("OUD", "Oujda"), ("CMN", "Casablanca"),
@@ -109,7 +111,7 @@ def main():
     if not TOKEN:
         raise SystemExit("❌ TRAVELPAYOUTS_TOKEN manquant.")
     ms, today = months(), datetime.date.today().isoformat()
-    result, routes, total = {}, {}, 0
+    result, routes, autres, total = {}, {}, {}, 0
     with ThreadPoolExecutor(8) as pool:
         for ck, comm in COMMUNITIES.items():
             pairs = []
@@ -118,11 +120,11 @@ def main():
                     outs, rets, rts = collect(o, d, ms, pool)
                     cmp_ = compare(outs, rets, rts)
                     print(f"  {o}→{d} : {len(outs)} allers, {len(rets)} retours, {len(rts)} A/R")
-                    if o == "BRU":
+                    if o == "BRU" or (o, d) in AUTRES:
                         ap = {}
                         for x in outs:
                             ap.setdefault(x["from"], x)
-                        routes[d] = {"city": city, "comm": ck, "out": outs[:6], "ret": rets[:6], "rt": rts[:6],
+                        (routes if o == "BRU" else autres)[d if o == "BRU" else f"{o}-{d}"] = {"city": city, "comm": ck, "out": outs[:6], "ret": rets[:6], "rt": rts[:6],
                                      "stays": cmp_, "by_airport": ap, "out_m": by_month(outs),
                                      "ret_m": by_month(rets), "rt_m": by_month(rts),
                                      "airlines": sorted({x["air"] for x in outs + rets + rts if x["stops"] == 0 and x["air"]})}
@@ -147,7 +149,7 @@ def main():
     if not total:
         raise SystemExit("❌ Aucun prix reçu : on garde les fichiers précédents.")
     for f, data in (("pairs.json", {"updated": today, "communities": result}),
-                    ("compare.json", {"updated": today, "routes": routes})):
+                    ("compare.json", {"updated": today, "routes": routes, "autres": autres})):
         with open(f, "w", encoding="utf-8") as h:
             json.dump(data, h, ensure_ascii=False, indent=1)
     print(f"✅ {total} combinaisons, {len(routes)} lignes depuis la Belgique")

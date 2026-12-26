@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="fr" dir="ltr">
 <head>
 <!-- Hello Travelpayouts -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>الإشعارات القانونية — Vrax Voyage</title>
-<meta name="description" content="الإشعارات القانونية لـ Vrax Voyage: الناشر، الاستضافة، الملكية الفكرية والمسؤولية. / Mentions légales Vrax Voyage.">
+<title>Mentions légales | Vrax Voyage</title>
+<meta name="description" content="Mentions légales de Vrax Voyage : éditeur, hébergement, propriété intellectuelle et responsabilité." />
 <link rel="canonical" href="https://vrax-voyage.com/mentions-legales.html">
 <meta name="robots" content="index, follow">
 <meta name="google-adsense-account" content="ca-pub-3581867427943716">
@@ -14,9 +14,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <script>
-  function applyLang(l){var h=document.documentElement;h.setAttribute('lang',l);h.setAttribute('dir',l==='ar'?'rtl':'ltr');try{localStorage.setItem('vraxLang',l)}catch(e){}var b=document.getElementById('langBtn');if(b)b.textContent=(l==='ar'?'FR':'العربية');}
-  function toggleLang(){var cur=document.documentElement.getAttribute('lang')||'ar';var l=cur==='ar'?'fr':'ar';try{localStorage.setItem('vraxLangChoix',l)}catch(e){}applyLang(l);}
-  (function(){var l=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase().indexOf('fr')===0?'fr':'ar';try{l=localStorage.getItem('vraxLangChoix')||l}catch(e){};applyLang(l);})();
+  /* Le module de recherche change la langue de la page : on remet celle du visiteur. */
+  if(window.MutationObserver)new MutationObserver(function(){var h=document.documentElement,l=window.VRAX_L;if(!l)return;var d=l==='ar'?'rtl':'ltr';if(h.getAttribute('lang')!==l)h.setAttribute('lang',l);if(h.getAttribute('dir')!==d)h.setAttribute('dir',d);}).observe(document.documentElement,{attributes:true,attributeFilter:['lang','dir']});
+  function vraxAuto(){var n=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase().slice(0,2),z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}return n==='ar'||(n!=='fr'&&/^Africa\/(Algiers|Casablanca|Tunis|Tripoli|Cairo|El_Aaiun)$/.test(z))?'ar':'fr';}
+  var VRAX_T={"fr": "Mentions légales | Vrax Voyage", "ar": "الإشعارات القانونية — Vrax Voyage"};
+  function applyLang(l){var h=document.documentElement;h.setAttribute('lang',l);window.VRAX_L=l;document.title=VRAX_T[l]||VRAX_T.fr;h.setAttribute('dir',l==='ar'?'rtl':'ltr');try{localStorage.setItem('vraxLang',l)}catch(e){}var b=document.getElementById('langBtn');if(b)b.textContent=(l==='ar'?'FR':'العربية');}
+  function toggleLang(){var cur=document.documentElement.getAttribute('lang')||'fr';var l=cur==='ar'?'fr':'ar';try{localStorage.setItem('vraxLangChoix',l)}catch(e){}applyLang(l);}
+  (function(){var l=vraxAuto();try{l=localStorage.getItem('vraxLangChoix')||l}catch(e){};applyLang(l);})();
   document.addEventListener('DOMContentLoaded',function(){var b=document.getElementById('langBtn');if(b)b.textContent=(document.documentElement.getAttribute('lang')==='ar'?'FR':'العربية');});
 </script>
 <style>:root{--bg:#F4FAFD;--ink:#12303F;--accent:#0E7FA8;--line:#CFE6F0;--soft:#5B7C8A}

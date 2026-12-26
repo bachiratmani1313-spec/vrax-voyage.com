@@ -38,7 +38,7 @@ jobs:
           git config user.email "248935756+bachiratmani1313-spec@users.noreply.github.com"
           # 1) Enregistrer NOS changements d'abord (sinon git refuse la synchro)
           git add omra.json 2>/dev/null || true
-          git add pairs.json compare.json index.html sitemap.xml vol-bruxelles-*.html
+          git add pairs.json compare.json index.html sitemap.xml vol-*.html
           if git diff --cached --quiet; then
             echo "ℹ️ Aucun changement de paires aujourd'hui."
             exit 0
