@@ -20,7 +20,7 @@ AIRLINES = {"FR": "Ryanair", "TB": "TUI fly", "3O": "Air Arabia Maroc", "AT": "R
             "BY": "TUI", "XQ": "SunExpress", "RJ": "Royal Jordanian", "QR": "Qatar Airways",
             "EK": "Emirates", "EY": "Etihad", "ME": "MEA", "XY": "flynas", "KL": "KLM", "UX": "Air Europa",
             "A3": "Aegean", "AZ": "ITA Airways", "V7": "Volotea", "5O": "ASL Airlines", "LX": "SWISS",
-            "OS": "Austrian", "NT": "Binter", "BA": "British Airways", "SF": "Tassili Airlines"}
+            "OS": "Austrian", "VF": "AJet", "NT": "Binter", "BA": "British Airways", "SF": "Tassili Airlines"}
 
 _lock, _next = threading.Lock(), [0.0]
 

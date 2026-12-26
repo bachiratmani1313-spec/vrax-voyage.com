@@ -129,6 +129,8 @@ def main():
                     cand = [(c["pair"], c["rt"]) for c in cmp_.values() if c["pair"]]
                     if cand:
                         p, rt = min(cand, key=lambda c: c[0]["total"])
+                        if rts and rts[0]["price"] < p["total"]:
+                            rt = rts[0]          # un A/R moins cher existe : on le dit toujours
                         a = p["aller"]
                         pairs.append({"o": a["from"], "o_city": CITY.get(a["from"], o_city), "d": d, "city": city,
                                       "aller": a, "retour": p["retour"], "total": p["total"], "gap": p["gap"],
