@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "vols": [
   {
    "o": "BRU",
    "d": "JED",
-   "price": 380,
-   "depart": "2027-01-31",
-   "ret": "2027-02-08",
+   "price": 289,
+   "depart": "2027-02-04",
+   "ret": "2027-02-12",
    "gap": 8,
-   "from": "BRU",
-   "stops": 1,
-   "chg": false,
-   "air": "AJet",
-   "seen": "2026-12-24",
-   "link": "https://www.aviasales.com/search/BRU3101JED08021?t=PC18014142001801456800000590BRUSAWJED18020526001802082300000615JEDSAWCRL_3f9509e4dbc40f2684a81cb51ad0b5f9_33741&search_date=24122026&expected_price_uuid=01a2a572-74ba-8030-691e-c37a2b2a427c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=48elWod41crLXBQ2ugIN4A&expected_price_source=share&expected_price_currency=eur&expected_price=380&marker=704469"
-  },
-  {
-   "o": "BRU",
-   "d": "MED",
-   "price": 441,
-   "depart": "2027-02-24",
-   "ret": "2027-03-15",
-   "gap": 19,
    "from": "CRL",
    "stops": 2,
    "chg": false,
    "air": "Pegasus",
-   "seen": "2026-12-25",
-   "link": "https://www.aviasales.com/search/BRU2402MED15031?t=XY18034812001803549900001025CRLSAWDMMMED18050886001805105400000400MEDBRU_65db4a3937eea7f26dd5cda8104585d4_38731&search_date=25122026&expected_price_uuid=01a2ae47-fc3f-8040-2408-912664f0ad5d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=B3srVDKWk0b5h__u7LavDw&expected_price_source=share&expected_price_currency=eur&expected_price=441&marker=704469"
+   "seen": "2026-12-27",
+   "link": "https://www.aviasales.com/search/BRU0402JED12021?t=VF18017532001801831800001190CRLSAWDMMJED18024036001802447100000845JEDSAWBRU_c9d6df699fd0485635b1d6b6c6ac9fa8_25291&search_date=27122026&expected_price_uuid=01a2b7b1-535f-8030-2bbe-8611ca7722db&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_4gAW9DIJvpYAE9bECo7pQ&expected_price_source=share&expected_price_currency=eur&expected_price=289&marker=704469"
+  },
+  {
+   "o": "BRU",
+   "d": "MED",
+   "price": 279,
+   "depart": "2027-02-04",
+   "ret": "2027-02-11",
+   "gap": 7,
+   "from": "CRL",
+   "stops": 2,
+   "chg": false,
+   "air": "Pegasus",
+   "seen": "2026-12-27",
+   "link": "https://www.aviasales.com/search/BRU0402MED11021?t=PC18017532001801821900001025CRLSAWDMMMED18023823001802427900000880MEDDMMSAWCRL_8ce7a13f7119c80f15dc83f04e069605_24415&search_date=27122026&expected_price_uuid=01a2b746-8e62-8030-a9f3-374f41c81ad7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FllYtsi9KzAUkxu9_hkNSg&expected_price_source=share&expected_price_currency=eur&expected_price=279&marker=704469"
   },
   {
    "o": "PAR",
@@ -88,21 +88,21 @@
   {
    "o": "MRS",
    "d": "JED",
-   "price": 367,
-   "depart": "2027-02-17",
-   "ret": "2027-02-25",
+   "price": 393,
+   "depart": "2027-02-18",
+   "ret": "2027-02-26",
    "gap": 8,
    "from": "MRS",
-   "stops": 2,
+   "stops": 1,
    "chg": false,
    "air": "Pegasus",
-   "seen": "2026-12-22",
-   "link": "https://www.aviasales.com/search/MRS1702JED25021?t=PC18028713001802917500000650MRSSAWJED18035820001803644700001165JEDDMMSAWMRS_74da8e6fdd9786162dd6ccd389557547_32391&search_date=22122026&expected_price_uuid=01a29e0f-d89d-8030-2f85-19e69f118a3a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9XbN1u5So76O1jnMLF7O2A&expected_price_source=share&expected_price_currency=eur&expected_price=367&marker=704469"
+   "seen": "2026-12-25",
+   "link": "https://www.aviasales.com/search/MRS1802JED26021?t=VF18029577001803014700000830MRSSAWJED18036132001803644700000645JEDSAWMRS_8986be12d1af4a5c360d45033cb85108_34516&search_date=25122026&expected_price_uuid=01a2aef0-3850-8031-22dd-05d385b86de1&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2S0g1e6sO-q4YzRKyfTpeA&expected_price_source=share&expected_price_currency=eur&expected_price=393&marker=704469"
   },
   {
    "o": "MRS",
    "d": "MED",
-   "price": 386,
+   "price": 387,
    "depart": "2027-02-08",
    "ret": "2027-02-22",
    "gap": 14,
@@ -111,7 +111,7 @@
    "chg": false,
    "air": "Pegasus",
    "seen": "2026-12-27",
-   "link": "https://www.aviasales.com/search/MRS0802MED22021?t=TO18020937001802167500001110MRSSAWDMMMED18033237001803337800000355MEDMRS_cdbd81da8c67a0f863732b3ccebb58df_33848&search_date=27122026&expected_price_uuid=01a2b577-f648-8030-262d-d66b14fd9066&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=yGBkb99yl5Livhh2Oi32xQ&expected_price_source=share&expected_price_currency=eur&expected_price=386&marker=704469"
+   "link": "https://www.aviasales.com/search/MRS0802MED22021?t=TO18020937001802167500001110MRSSAWDMMMED18033237001803337800000355MEDMRS_cdbd81da8c67a0f863732b3ccebb58df_33848&search_date=27122026&expected_price_uuid=01a2b577-f648-8030-262d-d66b14fd9066&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=yGBkb99yl5Livhh2Oi32xQ&expected_price_source=share&expected_price_currency=eur&expected_price=387&marker=704469"
   },
   {
    "o": "ALG",
