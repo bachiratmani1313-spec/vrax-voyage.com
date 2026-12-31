@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "vols": [
   {
    "o": "BRU",
@@ -32,7 +32,7 @@
   {
    "o": "PAR",
    "d": "JED",
-   "price": 362,
+   "price": 355,
    "depart": "2027-02-16",
    "ret": "2027-02-23",
    "gap": 7,
@@ -41,7 +41,7 @@
    "chg": false,
    "air": "SM",
    "seen": "2026-12-30",
-   "link": "https://www.aviasales.com/search/PAR1602JED23021?t=SM18027918001802844600000760CDGHRGJED18033612001803386700000545JEDSAWCDG_563f79be44c70212b21481ee9c1cc556_31529&search_date=30122026&expected_price_uuid=01a2c546-6260-8030-2500-f7d898300065&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zyuaQxTeUnVxvA5lQx7MBw&expected_price_source=share&expected_price_currency=eur&expected_price=362&marker=704469"
+   "link": "https://www.aviasales.com/search/PAR1602JED23021?t=SM18027918001802844600000760CDGHRGJED18033612001803386700000545JEDSAWCDG_563f79be44c70212b21481ee9c1cc556_31384&search_date=30122026&expected_price_uuid=01a2c783-123b-8031-6498-6d66d51f8d76&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zyuaQxTeUnVxvA5lQx7MBw&expected_price_source=share&expected_price_currency=eur&expected_price=355&marker=704469"
   },
   {
    "o": "PAR",
@@ -60,16 +60,16 @@
   {
    "o": "LYS",
    "d": "JED",
-   "price": 363,
-   "depart": "2027-03-09",
+   "price": 362,
+   "depart": "2027-03-06",
    "ret": "2027-03-20",
-   "gap": 11,
+   "gap": 14,
    "from": "LYS",
-   "stops": 1,
+   "stops": 2,
    "chg": false,
    "air": "Transavia France",
-   "seen": "2026-12-29",
-   "link": "https://www.aviasales.com/search/LYS0903JED20031?t=TO18045783001804605900000340LYSJED18055266001805585400001100JEDHRGLYS_bfa741e8ecf85362130c20da19f9310e_31613&search_date=29122026&expected_price_uuid=01a2c1f4-020a-8031-23a8-ff3447c43ac3&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=V_IlQFHEfaBnTT_8Ky4Z4Q&expected_price_source=share&expected_price_currency=eur&expected_price=363&marker=704469"
+   "seen": "2026-12-30",
+   "link": "https://www.aviasales.com/search/LYS0603JED20031?t=TO18043191001804346700000340LYSJED18055227001805636100002010JEDESBSAWLYS_80162993531231b22fa27057c62beea7_31689&search_date=30122026&expected_price_uuid=01a2c6c9-ab9f-8040-a05c-51bd0ff06d5e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NgkZgdnitCNyh0C4VjMh8w&expected_price_source=share&expected_price_currency=eur&expected_price=362&marker=704469"
   },
   {
    "o": "LYS",
@@ -102,16 +102,16 @@
   {
    "o": "MRS",
    "d": "MED",
-   "price": 387,
-   "depart": "2027-02-08",
-   "ret": "2027-02-22",
-   "gap": 14,
+   "price": 281,
+   "depart": "2027-02-01",
+   "ret": "2027-02-08",
+   "gap": 7,
    "from": "MRS",
    "stops": 2,
    "chg": false,
-   "air": "Pegasus",
-   "seen": "2026-12-27",
-   "link": "https://www.aviasales.com/search/MRS0802MED22021?t=TO18020937001802167500001110MRSSAWDMMMED18033237001803337800000355MEDMRS_cdbd81da8c67a0f863732b3ccebb58df_33848&search_date=27122026&expected_price_uuid=01a2b577-f648-8030-262d-d66b14fd9066&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=yGBkb99yl5Livhh2Oi32xQ&expected_price_source=share&expected_price_currency=eur&expected_price=387&marker=704469"
+   "air": "Volotea",
+   "seen": "2026-12-30",
+   "link": "https://www.aviasales.com/search/MRS0102MED08021?t=TO18014661001801573200001665MRSALGSAWMED18021141001802128200000355MEDMRS_64e15d15bf07eb4f16f862f847e7d309_24813&search_date=30122026&expected_price_uuid=01a2c745-e133-8031-6e53-8e34927e52d5&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xukJRG6qpQJfUt7qMUQgWQ&expected_price_source=share&expected_price_currency=eur&expected_price=281&marker=704469"
   },
   {
    "o": "ALG",
@@ -156,6 +156,34 @@
    "link": "https://www.aviasales.com/search/ORN1001JED17011?t=RJ17996148001799697600001260ORNALGAMMJED18001572001800225600001260JEDSAWALGORN_7a65cc6f35276bf855465528d0d64263_48919&search_date=28122026&expected_price_uuid=01a2bb29-711a-8030-2ded-572cd1f072fd&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=A_tz8Q-NIWbKGCkuOqHXbw&expected_price_source=share&expected_price_currency=eur&expected_price=558&marker=704469"
   },
   {
+   "o": "ORN",
+   "d": "MED",
+   "price": 580,
+   "depart": "2027-01-04",
+   "ret": "2027-01-17",
+   "gap": 13,
+   "from": "ORN",
+   "stops": 2,
+   "chg": false,
+   "air": "Air Algérie",
+   "seen": "2026-12-30",
+   "link": "https://www.aviasales.com/search/ORN0401MED17011?t=RJ17990904001799179500001365ORNALGAMMMED18001674001800294600002240MEDSAWALGORN_a0bb421e9fd6b7485e003b6d6b62320d_50358&search_date=30122026&expected_price_uuid=01a2c714-f730-8040-a75a-758dcd9e0255&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=z4k2u93pfjt7GgIWuRVO6Q&expected_price_source=share&expected_price_currency=eur&expected_price=580&marker=704469"
+  },
+  {
+   "o": "CZL",
+   "d": "JED",
+   "price": 539,
+   "depart": "2027-01-12",
+   "ret": "2027-01-19",
+   "gap": 7,
+   "from": "CZL",
+   "stops": 3,
+   "chg": false,
+   "air": "Air Algérie",
+   "seen": "2026-12-30",
+   "link": "https://www.aviasales.com/search/CZL1201JED19011?t=SV17997855001799878800001435CZLALGJED18003387001800458400002115JEDESBSAWALGCZL_bbabaf14aee9362e823a09c42bd71b4f_46792&search_date=30122026&expected_price_uuid=01a2c701-e95b-8030-e218-ba98362107dc&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZVVtQ27fKRhy8rwAc8RI3w&expected_price_source=share&expected_price_currency=eur&expected_price=539&marker=704469"
+  },
+  {
    "o": "CZL",
    "d": "MED",
    "price": 563,
@@ -172,7 +200,7 @@
   {
    "o": "CMN",
    "d": "JED",
-   "price": 420,
+   "price": 422,
    "depart": "2027-02-01",
    "ret": "2027-02-17",
    "gap": 16,
@@ -180,27 +208,27 @@
    "stops": 2,
    "chg": false,
    "air": "Royal Air Maroc",
-   "seen": "2026-12-29",
-   "link": "https://www.aviasales.com/search/CMN0102JED17021?t=PC18014649001801548600001215CMNFCOHRGJED18028302001802897100001295JEDSAWBIOCMN_9c8ff756bc2f503b101e7c45a00b61ae_36625&search_date=29122026&expected_price_uuid=01a2c437-952d-8030-61c0-4128e288e79e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2KFH-sZl4X5t2P1FUc0tRA&expected_price_source=share&expected_price_currency=eur&expected_price=420&marker=704469"
+   "seen": "2026-12-30",
+   "link": "https://www.aviasales.com/search/CMN0102JED17021?t=PC18014649001801548600001215CMNFCOHRGJED18028302001802897100001295JEDSAWBIOCMN_9c8ff756bc2f503b101e7c45a00b61ae_37086&search_date=30122026&expected_price_uuid=01a2c88f-0fb6-8030-60b9-68127408da79&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2KFH-sZl4X5t2P1FUc0tRA&expected_price_source=share&expected_price_currency=eur&expected_price=422&marker=704469"
   },
   {
    "o": "CMN",
    "d": "MED",
-   "price": 493,
-   "depart": "2027-02-03",
-   "ret": "2027-02-22",
-   "gap": 19,
+   "price": 437,
+   "depart": "2027-02-17",
+   "ret": "2027-03-02",
+   "gap": 13,
    "from": "CMN",
-   "stops": 3,
+   "stops": 2,
    "chg": false,
-   "air": "Royal Air Maroc",
-   "seen": "2026-12-26",
-   "link": "https://www.aviasales.com/search/CMN0302MED22021?t=PC18016380001801735500001445CMNZRHSAWDMMMED18032661001803329100001230MEDSAWBCNBIOCMN_e54af7745e810565e88ebe6afdca48d3_43110&search_date=26122026&expected_price_uuid=01a2b239-20c0-8030-ec12-5df6366660fd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JH4kgjpYOdtub5abidOVVA&expected_price_source=share&expected_price_currency=eur&expected_price=493&marker=704469"
+   "air": "Air Arabia Maroc",
+   "seen": "2026-12-30",
+   "link": "https://www.aviasales.com/search/CMN1702MED02031?t=PC18028788001802965500001265CMNSAWESBMED18039981001804028700000690MEDSAWCMN_05708b75893f47071646bebb07f4ad76_38429&search_date=30122026&expected_price_uuid=01a2c8d8-fcb3-8030-60ae-accae9c9bbaf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hbv8v8xPmvGFJyge6tyVFg&expected_price_source=share&expected_price_currency=eur&expected_price=437&marker=704469"
   },
   {
    "o": "TUN",
    "d": "JED",
-   "price": 330,
+   "price": 331,
    "depart": "2027-03-13",
    "ret": "2027-03-27",
    "gap": 14,
@@ -208,22 +236,22 @@
    "stops": 1,
    "chg": false,
    "air": "Aegean",
-   "seen": "2026-12-29",
-   "link": "https://www.aviasales.com/search/TUN1303JED27031?t=A318049338001804992600000860TUNATHJED18061194001806138900000445JEDATHTUN_be0ef3971a212ed382fafd7dccd45d90_28773&search_date=29122026&expected_price_uuid=01a2c36f-4864-8040-a453-c536f3166027&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=iM38WOxk5CpR-RnPe0lo1Q&expected_price_source=share&expected_price_currency=eur&expected_price=330&marker=704469"
+   "seen": "2026-12-30",
+   "link": "https://www.aviasales.com/search/TUN1303JED27031?t=A318049338001804992600000860TUNATHJED18061194001806138900000445JEDATHTUN_be0ef3971a212ed382fafd7dccd45d90_29276&search_date=30122026&expected_price_uuid=01a2c7b7-e0b1-8040-2c2b-4755ceb37161&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=iM38WOxk5CpR-RnPe0lo1Q&expected_price_source=share&expected_price_currency=eur&expected_price=331&marker=704469"
   },
   {
    "o": "TUN",
    "d": "MED",
-   "price": 447,
-   "depart": "2026-12-31",
-   "ret": "2027-01-14",
-   "gap": 14,
+   "price": 448,
+   "depart": "2027-03-19",
+   "ret": "2027-03-24",
+   "gap": 5,
    "from": "TUN",
    "stops": 1,
    "chg": false,
    "air": "Royal Jordanian",
    "seen": "2026-12-29",
-   "link": "https://www.aviasales.com/search/TUN3112MED14011?t=RJ17986887001798774800001315TUNAMMMED17999607001799980200000445MEDAMMTUN_5eec33eeb70fb7a6549e5472b34d7b10_38919&search_date=29122026&expected_price_uuid=01a2c3f4-8e68-8040-29b8-21bae1db89dd&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=gGRvMOhjTOI9q6YyZBG3_w&expected_price_source=share&expected_price_currency=eur&expected_price=447&marker=704469"
+   "link": "https://www.aviasales.com/search/TUN1903MED24031?t=RJ18054279001805514000001315TUNAMMMED18059223001805941800000445MEDAMMTUN_90aaa5feac8cd43cc445c7a5cd544cfc_39053&search_date=29122026&expected_price_uuid=01a2c392-fb2b-8030-21fe-e313f7342648&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=1csfHMLZJ_tImOEn27pmsQ&expected_price_source=share&expected_price_currency=eur&expected_price=448&marker=704469"
   }
  ]
 }
